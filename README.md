@@ -5,6 +5,11 @@
 </p>
 
 <p align="center">
+🌐 <b><a href="https://hmgaspar.github.io/mitos/">https://hmgaspar.github.io/mitos/</a></b>
+<br><sub><a href="https://hmgaspar.github.io/mitos/">Open the site</a> · <a href="https://hmgaspar.github.io/mitos/?lang=pt">Abrir o site em português</a> · <a href="https://hmgaspar.github.io/mitos/?lang=lt">Atidaryti svetainę lietuviškai</a></sub>
+</p>
+
+<p align="center">
 <a href="docs/screenshots/timeline.jpg"><img src="docs/screenshots/timeline.jpg" alt="The timeline of Greek myth, with characters and the lines between them" width="100%"></a>
 </p>
 
@@ -15,6 +20,8 @@
 <a id="english"></a>
 
 # English
+
+🌐 **Live site:** <https://hmgaspar.github.io/mitos/>
 
 - [What it is](#what-it-is)
 - [A tour](#a-tour)
@@ -179,7 +186,7 @@ To check the data after editing: `python3 check.py`. It confirms that every conn
 1. Create a repository and upload the **contents** of this folder, so that `index.html` is at the top level (not inside another folder).
 2. Make sure the empty file `.nojekyll` is there. It tells GitHub not to process the site.
 3. In the repository, go to **Settings → Pages**, choose *Deploy from a branch*, pick your main branch and the `/ (root)` folder, and save.
-4. After a minute the site is at `https://<your-user>.github.io/<your-repository>/`.
+4. After a minute the site is at `https://hmgaspar.github.io/mitos/`.
 
 All paths in the site are relative, so it works from a sub-folder, and no setting needs to change. The one outside dependency is Google Fonts (Alegreya, Alegreya Sans, GFS Didot); without internet the site falls back to the system fonts.
 
@@ -221,6 +228,8 @@ To add or change a character, a connection, a story, a place, a word or a whole 
 # Português (Brasil)
 
 <p align="center"><a href="#english">English</a> · <b>Português (Brasil)</b> · <a href="#lietuviskai">Lietuviškai</a></p>
+
+🌐 **Site no ar:** <https://hmgaspar.github.io/mitos/?lang=pt>
 
 - [O que é](#o-que-é)
 - [Um passeio](#um-passeio)
@@ -400,7 +409,7 @@ Para conferir os dados depois de editar: `python3 check.py`. Ele confirma que ca
 1. Crie um repositório e envie o **conteúdo** desta pasta, de modo que o `index.html` fique no nível de cima (e não dentro de outra pasta).
 2. Confira que o arquivo vazio `.nojekyll` está lá. Ele diz ao GitHub para não processar o site.
 3. No repositório, vá em **Settings → Pages**, escolha *Deploy from a branch*, selecione a branch principal e a pasta `/ (root)` e salve.
-4. Em um minuto o site fica em `https://<seu-usuário>.github.io/<seu-repositório>/`.
+4. Em um minuto o site fica em `https://hmgaspar.github.io/mitos/`.
 
 Todos os caminhos do site são relativos, então ele funciona dentro de uma subpasta, sem mudar nenhuma configuração. A única dependência externa é o Google Fonts (Alegreya, Alegreya Sans, GFS Didot); sem internet, o site usa as fontes do sistema.
 
@@ -442,6 +451,8 @@ Para acrescentar ou mudar um personagem, uma ligação, uma história, um lugar,
 # Lietuviškai
 
 <p align="center"><a href="#english">English</a> · <a href="#portugues">Português (Brasil)</a> · <b>Lietuviškai</b></p>
+
+🌐 **Svetainė internete:** <https://hmgaspar.github.io/mitos/?lang=lt>
 
 - [Kas tai](#kas-tai)
 - [Apžvalga](#apžvalga)
@@ -599,7 +610,7 @@ Duomenims patikrinti po redagavimo: `python3 check.py`. Jis patikrina, ar kiekvi
 1. Sukurkite saugyklą (repository) ir įkelkite šio aplanko **turinį**, kad `index.html` būtų aukščiausiame lygyje (o ne kitame aplanke).
 2. Įsitikinkite, kad yra tuščias failas `.nojekyll`. Jis nurodo GitHub neapdoroti svetainės.
 3. Saugykloje eikite į **Settings → Pages**, pasirinkite *Deploy from a branch*, pagrindinę šaką ir aplanką `/ (root)`, tada išsaugokite.
-4. Po minutės svetainė bus adresu `https://<jūsų-vardas>.github.io/<jūsų-saugykla>/`.
+4. Po minutės svetainė bus adresu `https://hmgaspar.github.io/mitos/`.
 
 Visi svetainės keliai santykiniai, todėl ji veikia ir pakatalogyje, nieko nekeičiant. Vienintelė išorinė priklausomybė yra Google Fonts (Alegreya, Alegreya Sans, GFS Didot); be interneto svetainė naudoja sistemos šriftus.
 
