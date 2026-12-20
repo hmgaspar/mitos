@@ -1,0 +1,477 @@
+{
+ "real": {
+  "coast": "coast-radivilias",
+  "places": [
+   {
+    "id": "r-vilnius",
+    "name": "Vilnius",
+    "lon": 25.28,
+    "lat": 54.69,
+    "kind": "known",
+    "rank": 1,
+    "icon": "medieval-gate",
+    "characters": [
+     "radvanas",
+     "gediminas",
+     "muses",
+     "mindaugas",
+     "lizdeika",
+     "vytenis",
+     "algirdas",
+     "mikalojus-juodasis",
+     "abramavicius"
+    ],
+    "note": "The Lithuanian capital, where the poem was printed in 1592. Radvanas tells how Gediminas founded it after his dream of an iron wolf.",
+    "source": "Radvanas, Radivilias"
+   },
+   {
+    "id": "r-rome",
+    "name": "Rome",
+    "lon": 12.5,
+    "lat": 41.9,
+    "kind": "known",
+    "rank": 1,
+    "icon": "ancient-columns",
+    "characters": [
+     "palemon",
+     "aeneas",
+     "libonus"
+    ],
+    "note": "The model for the whole poem, and in the legend the home Palemon had to flee.",
+    "source": "Radvanas, Radivilias"
+   },
+   {
+    "id": "r-athens",
+    "name": "Athens",
+    "lon": 23.73,
+    "lat": 37.98,
+    "kind": "known",
+    "rank": 2,
+    "icon": "greek-temple",
+    "characters": [
+     "musaeus"
+    ],
+    "note": "The home of the legendary poet Musaeus, who gives Radvila a prophecy in the poem.",
+    "source": "Radvanas, Radivilias"
+   },
+   {
+    "id": "r-palemon",
+    "name": "Palemon's Hill",
+    "lon": 23.35,
+    "lat": 55.07,
+    "kind": "traditional",
+    "rank": 2,
+    "icon": "ship-bow",
+    "characters": [
+     "palemon"
+    ],
+    "note": "In the legend Palemon and his people sail up the Nemunas and build a New Rome on a hill. Tradition points to the hill at Seredžius. This is a later tradition, not an ancient place.",
+    "source": "Lithuanian Chronicles"
+   },
+   {
+    "id": "r-grunwald",
+    "name": "Grunwald",
+    "lon": 20.12,
+    "lat": 53.48,
+    "kind": "known",
+    "rank": 2,
+    "icon": "crossed-swords",
+    "characters": [
+     "vytautas"
+    ],
+    "note": "The great victory of 1410 over the Teutonic Order. In the poem it is the example Radvila draws on.",
+    "source": "Radvanas, Radivilias"
+   },
+   {
+    "id": "r-birzai",
+    "name": "Biržai",
+    "lon": 24.75,
+    "lat": 56.2,
+    "kind": "known",
+    "rank": 2,
+    "icon": "stone-tower",
+    "characters": [
+     "radvila",
+     "jurgis",
+     "barbora-radviliene",
+     "radvila-perkunas",
+     "radvila-mikalojus"
+    ],
+    "note": "Seat of the Radvila family, of which Radvila the Red was duke.",
+    "source": "Radvanas, Radivilias"
+   },
+   {
+    "id": "r-tarvastu",
+    "name": "Tarvastu",
+    "lon": 25.78,
+    "lat": 58.28,
+    "kind": "known",
+    "rank": 2,
+    "icon": "broken-shield",
+    "characters": [
+     "radvila",
+     "modzevskis",
+     "kliukovskis"
+    ],
+    "note": "The castle taken in 1561, the first of the victories the poem celebrates.",
+    "source": "Radvanas, Radivilias"
+   },
+   {
+    "id": "r-ula",
+    "name": "Ula",
+    "lon": 29.27,
+    "lat": 55.2,
+    "kind": "known",
+    "rank": 1,
+    "icon": "dripping-sword",
+    "characters": [
+     "radvila",
+     "vytautas",
+     "grigalius",
+     "jonas-chod",
+     "zenovicius",
+     "kmita",
+     "korsakas",
+     "suiskis",
+     "astikas",
+     "bakai",
+     "koreckis",
+     "oborskis",
+     "poneckis",
+     "sanguska",
+     "sapiega-mikalojus",
+     "sokolinskis",
+     "solomereckis",
+     "stabrovskis",
+     "sveikovskis",
+     "tiskevicius",
+     "valminskis",
+     "uloje-zuve"
+    ],
+    "note": "The battle of 1564, Radvila's greatest victory over Muscovy. In the poem Vytautas appears to him before it.",
+    "source": "Radvanas, Radivilias"
+   },
+   {
+    "id": "r-polotsk",
+    "name": "Polotsk",
+    "lon": 28.77,
+    "lat": 55.49,
+    "kind": "known",
+    "rank": 2,
+    "icon": "stone-tower",
+    "characters": [
+     "radvila",
+     "ivan",
+     "davaina",
+     "glebavicius",
+     "golubickis",
+     "vezchleiskis",
+     "dorohostaiskis",
+     "batoras",
+     "bekesai"
+    ],
+    "note": "A great fortress on the Daugava. The siege of 1579 is one of the victories the poem celebrates.",
+    "source": "Radvanas, Radivilias"
+   },
+   {
+    "id": "r-luki",
+    "name": "Velikiye Luki",
+    "lon": 30.54,
+    "lat": 56.34,
+    "kind": "known",
+    "rank": 2,
+    "icon": "spears",
+    "characters": [
+     "radvila",
+     "zamoiskis"
+    ],
+    "note": "The siege of 1580, the last of the victories named in the poem's dedication.",
+    "source": "Radvanas, Radivilias"
+   },
+   {
+    "id": "r-moscow",
+    "name": "Moscow",
+    "lon": 37.62,
+    "lat": 55.75,
+    "kind": "known",
+    "rank": 1,
+    "icon": "imperial-crown",
+    "characters": [
+     "ivan",
+     "kurbskis",
+     "muratas"
+    ],
+    "note": "The seat of Ivan IV, whom the poem paints as Lithuania's greatest enemy.",
+    "source": "Radvanas, Radivilias"
+   },
+   {
+    "id": "r-kyiv",
+    "name": "Kyiv",
+    "lon": 30.52,
+    "lat": 50.45,
+    "kind": "known",
+    "rank": 2,
+    "icon": "imperial-crown",
+    "characters": [
+     "olga",
+     "sviatoslavas",
+     "kuretas",
+     "monomachas"
+    ],
+    "note": "The capital of Kyivan Rus’. Radvanas pictures the story of Olga, who ruled there in the 10th century, among the scenes of Radvila's shield.",
+    "source": "Radvanas, Radivilias"
+   },
+   {
+    "id": "r-kaunas",
+    "name": "Kaunas",
+    "lon": 54.9,
+    "lat": 23.89,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "kunas"
+    ],
+    "note": "Where the Nemunas and Neris meet. In the legend Palemon's line settled here; Radvanas places many Lithuanian rulers around it.",
+    "source": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)"
+   },
+   {
+    "id": "r-kernave",
+    "name": "Kernavė",
+    "lon": 54.89,
+    "lat": 24.85,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "narimantas",
+     "mindaugas",
+     "daumantas",
+     "traidenis"
+    ],
+    "note": "An early capital on the Neris. Ruler legends and Gediminas's dynasty are tied to it.",
+    "source": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)"
+   },
+   {
+    "id": "r-navahrudak",
+    "name": "Navahrudak (Naugardukas)",
+    "lon": 53.6,
+    "lat": 25.82,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "romantas",
+     "mingaila",
+     "skirmantas",
+     "balaklajus"
+    ],
+    "note": "Mindaugas's early seat; later the voivodeship of the Radvilas.",
+    "source": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)"
+   },
+   {
+    "id": "r-trakai",
+    "name": "Trakai",
+    "lon": 54.64,
+    "lat": 24.93,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "kestutis"
+    ],
+    "note": "Island-castle residence of Kęstutis and Vytautas.",
+    "source": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)"
+   },
+   {
+    "id": "r-lublin",
+    "name": "Lublin",
+    "lon": 51.25,
+    "lat": 22.57,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "zygimantas-augustas"
+    ],
+    "note": "Polish border land where Leszek the Black held back Lithuanian raids; the 1569 Union was signed here.",
+    "source": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)"
+   },
+   {
+    "id": "r-krakow",
+    "name": "Kraków",
+    "lon": 50.06,
+    "lat": 19.94,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "aldona",
+     "kazimieras",
+     "lesekas",
+     "jogaila",
+     "zygimantas-senasis",
+     "albrechtas"
+    ],
+    "note": "The Polish royal capital; Sigismund the Old, Albrecht and Báthory are tied to it.",
+    "source": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)"
+   },
+   {
+    "id": "r-riga",
+    "name": "Riga",
+    "lon": 56.95,
+    "lat": 24.11,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "lanskis",
+     "vilhelmas",
+     "furstenbergas",
+     "ketleris",
+     "magnus"
+    ],
+    "note": "Seat of the Archbishop and the Livonian struggle of 1556–1561.",
+    "source": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)"
+   },
+   {
+    "id": "r-orsha",
+    "name": "Orsha",
+    "lon": 54.51,
+    "lat": 30.4,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "ostrogiskis",
+     "serebrianas",
+     "visnioveckis"
+    ],
+    "note": "Eastern border town; Radvila drives the second Muscovite army from here.",
+    "source": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)"
+   },
+   {
+    "id": "r-cesis",
+    "name": "Cēsis",
+    "lon": 57.31,
+    "lat": 25.27,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "sapiega-andrius"
+    ],
+    "note": "Livonian castle town, scene of Andrzej Sapieha's later victory (1578).",
+    "source": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)"
+   },
+   {
+    "id": "r-vorskla",
+    "name": "Vorskla River",
+    "lon": 49.6,
+    "lat": 34.5,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "tamerlanas"
+    ],
+    "note": "Where Tamerlane's army beat Vytautas in 1399.",
+    "source": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)"
+   },
+   {
+    "id": "r-starodub",
+    "name": "Starodub",
+    "lon": 52.6,
+    "lat": 32.8,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "ovcina"
+    ],
+    "note": "Frontier fortress that Ovchina held against the Radvilas in 1535.",
+    "source": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)"
+   }
+  ],
+  "journeys": [
+   {
+    "id": "r-campaigns",
+    "title": "Radvila's campaigns",
+    "intro": "The victories against Muscovy that the poem celebrates, in the order of the dates.",
+    "stops": [
+     {
+      "place": "r-vilnius",
+      "title": "Vilnius",
+      "text": "The hetman's army gathers in the capital."
+     },
+     {
+      "place": "r-tarvastu",
+      "title": "Tarvastu, 1561",
+      "text": "The first victory the poem sings: the castle in Livonia is taken."
+     },
+     {
+      "place": "r-ula",
+      "title": "Ula, 1564",
+      "text": "The greatest victory. Vytautas appears in a vision and Radvila wins the day."
+     },
+     {
+      "place": "r-polotsk",
+      "title": "Polotsk, 1579",
+      "text": "The fortress on the Daugava falls after a siege."
+     },
+     {
+      "place": "r-luki",
+      "title": "Velikiye Luki, 1580",
+      "text": "The last of the victories in the dedication."
+     }
+    ]
+   },
+   {
+    "id": "r-roots",
+    "title": "The Roman roots",
+    "intro": "The legend of Palemon, from Rome to Vilnius.",
+    "stops": [
+     {
+      "place": "r-rome",
+      "title": "Rome",
+      "text": "In the chronicle version, Palemon flees Rome because he fears the emperor Nero."
+     },
+     {
+      "place": "r-palemon",
+      "title": "Palemon's Hill",
+      "text": "He sails up the Nemunas to the river Dubysa and plans a New Rome on a tall hill.",
+      "via": [
+       [
+        17,
+        44
+       ],
+       [
+        20,
+        50
+       ]
+      ]
+     },
+     {
+      "place": "r-vilnius",
+      "title": "Vilnius",
+      "text": "His descendants rule Lithuania. In the poem Gediminas founds the capital where he dreamed of the iron wolf."
+     }
+    ]
+   }
+  ],
+  "home": [
+   [
+    19,
+    51
+   ],
+   [
+    38,
+    58.5
+   ]
+  ],
+  "homeLabel": "Baltic lands",
+  "title": "Places of the Radivilias",
+  "intro": "Lithuania and its neighbours, with Rome and Athens at the edge of the map.",
+  "pz": 330
+ }
+}

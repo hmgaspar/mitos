@@ -1,0 +1,3930 @@
+[
+ {
+  "id": "chaos",
+  "name": "Chaos",
+  "greek": "Χάος",
+  "icon": "vortex",
+  "when": 0.0,
+  "row": 3,
+  "role": "The first gap",
+  "summary": "The yawning space that exists before anything else. Gaia, the earth, appears after it.",
+  "ancient": "Hesiod, Theogony 116",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chaos_(cosmogony)",
+  "theoi": "https://www.theoi.com/Protogenos/Khaos.html",
+  "aka": "the first of all",
+  "intro": "Not a god with a face but the yawning gap that existed before anything else. The oldest account of the world begins simply by saying that first there was Chaos.",
+  "tags": [
+   "primordial",
+   "deity"
+  ]
+ },
+ {
+  "id": "gaia",
+  "name": "Gaia",
+  "greek": "Γαῖα",
+  "icon": "earth-africa-europe",
+  "when": 1.6,
+  "row": 2,
+  "role": "The earth",
+  "summary": "The earth itself and mother of the first generations. She repeatedly sides with a son against the ruler of the day.",
+  "ancient": "Hesiod, Theogony 116–187",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gaia",
+  "theoi": "https://www.theoi.com/Protogenos/Gaia.html",
+  "aka": "broad-breasted Earth",
+  "intro": "The earth as a living goddess, ancestor of gods, giants and monsters. She is generous and patient, but turns against any ruler who wrongs her children.",
+  "symbols": "Fruit, the earth itself",
+  "roman": "Terra",
+  "tags": [
+   "primordial",
+   "deity"
+  ]
+ },
+ {
+  "id": "uranus",
+  "name": "Uranus",
+  "greek": "Οὐρανός",
+  "icon": "sun-cloud",
+  "when": 2.1,
+  "row": 5,
+  "role": "The sky",
+  "summary": "The sky, Gaia's son and partner. He hides their children inside the earth until Cronus strikes him down.",
+  "ancient": "Hesiod, Theogony 126–210",
+  "wikipedia": "https://en.wikipedia.org/wiki/Uranus_(mythology)",
+  "theoi": "https://www.theoi.com/Protogenos/Ouranos.html",
+  "aka": "starry Sky",
+  "intro": "The sky, born from Earth to cover her completely. He is the first ruler of the world and a harsh father.",
+  "symbols": "The vault of stars",
+  "roman": "Caelus",
+  "tags": [
+   "primordial",
+   "deity"
+  ]
+ },
+ {
+  "id": "cronus",
+  "name": "Cronus",
+  "greek": "Κρόνος",
+  "icon": "sickle",
+  "when": 3.2,
+  "row": 3,
+  "role": "King of the Titans",
+  "summary": "Youngest of the Titans. He takes power from his father, then swallows his own children for fear of the same fate.",
+  "ancient": "Hesiod, Theogony 453–506",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cronus",
+  "theoi": "https://www.theoi.com/Titan/TitanKronos.html",
+  "aka": "crooked-counselling",
+  "intro": "The youngest and boldest of the Titans, cunning and suspicious. Later poets also remember his reign as a golden age.",
+  "symbols": "Sickle",
+  "home": "Mount Othrys",
+  "roman": "Saturn",
+  "image": {
+   "src": "img/1925-1286.jpg",
+   "title": "Print: Saturn, the Roman counterpart of Cronus",
+   "date": "1547",
+   "credit": "Cleveland Museum of Art, 1925.1286, CC0.",
+   "url": "https://clevelandart.org/art/1925.1286"
+  },
+  "tags": [
+   "titan",
+   "deity"
+  ]
+ },
+ {
+  "id": "rhea",
+  "name": "Rhea",
+  "greek": "Ῥέα",
+  "icon": "crenel-crown",
+  "when": 5.1,
+  "row": 5,
+  "role": "Titan mother",
+  "summary": "Titan wife of Cronus. She saves her youngest child by handing Cronus a stone wrapped like a baby.",
+  "ancient": "Hesiod, Theogony 453–491",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rhea_(mythology)",
+  "theoi": "https://www.theoi.com/Titan/TitanisRhea.html",
+  "aka": "mother of the gods",
+  "intro": "A Titan queen and mother of the first Olympians. She is remembered above all for protecting her youngest child.",
+  "symbols": "Lions, drum",
+  "roman": "Ops",
+  "tags": [
+   "titan",
+   "deity"
+  ]
+ },
+ {
+  "id": "aphrodite",
+  "name": "Aphrodite",
+  "greek": "Ἀφροδίτη",
+  "icon": "dove",
+  "when": 5.6,
+  "row": 0,
+  "role": "Love and beauty",
+  "summary": "Goddess of love and desire. Her promise to Paris leads to the Trojan War.",
+  "ancient": "Hesiod, Theogony 188–206",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aphrodite",
+  "theoi": "https://www.theoi.com/Olympios/Aphrodite.html",
+  "versions": "Hesiod has her born from the sea foam after Uranus is wounded. Homer calls her the daughter of Zeus and Dione.",
+  "image": {
+   "src": "img/1927-489.jpg",
+   "title": "Aphrodite",
+   "date": "400–200 BCE",
+   "credit": "Cleveland Museum of Art, 1927.489, CC0.",
+   "url": "https://clevelandart.org/art/1927.489",
+   "top": true
+  },
+  "aka": "golden, laughter-loving",
+  "intro": "Goddess of love and desire, whose power reaches even the other gods. She is charming, generous to favourites and dangerous to those who scorn her.",
+  "symbols": "Dove, apple, shell",
+  "home": "Cyprus, Cythera",
+  "roman": "Venus",
+  "tags": [
+   "olympian",
+   "deity"
+  ]
+ },
+ {
+  "id": "zeus",
+  "name": "Zeus",
+  "greek": "Ζεύς",
+  "icon": "lightning-arc",
+  "when": 8.8,
+  "row": 3,
+  "role": "King of the gods",
+  "summary": "Ruler of Olympus and the sky. His many children link almost every family in Greek myth.",
+  "ancient": "Hesiod, Theogony 468–506",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zeus",
+  "theoi": "https://www.theoi.com/Olympios/Zeus.html",
+  "image": {
+   "src": "img/1928-196.jpg",
+   "title": "Statuette of Tinia, the Etruscan Zeus",
+   "date": "about 500 BCE, perhaps with modern patina",
+   "credit": "Cleveland Museum of Art, 1928.196, CC0.",
+   "url": "https://clevelandart.org/art/1928.196",
+   "top": true
+  },
+  "aka": "cloud-gatherer, father of gods and men",
+  "intro": "Ruler of the sky and of the other gods, guardian of oaths, kings and guests. He is powerful and just by turns, and famous for his many loves.",
+  "symbols": "Thunderbolt, eagle, oak",
+  "home": "Mount Olympus",
+  "roman": "Jupiter",
+  "tags": [
+   "olympian",
+   "deity"
+  ]
+ },
+ {
+  "id": "hera",
+  "name": "Hera",
+  "greek": "Ἥρα",
+  "icon": "crown",
+  "when": 7.7,
+  "row": 6,
+  "role": "Queen of the gods",
+  "summary": "Goddess of marriage, wife and sister of Zeus. She often pursues his other lovers and their children.",
+  "ancient": "Hesiod, Theogony 921–923",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hera",
+  "theoi": "https://www.theoi.com/Olympios/Hera.html",
+  "image": {
+   "src": "img/1966-131.jpg",
+   "title": "Cameo of Zeus and Hera enthroned",
+   "date": "late 1800s",
+   "credit": "Cleveland Museum of Art, 1966.131, CC0.",
+   "url": "https://clevelandart.org/art/1966.131"
+  },
+  "aka": "ox-eyed, white-armed",
+  "intro": "Goddess of marriage and queen of Olympus. She is proud, loyal to her own favourites and unforgiving to rivals.",
+  "symbols": "Peacock, crown, sceptre",
+  "home": "Mount Olympus, Argos",
+  "roman": "Juno",
+  "tags": [
+   "olympian",
+   "deity"
+  ]
+ },
+ {
+  "id": "poseidon",
+  "name": "Poseidon",
+  "greek": "Ποσειδῶν",
+  "icon": "trident",
+  "when": 12.5,
+  "row": 5,
+  "role": "The sea",
+  "summary": "Brother of Zeus, lord of the sea and of earthquakes. A dangerous god to offend.",
+  "ancient": "Homer, Iliad 15.187–193",
+  "wikipedia": "https://en.wikipedia.org/wiki/Poseidon",
+  "theoi": "https://www.theoi.com/Olympios/Poseidon.html",
+  "image": {
+   "src": "img/1929-911-b.jpg",
+   "title": "Coin with Poseidon and his trident (reverse)",
+   "date": "about 300–295 BCE",
+   "credit": "Cleveland Museum of Art, 1929.911.b, CC0.",
+   "url": "https://clevelandart.org/art/1929.911.b"
+  },
+  "aka": "earth-shaker",
+  "intro": "Lord of the sea, of earthquakes and of horses. He is quick to anger and slow to forget an insult.",
+  "symbols": "Trident, horse, bull",
+  "home": "The sea",
+  "roman": "Neptune",
+  "tags": [
+   "olympian",
+   "deity"
+  ]
+ },
+ {
+  "id": "hades",
+  "name": "Hades",
+  "greek": "ᾍδης",
+  "icon": "hades-symbol",
+  "when": 10.9,
+  "row": 6,
+  "role": "The underworld",
+  "summary": "Brother of Zeus and ruler of the dead.",
+  "ancient": "Homeric Hymn to Demeter",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hades",
+  "theoi": "https://www.theoi.com/Khthonios/Haides.html",
+  "aka": "host of many",
+  "intro": "Ruler of the dead and of the wealth under the ground. He is stern and rarely leaves his kingdom, but he is not an evil god.",
+  "symbols": "Key, cap of invisibility, Cerberus",
+  "home": "The underworld",
+  "roman": "Pluto, Dis",
+  "image": {
+   "src": "img/2017-276.jpg",
+   "title": "Print: The abduction of Proserpina (Persephone) by Pluto (Hades)",
+   "date": "1803",
+   "credit": "Cleveland Museum of Art, 2017.276, CC0.",
+   "url": "https://clevelandart.org/art/2017.276"
+  },
+  "tags": [
+   "deity"
+  ]
+ },
+ {
+  "id": "demeter",
+  "name": "Demeter",
+  "greek": "Δημήτηρ",
+  "icon": "wheat",
+  "when": 10.4,
+  "row": 4,
+  "role": "Grain and harvest",
+  "summary": "Goddess of the harvest. While she grieves for her daughter, nothing grows.",
+  "ancient": "Homeric Hymn to Demeter",
+  "wikipedia": "https://en.wikipedia.org/wiki/Demeter",
+  "theoi": "https://www.theoi.com/Olympios/Demeter.html",
+  "image": {
+   "src": "img/1926-521.jpg",
+   "title": "Figurine of Demeter with a pig",
+   "date": "400s BCE",
+   "credit": "Cleveland Museum of Art, 1926.521, CC0.",
+   "url": "https://clevelandart.org/art/1926.521",
+   "top": true
+  },
+  "aka": "giver of grain",
+  "intro": "Goddess of crops and of the cycle of the year. Her mysteries at Eleusis offered people hope about death.",
+  "symbols": "Wheat, torch",
+  "home": "Eleusis",
+  "roman": "Ceres",
+  "tags": [
+   "olympian",
+   "deity"
+  ]
+ },
+ {
+  "id": "athena",
+  "name": "Athena",
+  "greek": "Ἀθηνᾶ",
+  "icon": "barn-owl",
+  "when": 13.0,
+  "row": 0,
+  "role": "Wisdom and war craft",
+  "summary": "Born from the head of Zeus. She guides heroes such as Perseus and Odysseus.",
+  "ancient": "Hesiod, Theogony 886–900, 924–926",
+  "wikipedia": "https://en.wikipedia.org/wiki/Athena",
+  "theoi": "https://www.theoi.com/Olympios/Athena.html",
+  "image": {
+   "src": "img/2022-42.jpg",
+   "title": "Lekythos with Athena between cocks and officials",
+   "date": "500–485 BCE",
+   "credit": "Cleveland Museum of Art, 2022.42, CC0.",
+   "url": "https://clevelandart.org/art/2022.42"
+  },
+  "aka": "grey-eyed, Pallas",
+  "intro": "Goddess of wisdom, weaving and disciplined war. She favours clever and steady people, and Odysseus above all.",
+  "symbols": "Owl, olive, aegis, spear",
+  "home": "Athens",
+  "roman": "Minerva",
+  "tags": [
+   "olympian",
+   "deity"
+  ]
+ },
+ {
+  "id": "persephone",
+  "name": "Persephone",
+  "greek": "Περσεφόνη",
+  "icon": "apple-seeds",
+  "when": 14.1,
+  "row": 6,
+  "role": "Queen of the underworld",
+  "summary": "Daughter of Demeter, carried off by Hades. She spends part of each year below and part above.",
+  "ancient": "Homeric Hymn to Demeter",
+  "wikipedia": "https://en.wikipedia.org/wiki/Persephone",
+  "aka": "the Maiden (Kore)",
+  "intro": "Daughter of the harvest and queen of the dead. She belongs to both worlds and spends part of the year in each.",
+  "symbols": "Pomegranate, torch",
+  "home": "The underworld and the earth",
+  "roman": "Proserpina",
+  "image": {
+   "src": "img/2023-103.jpg",
+   "title": "Plaque with Persephone making her bridal bed",
+   "date": "about 490–450 BCE",
+   "credit": "Cleveland Museum of Art, 2023.103, CC0.",
+   "url": "https://clevelandart.org/art/2023.103"
+  },
+  "tags": [
+   "deity"
+  ]
+ },
+ {
+  "id": "apollo",
+  "name": "Apollo",
+  "greek": "Ἀπόλλων",
+  "icon": "lyre",
+  "when": 16.0,
+  "row": 0,
+  "role": "Music, prophecy, archery",
+  "summary": "Twin of Artemis and god of the oracle at Delphi. He sides with Troy in the war.",
+  "ancient": "Homeric Hymn to Apollo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Apollo",
+  "theoi": "https://www.theoi.com/Olympios/Apollon.html",
+  "image": {
+   "src": "img/2004-30.jpg",
+   "title": "The Cleveland Apollo",
+   "date": "about 350–200 BCE",
+   "credit": "Cleveland Museum of Art, 2004.30, CC0.",
+   "url": "https://clevelandart.org/art/2004.30",
+   "top": true
+  },
+  "aka": "far-shooter, Phoebus",
+  "intro": "God of music, prophecy, healing and also of plague. He stands for order and measure, and speaks through his oracle at Delphi.",
+  "symbols": "Lyre, bow, laurel",
+  "home": "Delphi, Delos",
+  "roman": "Apollo",
+  "tags": [
+   "olympian",
+   "deity"
+  ]
+ },
+ {
+  "id": "artemis",
+  "name": "Artemis",
+  "greek": "Ἄρτεμις",
+  "icon": "deer",
+  "when": 16.5,
+  "row": 2,
+  "role": "The hunt",
+  "summary": "Goddess of hunting and wild places. Her anger holds the Greek fleet at Aulis.",
+  "ancient": "Homeric Hymn to Apollo 14–18",
+  "wikipedia": "https://en.wikipedia.org/wiki/Artemis",
+  "theoi": "https://www.theoi.com/Olympios/Artemis.html",
+  "image": {
+   "src": "img/1916-983.jpg",
+   "title": "Coin with the head of Artemis (reverse)",
+   "date": "about 485–480 BCE",
+   "credit": "Cleveland Museum of Art, 1916.983, CC0.",
+   "url": "https://clevelandart.org/art/1916.983"
+  },
+  "aka": "mistress of animals",
+  "intro": "The virgin huntress who protects young animals and girls. She guards her privacy and punishes anyone who breaks it.",
+  "symbols": "Bow, deer, crescent moon",
+  "home": "The wild mountains",
+  "roman": "Diana",
+  "tags": [
+   "olympian",
+   "deity"
+  ]
+ },
+ {
+  "id": "hephaestus",
+  "name": "Hephaestus",
+  "greek": "Ἥφαιστος",
+  "icon": "anvil",
+  "when": 29.1,
+  "row": 6,
+  "role": "Smith of the gods",
+  "summary": "The craftsman god. He shapes the first woman and forges new armour for Achilles.",
+  "ancient": "Homer, Iliad 18",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hephaestus",
+  "theoi": "https://www.theoi.com/Olympios/Hephaistos.html",
+  "versions": "Hesiod says Hera bore him alone. Homer treats Zeus as his father.",
+  "aka": "the lame smith",
+  "intro": "God of fire and metalwork, the great maker among the gods. He is lame, patient and far cleverer than those who laugh at him.",
+  "symbols": "Hammer, anvil, tongs",
+  "home": "Lemnos, his forge",
+  "roman": "Vulcan",
+  "image": {
+   "src": "img/2017-212.jpg",
+   "title": "Drawing: Venus (Aphrodite) at the forge of Vulcan (Hephaestus)",
+   "date": "1700s",
+   "credit": "Cleveland Museum of Art, 2017.212, CC0.",
+   "url": "https://clevelandart.org/art/2017.212"
+  },
+  "tags": [
+   "olympian",
+   "deity"
+  ]
+ },
+ {
+  "id": "hermes",
+  "name": "Hermes",
+  "greek": "Ἑρμῆς",
+  "icon": "caduceus",
+  "when": 31.8,
+  "row": 5,
+  "role": "Messenger of the gods",
+  "summary": "Quick-witted messenger, guide of travellers and of the dead.",
+  "ancient": "Homeric Hymn to Hermes",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hermes",
+  "theoi": "https://www.theoi.com/Olympios/Hermes.html",
+  "image": {
+   "src": "img/1915-559.jpg",
+   "title": "Circular altar with Hermes and Pallas Athena",
+   "date": "100 BCE–100 CE",
+   "credit": "Cleveland Museum of Art, 1915.559, CC0.",
+   "url": "https://clevelandart.org/art/1915.559"
+  },
+  "aka": "guide of souls, slayer of Argus",
+  "intro": "Messenger of the gods and patron of travellers, traders and thieves. Quick and friendly, he crosses every border, including the one to the dead.",
+  "symbols": "Winged sandals, herald's staff",
+  "home": "Born on Mount Cyllene",
+  "roman": "Mercury",
+  "tags": [
+   "olympian",
+   "deity"
+  ]
+ },
+ {
+  "id": "prometheus",
+  "name": "Prometheus",
+  "greek": "Προμηθεύς",
+  "icon": "fire",
+  "when": 36.0,
+  "row": 4,
+  "role": "Friend of humankind",
+  "summary": "A Titan's son who steals fire for people and pays for it chained to a rock.",
+  "ancient": "Hesiod, Theogony 507–616",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prometheus",
+  "theoi": "https://www.theoi.com/Titan/TitanPrometheus.html",
+  "image": {
+   "src": "img/1991-254.jpg",
+   "title": "Print: Prometheus",
+   "date": "early 1900s",
+   "credit": "Cleveland Museum of Art, 1991.254, CC0.",
+   "url": "https://clevelandart.org/art/1991.254"
+  },
+  "aka": "forethinker",
+  "intro": "A Titan whose name means thinking ahead. Clever and defiant, he takes the side of human beings against Zeus.",
+  "symbols": "Fire in a fennel stalk, eagle",
+  "tags": [
+   "titan",
+   "deity"
+  ]
+ },
+ {
+  "id": "pandora",
+  "name": "Pandora",
+  "greek": "Πανδώρα",
+  "icon": "locked-chest",
+  "when": 44.1,
+  "row": 4,
+  "role": "The first woman",
+  "summary": "Made on the order of Zeus. When she opens her jar, troubles escape into the world and only Hope stays inside.",
+  "ancient": "Hesiod, Works and Days 54–105",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pandora",
+  "versions": "The famous box was a large storage jar in Hesiod.",
+  "aka": "all gifts",
+  "intro": "The first woman, made by the gods with a gift from each of them. The famous box was originally a large storage jar.",
+  "symbols": "A great jar",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "epimetheus",
+  "name": "Epimetheus",
+  "greek": "Ἐπιμηθεύς",
+  "icon": "person",
+  "when": 37.9,
+  "row": 6,
+  "role": "Brother of Prometheus",
+  "summary": "His name means afterthought. He accepts Pandora despite his brother's warning.",
+  "ancient": "Hesiod, Works and Days 83–89",
+  "wikipedia": "https://en.wikipedia.org/wiki/Epimetheus",
+  "aka": "afterthinker",
+  "intro": "His name means thinking too late, and he lives up to it. He is the opposite of his brother.",
+  "tags": [
+   "titan",
+   "deity"
+  ]
+ },
+ {
+  "id": "europa",
+  "name": "Europa",
+  "greek": "Εὐρώπη",
+  "icon": "charging-bull",
+  "when": 40.2,
+  "row": 2,
+  "role": "Princess of Phoenicia",
+  "summary": "Carried across the sea to Crete by Zeus in the shape of a bull.",
+  "ancient": "Apollodorus, Library 3.1.1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Europa_(consort_of_Zeus)",
+  "image": {
+   "src": "img/1929-978.jpg",
+   "title": "Wine jug with Europa on the bull",
+   "date": "about 530 BCE",
+   "credit": "Cleveland Museum of Art, 1929.978, CC0.",
+   "url": "https://clevelandart.org/art/1929.978"
+  },
+  "aka": "of the wide face",
+  "intro": "A princess from the eastern coast whose name was later given to a continent.",
+  "symbols": "Bull",
+  "home": "Tyre in Phoenicia",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "cadmus",
+  "name": "Cadmus",
+  "greek": "Κάδμος",
+  "icon": "snake",
+  "when": 43.0,
+  "row": 1,
+  "role": "Founder of Thebes",
+  "summary": "Sent to find his sister Europa, he ends up founding the city of Thebes.",
+  "ancient": "Apollodorus, Library 3.1.1, 3.4",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cadmus",
+  "aka": "dragon-slayer",
+  "intro": "A Phoenician prince turned city founder, credited by the Greeks with bringing them the alphabet.",
+  "symbols": "Spear, serpent",
+  "home": "Tyre, then Thebes",
+  "image": {
+   "src": "img/1950-156.jpg",
+   "title": "Plate with the myth of Cadmus",
+   "date": "1526",
+   "credit": "Cleveland Museum of Art, 1950.156, CC0.",
+   "url": "https://clevelandart.org/art/1950.156"
+  },
+  "tags": [
+   "hero",
+   "mortal",
+   "thebes"
+  ]
+ },
+ {
+  "id": "semele",
+  "name": "Semele",
+  "greek": "Σεμέλη",
+  "icon": "flame",
+  "when": 45.1,
+  "row": 0,
+  "role": "Princess of Thebes",
+  "summary": "Mother of Dionysus. She asks to see Zeus in his full glory and is burned by it.",
+  "ancient": "Apollodorus, Library 3.4.3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Semele",
+  "intro": "A mortal princess, daughter of the founder of Thebes, who is loved by Zeus.",
+  "symbols": "Thunderbolt",
+  "home": "Thebes",
+  "tags": [
+   "mortal",
+   "thebes"
+  ]
+ },
+ {
+  "id": "dionysus",
+  "name": "Dionysus",
+  "greek": "Διόνυσος",
+  "icon": "grapes",
+  "when": 48.1,
+  "row": 0,
+  "role": "Wine and theatre",
+  "summary": "God of wine, born a second time from the thigh of Zeus.",
+  "ancient": "Euripides, Bacchae",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dionysus",
+  "theoi": "https://www.theoi.com/Olympios/Dionysos.html",
+  "image": {
+   "src": "img/1995-9.jpg",
+   "title": "Statuette of Dionysos",
+   "date": "50 BCE–50 CE",
+   "credit": "Cleveland Museum of Art, 1995.9, CC0.",
+   "url": "https://clevelandart.org/art/1995.9",
+   "top": true
+  },
+  "aka": "the loosener, Bacchus",
+  "intro": "God of wine, theatre and ecstasy. He brings joy to those who welcome him and madness to those who refuse.",
+  "symbols": "Vine, ivy, staff tipped with a pine cone",
+  "home": "Born at Thebes",
+  "roman": "Liber, Bacchus",
+  "tags": [
+   "olympian",
+   "deity"
+  ]
+ },
+ {
+  "id": "minos",
+  "name": "Minos",
+  "greek": "Μίνως",
+  "icon": "laurel-crown",
+  "when": 56.5,
+  "row": 5,
+  "role": "King of Crete",
+  "summary": "Son of Europa and king of Crete. After death he judges the dead.",
+  "ancient": "Apollodorus, Library 3.1.3–4",
+  "wikipedia": "https://en.wikipedia.org/wiki/Minos",
+  "aka": "lawgiver of Crete",
+  "intro": "A powerful sea king, remembered both as a wise lawgiver and as a tyrant.",
+  "symbols": "Sceptre, bull",
+  "home": "Knossos",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "danae",
+  "name": "Danaë",
+  "greek": "Δανάη",
+  "icon": "woman-elf-face",
+  "when": 50.7,
+  "row": 4,
+  "role": "Princess of Argos",
+  "summary": "Locked away by her father because of a prophecy about her son.",
+  "ancient": "Apollodorus, Library 2.4.1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Danaë",
+  "intro": "A princess shut away by her father because of a prophecy, patient and brave.",
+  "symbols": "Shower of gold",
+  "home": "Argos",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "perseus",
+  "name": "Perseus",
+  "greek": "Περσεύς",
+  "icon": "winged-sword",
+  "when": 54.4,
+  "row": 4,
+  "role": "Slayer of Medusa",
+  "summary": "With help from Athena and Hermes he beheads Medusa and rescues Andromeda.",
+  "ancient": "Apollodorus, Library 2.4.1–5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Perseus",
+  "image": {
+   "src": "img/1927-487.jpg",
+   "title": "Tapestry: Story of Perseus and Andromeda",
+   "date": "early 1500s",
+   "credit": "Cleveland Museum of Art, 1927.487, CC0.",
+   "url": "https://clevelandart.org/art/1927.487"
+  },
+  "intro": "One of the earliest of the great heroes, helped generously by the gods and unusually happy in his marriage.",
+  "symbols": "Winged sandals, curved blade, mirrored shield",
+  "home": "Argos, Mycenae",
+  "tags": [
+   "hero",
+   "mortal"
+  ]
+ },
+ {
+  "id": "medusa",
+  "name": "Medusa",
+  "greek": "Μέδουσα",
+  "icon": "medusa-head",
+  "when": 54.9,
+  "row": 6,
+  "role": "The Gorgon",
+  "summary": "A Gorgon whose gaze turns people to stone. Pegasus springs from her neck when she dies.",
+  "ancient": "Hesiod, Theogony 270–286",
+  "wikipedia": "https://en.wikipedia.org/wiki/Medusa",
+  "versions": "Ovid, a Roman poet, adds that she was once a woman cursed by Athena (Metamorphoses 4).",
+  "image": {
+   "src": "img/2021-3.jpg",
+   "title": "Roof tile with a Gorgon's head",
+   "date": "about 500 BCE",
+   "credit": "Cleveland Museum of Art, 2021.3, CC0.",
+   "url": "https://clevelandart.org/art/2021.3"
+  },
+  "intro": "One of three Gorgon sisters, and the only mortal one. Her face was later used on shields and doors to frighten evil away.",
+  "symbols": "Snakes for hair",
+  "home": "The far west",
+  "tags": [
+   "monster",
+   "metamorphosis"
+  ]
+ },
+ {
+  "id": "andromeda",
+  "name": "Andromeda",
+  "greek": "Ἀνδρομέδα",
+  "icon": "star-formation",
+  "when": 58.1,
+  "row": 6,
+  "role": "Rescued princess",
+  "summary": "Chained to a rock as an offering to a sea monster until Perseus frees her.",
+  "ancient": "Apollodorus, Library 2.4.3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Andromeda_(mythology)",
+  "intro": "A princess who pays for her mother's boast. She is remembered in the sky as a constellation.",
+  "symbols": "Chains, stars",
+  "home": "Ethiopia",
+  "image": {
+   "src": "img/1981-227.jpg",
+   "title": "Andromeda, terracotta figure",
+   "date": "about 1720–30",
+   "credit": "Cleveland Museum of Art, 1981.227, CC0.",
+   "url": "https://clevelandart.org/art/1981.227"
+  },
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "pasiphae",
+  "name": "Pasiphaë",
+  "greek": "Πασιφάη",
+  "icon": "sun",
+  "when": 57.0,
+  "row": 3,
+  "role": "Queen of Crete",
+  "summary": "Wife of Minos. A curse from Poseidon makes her love a bull.",
+  "ancient": "Apollodorus, Library 3.1.4",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pasiphaë",
+  "aka": "all-shining",
+  "intro": "Daughter of the Sun and queen of Crete, skilled in magic like others of her family.",
+  "symbols": "The sun",
+  "home": "Crete",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "daedalus",
+  "name": "Daedalus",
+  "greek": "Δαίδαλος",
+  "icon": "feathered-wing",
+  "when": 57.5,
+  "row": 1,
+  "role": "Master inventor",
+  "summary": "The craftsman who builds the Labyrinth and later escapes Crete on wings he made.",
+  "ancient": "Apollodorus, Library 3.15.8, Epitome 1.12–15",
+  "wikipedia": "https://en.wikipedia.org/wiki/Daedalus",
+  "aka": "the cunning craftsman",
+  "intro": "The model of the inventor: sculptor, architect and engineer. His skill solves problems and creates new ones.",
+  "symbols": "Wings, saw, thread",
+  "home": "Born in Athens",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "icarus",
+  "name": "Icarus",
+  "greek": "Ἴκαρος",
+  "icon": "feather",
+  "when": 62.2,
+  "row": 0,
+  "role": "Son of Daedalus",
+  "summary": "He flies too close to the sun, the wax in his wings melts and he falls into the sea.",
+  "ancient": "Ovid, Metamorphoses 8.183–235",
+  "wikipedia": "https://en.wikipedia.org/wiki/Icarus",
+  "image": {
+   "src": "img/1992-90.jpg",
+   "title": "Copy after Giulio Romano's Fall of Icarus",
+   "date": "after 1536",
+   "credit": "Cleveland Museum of Art, 1992.90, CC0.",
+   "url": "https://clevelandart.org/art/1992.90"
+  },
+  "intro": "The young son of Daedalus, now a symbol of daring that goes too far.",
+  "symbols": "Feathers, wax",
+  "home": "Crete",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "cocalus",
+  "name": "Cocalus",
+  "greek": "Κώκαλος",
+  "icon": "crenel-crown",
+  "when": 66.5,
+  "row": 0,
+  "role": "King in Sicily",
+  "summary": "King of Camicus. He shelters Daedalus, and Minos dies in his house.",
+  "ancient": "Apollodorus, Epitome 1.13–15",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cocalus",
+  "intro": "A Sicilian king who values a good craftsman and protects his guest by cunning.",
+  "symbols": "Sceptre",
+  "home": "Camicus in Sicily",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "minotaur",
+  "name": "Minotaur",
+  "greek": "Μινώταυρος",
+  "icon": "minotaur",
+  "when": 61.7,
+  "row": 2,
+  "role": "Bull-headed son of Crete",
+  "summary": "Half man and half bull, shut inside the Labyrinth.",
+  "ancient": "Apollodorus, Library 3.1.4",
+  "wikipedia": "https://en.wikipedia.org/wiki/Minotaur",
+  "image": {
+   "src": "img/theseus-fight.jpg",
+   "title": "Theseus fights the Minotaur, detail of a water jar",
+   "date": "about 520 BCE",
+   "credit": "Cleveland Museum of Art, 1975.1, CC0.",
+   "url": "https://clevelandart.org/art/1975.1",
+   "shared": true
+  },
+  "aka": "Asterion, the bull of Minos",
+  "intro": "Half man and half bull, shut away from birth. His real name, Asterion, means starry.",
+  "symbols": "Horns, labyrinth",
+  "home": "The Labyrinth",
+  "tags": [
+   "monster"
+  ]
+ },
+ {
+  "id": "aegeus",
+  "name": "Aegeus",
+  "greek": "Αἰγεύς",
+  "icon": "ancient-columns",
+  "when": 63.3,
+  "row": 6,
+  "role": "King of Athens",
+  "summary": "Father of Theseus. He throws himself into the sea when he believes his son is dead.",
+  "ancient": "Plutarch, Theseus",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aegeus",
+  "versions": "Some accounts make Poseidon the true father of Theseus.",
+  "intro": "A king long without an heir. The Aegean Sea is said to carry his name.",
+  "symbols": "Sail, sword and sandals under a rock",
+  "home": "Athens",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "ariadne",
+  "name": "Ariadne",
+  "greek": "Ἀριάδνη",
+  "icon": "yarn",
+  "when": 64.4,
+  "row": 3,
+  "role": "Princess of Crete",
+  "summary": "She gives Theseus the thread that leads him out of the Labyrinth.",
+  "ancient": "Plutarch, Theseus 19–20",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ariadne",
+  "versions": "In many versions Dionysus finds her on Naxos and marries her.",
+  "aka": "the most holy",
+  "intro": "A Cretan princess who is clever and decisive in love. Her thread is still a name for any way out of a puzzle.",
+  "symbols": "Thread, crown of stars",
+  "home": "Knossos, later Naxos",
+  "image": {
+   "src": "img/2013-51.jpg",
+   "title": "Bacchus (Dionysus) and Ariadne",
+   "date": "1808–11",
+   "credit": "Cleveland Museum of Art, 2013.51, CC0.",
+   "url": "https://clevelandart.org/art/2013.51"
+  },
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "theseus",
+  "name": "Theseus",
+  "greek": "Θησεύς",
+  "icon": "broadsword",
+  "when": 65.4,
+  "row": 5,
+  "role": "Hero of Athens",
+  "summary": "The great hero of Athens, best known for killing the Minotaur.",
+  "ancient": "Plutarch, Theseus",
+  "wikipedia": "https://en.wikipedia.org/wiki/Theseus",
+  "image": {
+   "src": "img/theseus-fight.jpg",
+   "title": "Theseus fights the Minotaur, detail of a water jar",
+   "date": "about 520 BCE",
+   "credit": "Cleveland Museum of Art, 1975.1, CC0.",
+   "url": "https://clevelandart.org/art/1975.1",
+   "shared": true
+  },
+  "aka": "hero of Athens",
+  "intro": "The Athenians' own hero, clearer of bandits and monsters and later their king. Brave and quick, he is not always faithful.",
+  "symbols": "Sword, club",
+  "home": "Born at Troezen",
+  "tags": [
+   "hero",
+   "mortal"
+  ]
+ },
+ {
+  "id": "alcmene",
+  "name": "Alcmene",
+  "greek": "Ἀλκμήνη",
+  "icon": "person",
+  "when": 64.9,
+  "row": 1,
+  "role": "Mother of Heracles",
+  "summary": "Granddaughter of Perseus and mother of Heracles.",
+  "ancient": "Apollodorus, Library 2.4.5–8",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alcmene",
+  "intro": "A virtuous and strong-minded woman, mother of the greatest of the heroes.",
+  "symbols": "The long night",
+  "home": "Thebes, Tiryns",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "heracles",
+  "name": "Heracles",
+  "greek": "Ἡρακλῆς",
+  "icon": "lion",
+  "when": 69.6,
+  "row": 2,
+  "role": "Strongest of the heroes",
+  "summary": "Known to the Romans as Hercules. He completes twelve labours and becomes a god after death.",
+  "ancient": "Apollodorus, Library 2.4.8–2.7",
+  "wikipedia": "https://en.wikipedia.org/wiki/Heracles",
+  "image": {
+   "src": "img/2000-6.jpg",
+   "title": "Statuette of Herakles",
+   "date": "510–500 BCE",
+   "credit": "Cleveland Museum of Art, 2000.6, CC0.",
+   "url": "https://clevelandart.org/art/2000.6",
+   "top": true
+  },
+  "aka": "glorious through Hera",
+  "intro": "The strongest of men, helper of many and a danger when his temper or madness takes him. After death he is received among the gods.",
+  "symbols": "Club, lion skin, bow",
+  "home": "Born at Thebes",
+  "roman": "Hercules",
+  "tags": [
+   "hero",
+   "mortal"
+  ]
+ },
+ {
+  "id": "jason",
+  "name": "Jason",
+  "greek": "Ἰάσων",
+  "icon": "sheep",
+  "when": 72.3,
+  "row": 5,
+  "role": "Leader of the Argonauts",
+  "summary": "He sails on the Argo to win the Golden Fleece.",
+  "ancient": "Apollonius, Argonautica",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jason",
+  "intro": "A prince who wins his goals more by charm and helpers than by his own strength.",
+  "symbols": "One sandal, golden fleece",
+  "home": "Iolcus",
+  "image": {
+   "src": "img/1946-400.jpg",
+   "title": "Print: Medea and Jason",
+   "date": "1539",
+   "credit": "Cleveland Museum of Art, 1946.400, CC0.",
+   "url": "https://clevelandart.org/art/1946.400"
+  },
+  "tags": [
+   "hero",
+   "mortal"
+  ]
+ },
+ {
+  "id": "medea",
+  "name": "Medea",
+  "greek": "Μήδεια",
+  "icon": "potion-ball",
+  "when": 78.1,
+  "row": 3,
+  "role": "Sorceress of Colchis",
+  "summary": "Her magic wins Jason the fleece. When he leaves her, her revenge is terrible.",
+  "ancient": "Euripides, Medea",
+  "wikipedia": "https://en.wikipedia.org/wiki/Medea",
+  "versions": "Before Euripides, some accounts blame the Corinthians for her children's deaths.",
+  "image": {
+   "src": "img/1991-1.jpg",
+   "title": "Mixing bowl with Medea in her chariot",
+   "date": "about 400 BCE",
+   "credit": "Cleveland Museum of Art, 1991.1, CC0.",
+   "url": "https://clevelandart.org/art/1991.1"
+  },
+  "aka": "the wise one",
+  "intro": "A foreign princess and priestess with great knowledge of drugs. She is one of the most powerful and troubling figures in Greek drama.",
+  "symbols": "Herbs, serpent chariot",
+  "home": "Colchis",
+  "tags": [
+   "mortal",
+   "sorcery"
+  ]
+ },
+ {
+  "id": "oedipus",
+  "name": "Oedipus",
+  "greek": "Οἰδίπους",
+  "icon": "all-seeing-eye",
+  "when": 77.0,
+  "row": 0,
+  "role": "King of Thebes",
+  "summary": "He solves the riddle of the Sphinx, then learns he has killed his father and married his mother.",
+  "ancient": "Sophocles, Oedipus the King",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oedipus",
+  "versions": "Homer's version has him keep ruling after the truth comes out.",
+  "image": {
+   "src": "img/2002-3.jpg",
+   "title": "Oedipus at Colonus",
+   "date": "1798",
+   "credit": "Cleveland Museum of Art, 2002.3, CC0.",
+   "url": "https://clevelandart.org/art/2002.3"
+  },
+  "aka": "swollen-foot",
+  "intro": "A brilliant solver of riddles who does not know the most important thing about himself.",
+  "symbols": "Staff, sphinx",
+  "home": "Born at Thebes, raised at Corinth",
+  "tags": [
+   "mortal",
+   "thebes"
+  ]
+ },
+ {
+  "id": "antigone",
+  "name": "Antigone",
+  "greek": "Ἀντιγόνη",
+  "icon": "tombstone",
+  "when": 89.1,
+  "row": 0,
+  "role": "Daughter of Oedipus",
+  "summary": "She buries her brother against the king's order and dies for it.",
+  "ancient": "Sophocles, Antigone",
+  "wikipedia": "https://en.wikipedia.org/wiki/Antigone",
+  "intro": "A young woman who puts duty to family and the gods above a king's order.",
+  "symbols": "A handful of earth",
+  "home": "Thebes",
+  "tags": [
+   "mortal",
+   "thebes"
+  ]
+ },
+ {
+  "id": "leda",
+  "name": "Leda",
+  "greek": "Λήδα",
+  "icon": "swan",
+  "when": 80.2,
+  "row": 0,
+  "role": "Queen of Sparta",
+  "summary": "Mother of Helen and Clytemnestra.",
+  "ancient": "Euripides, Helen 16–21",
+  "wikipedia": "https://en.wikipedia.org/wiki/Leda_(mythology)",
+  "image": {
+   "src": "img/2015-451.jpg",
+   "title": "Leda and the Swan",
+   "date": "about 1846–83",
+   "credit": "Cleveland Museum of Art, 2015.451, CC0.",
+   "url": "https://clevelandart.org/art/2015.451"
+  },
+  "intro": "A queen whose children, mortal and divine, are at the root of the Trojan War.",
+  "symbols": "Swan",
+  "home": "Sparta",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "peleus",
+  "name": "Peleus",
+  "greek": "Πηλεύς",
+  "icon": "spears",
+  "when": 84.9,
+  "row": 0,
+  "role": "Mortal husband of Thetis",
+  "summary": "A mortal king whose wedding to a sea goddess brings all the gods together.",
+  "ancient": "Apollodorus, Library 3.13",
+  "wikipedia": "https://en.wikipedia.org/wiki/Peleus",
+  "intro": "A good man given a goddess as a wife, an honour that brings him grief as well.",
+  "symbols": "Ash-wood spear",
+  "home": "Phthia",
+  "tags": [
+   "hero",
+   "mortal"
+  ]
+ },
+ {
+  "id": "thetis",
+  "name": "Thetis",
+  "greek": "Θέτις",
+  "icon": "big-wave",
+  "when": 89.6,
+  "row": 2,
+  "role": "Sea nymph",
+  "summary": "A sea goddess and the mother of Achilles.",
+  "ancient": "Homer, Iliad 18",
+  "wikipedia": "https://en.wikipedia.org/wiki/Thetis",
+  "image": {
+   "src": "img/2009-587.jpg",
+   "title": "Daumier, a comic view of the dipping of Achilles",
+   "date": "1842",
+   "credit": "Cleveland Museum of Art, 2009.587, CC0.",
+   "url": "https://clevelandart.org/art/2009.587"
+  },
+  "aka": "silver-footed",
+  "intro": "A sea nymph with real power among the gods and a mortal son she cannot save.",
+  "symbols": "Sea, dolphins",
+  "home": "The depths of the sea",
+  "tags": [
+   "deity",
+   "nymph"
+  ]
+ },
+ {
+  "id": "eris",
+  "name": "Eris",
+  "greek": "Ἔρις",
+  "icon": "shiny-apple",
+  "when": 87.5,
+  "row": 1,
+  "role": "Strife",
+  "summary": "Goddess of discord. She throws a golden apple among the goddesses.",
+  "ancient": "Apollodorus, Epitome 3.2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eris_(mythology)",
+  "aka": "sister of war",
+  "intro": "The spirit of quarrels. Small at first, says Homer, she grows until her head reaches the sky.",
+  "symbols": "Golden apple",
+  "roman": "Discordia",
+  "tags": [
+   "deity"
+  ]
+ },
+ {
+  "id": "priam",
+  "name": "Priam",
+  "greek": "Πρίαμος",
+  "icon": "imperial-crown",
+  "when": 88.0,
+  "row": 6,
+  "role": "King of Troy",
+  "summary": "The old king of Troy, who goes alone to Achilles to ask for his son's body.",
+  "ancient": "Homer, Iliad 24",
+  "wikipedia": "https://en.wikipedia.org/wiki/Priam",
+  "aka": "of the fine ash spear",
+  "intro": "The old king of a rich city, father of many children, gentle and dignified to the end.",
+  "symbols": "Sceptre",
+  "home": "Troy",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "paris",
+  "name": "Paris",
+  "greek": "Πάρις",
+  "icon": "bow-arrow",
+  "when": 91.5,
+  "row": 1,
+  "role": "Prince of Troy",
+  "summary": "Asked to judge which goddess is fairest, he chooses Aphrodite and the reward she offers.",
+  "ancient": "Apollodorus, Epitome 3.2–3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Paris_(mythology)",
+  "image": {
+   "src": "img/1984-14.jpg",
+   "title": "The Judgment of Paris",
+   "date": "1602",
+   "credit": "Cleveland Museum of Art, 1984.14, CC0.",
+   "url": "https://clevelandart.org/art/1984.14"
+  },
+  "aka": "also called Alexander",
+  "intro": "Handsome, charming and better with a bow than face to face. His choices bring the war on his own city.",
+  "symbols": "Bow, apple",
+  "home": "Troy",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "helen",
+  "name": "Helen",
+  "greek": "Ἑλένη",
+  "icon": "queen-crown",
+  "when": 92.0,
+  "row": 3,
+  "role": "Queen of Sparta",
+  "summary": "Called the most beautiful woman in the world. Her journey to Troy starts the war.",
+  "ancient": "Homer, Iliad 3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Helen_of_Troy",
+  "versions": "Some poets say only a phantom went to Troy while Helen waited in Egypt (Euripides, Helen).",
+  "image": {
+   "src": "img/1945-16.jpg",
+   "title": "Manuscript leaf: Priam meets Helen and Paris",
+   "date": "about 1470",
+   "credit": "Cleveland Museum of Art, 1945.16, CC0.",
+   "url": "https://clevelandart.org/art/1945.16"
+  },
+  "aka": "daughter of Zeus",
+  "intro": "The most beautiful woman of legend, clever and self-aware. The ancients argued whether to blame or pity her.",
+  "symbols": "Mirror, veil",
+  "home": "Sparta",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "menelaus",
+  "name": "Menelaus",
+  "greek": "Μενέλαος",
+  "icon": "centurion-helmet",
+  "when": 93.6,
+  "row": 2,
+  "role": "Husband of Helen",
+  "summary": "King of Sparta who calls on the Greek kings to bring Helen back.",
+  "ancient": "Homer, Iliad 3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Menelaus",
+  "aka": "red-haired, of the loud war cry",
+  "intro": "A decent and brave king, less forceful than his brother.",
+  "symbols": "Spear",
+  "home": "Sparta",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "agamemnon",
+  "name": "Agamemnon",
+  "greek": "Ἀγαμέμνων",
+  "icon": "winged-scepter",
+  "when": 94.1,
+  "row": 4,
+  "role": "Leader of the Greeks",
+  "summary": "King of Mycenae and commander of the Greek army.",
+  "ancient": "Aeschylus, Agamemnon",
+  "wikipedia": "https://en.wikipedia.org/wiki/Agamemnon",
+  "aka": "lord of men",
+  "intro": "Commander of the Greek army, proud of his rank and often unwise in using it.",
+  "symbols": "Sceptre of Zeus",
+  "home": "Mycenae",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "cassandra",
+  "name": "Cassandra",
+  "greek": "Κασσάνδρα",
+  "icon": "crystal-eye",
+  "when": 97.2,
+  "row": 6,
+  "role": "Unheeded prophet",
+  "summary": "A Trojan princess who sees the future and is never believed.",
+  "ancient": "Aeschylus, Agamemnon 1202–1212",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cassandra",
+  "aka": "also called Alexandra",
+  "intro": "A daughter of Priam who sees the truth and is thought mad.",
+  "symbols": "Laurel, torch",
+  "home": "Troy",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "clytemnestra",
+  "name": "Clytemnestra",
+  "greek": "Κλυταιμνήστρα",
+  "icon": "sacrificial-dagger",
+  "when": 98.8,
+  "row": 5,
+  "role": "Queen of Mycenae",
+  "summary": "Sister of Helen. She waits ten years to avenge her daughter.",
+  "ancient": "Aeschylus, Agamemnon",
+  "wikipedia": "https://en.wikipedia.org/wiki/Clytemnestra",
+  "intro": "A queen of great intelligence and will, who does not forgive the loss of her child.",
+  "symbols": "Axe, purple cloth",
+  "home": "Mycenae",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "iphigenia",
+  "name": "Iphigenia",
+  "greek": "Ἰφιγένεια",
+  "icon": "candle-flame",
+  "when": 94.6,
+  "row": 0,
+  "role": "Daughter of Agamemnon",
+  "summary": "Offered to Artemis so that the fleet can sail.",
+  "ancient": "Euripides, Iphigenia at Aulis",
+  "wikipedia": "https://en.wikipedia.org/wiki/Iphigenia",
+  "versions": "In some versions Artemis saves her at the last moment and leaves a deer in her place.",
+  "image": {
+   "src": "img/1922-464.jpg",
+   "title": "Print: Orestes and Pylades brought to Iphigenia, a later episode of her story",
+   "date": "1514–1536",
+   "credit": "Cleveland Museum of Art, 1922.464, CC0.",
+   "url": "https://clevelandart.org/art/1922.464"
+  },
+  "intro": "The eldest daughter, innocent of the quarrels that decide her fate.",
+  "symbols": "Altar, deer",
+  "home": "Mycenae, later Tauris",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "achilles",
+  "name": "Achilles",
+  "greek": "Ἀχιλλεύς",
+  "icon": "crested-helmet",
+  "when": 106.5,
+  "row": 4,
+  "role": "Greatest Greek warrior",
+  "summary": "His anger and grief drive the story of the Iliad.",
+  "ancient": "Homer, Iliad",
+  "wikipedia": "https://en.wikipedia.org/wiki/Achilles",
+  "versions": "The story of his vulnerable heel appears only in later sources.",
+  "image": {
+   "src": "img/1981-95.jpg",
+   "title": "Print: Achilles Dragging the Body of Hector",
+   "date": "1648",
+   "credit": "Cleveland Museum of Art, 1981.95, CC0.",
+   "url": "https://clevelandart.org/art/1981.95",
+   "shared": true
+  },
+  "aka": "swift-footed, son of Peleus",
+  "intro": "The finest warrior of his generation, passionate, honest and terrible in anger. He knows that his life will be short.",
+  "symbols": "Spear of ash, shield",
+  "home": "Phthia",
+  "tags": [
+   "hero",
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "patroclus",
+  "name": "Patroclus",
+  "greek": "Πάτροκλος",
+  "icon": "bordered-shield",
+  "when": 102.3,
+  "row": 0,
+  "role": "Companion of Achilles",
+  "summary": "The closest friend of Achilles. He goes to battle wearing his armour.",
+  "ancient": "Homer, Iliad 16",
+  "wikipedia": "https://en.wikipedia.org/wiki/Patroclus",
+  "aka": "gentle and brave",
+  "intro": "The older and calmer friend of Achilles, kind to those around him.",
+  "symbols": "Borrowed armour",
+  "home": "Phthia",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "hector",
+  "name": "Hector",
+  "greek": "Ἕκτωρ",
+  "icon": "spear-feather",
+  "when": 104.4,
+  "row": 1,
+  "role": "Defender of Troy",
+  "summary": "Eldest son of Priam and the best fighter Troy has.",
+  "ancient": "Homer, Iliad 6, 22",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hector",
+  "image": {
+   "src": "img/1981-95.jpg",
+   "title": "Print: Achilles Dragging the Body of Hector",
+   "date": "1648",
+   "credit": "Cleveland Museum of Art, 1981.95, CC0.",
+   "url": "https://clevelandart.org/art/1981.95",
+   "shared": true
+  },
+  "aka": "tamer of horses, of the shining helmet",
+  "intro": "Troy's best fighter and a loving husband and father, who fights because it is his duty.",
+  "symbols": "Crested helmet",
+  "home": "Troy",
+  "tags": [
+   "hero",
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "odysseus",
+  "name": "Odysseus",
+  "greek": "Ὀδυσσεύς",
+  "icon": "trojan-horse",
+  "when": 125.7,
+  "row": 4,
+  "role": "The clever king",
+  "summary": "King of Ithaca. He thinks up the wooden horse and then spends ten years getting home.",
+  "ancient": "Homer, Odyssey",
+  "wikipedia": "https://en.wikipedia.org/wiki/Odysseus",
+  "image": {
+   "src": "img/1992-2.jpg",
+   "title": "Hermes Ordering Calypso to Release Odysseus",
+   "date": "about 1670",
+   "credit": "Cleveland Museum of Art, 1992.2, CC0.",
+   "url": "https://clevelandart.org/art/1992.2"
+  },
+  "aka": "of many turns, sacker of cities",
+  "intro": "King of a small island, a speaker, planner and survivor. He will lie when it helps, and he never stops wanting home.",
+  "symbols": "Bow, felt cap",
+  "home": "Ithaca",
+  "roman": "Ulysses, Ulixes",
+  "tags": [
+   "hero",
+   "mortal",
+   "trojan",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "orestes",
+  "name": "Orestes",
+  "greek": "Ὀρέστης",
+  "icon": "daggers",
+  "when": 108.4,
+  "row": 6,
+  "role": "Avenger of his father",
+  "summary": "Son of Agamemnon, hunted by the Furies after killing his mother.",
+  "ancient": "Aeschylus, Libation Bearers and Eumenides",
+  "wikipedia": "https://en.wikipedia.org/wiki/Orestes",
+  "intro": "A son caught between two duties, whose trial marks the move from revenge to law.",
+  "symbols": "Sword, the Furies",
+  "home": "Mycenae",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "polyphemus",
+  "name": "Polyphemus",
+  "greek": "Πολύφημος",
+  "icon": "cyclops",
+  "when": 120.4,
+  "row": 5,
+  "role": "The Cyclops",
+  "summary": "A one-eyed giant who traps Odysseus and his men in his cave.",
+  "ancient": "Homer, Odyssey 9",
+  "wikipedia": "https://en.wikipedia.org/wiki/Polyphemus",
+  "intro": "A one-eyed giant shepherd who respects neither law nor guests.",
+  "symbols": "One eye, club, flocks",
+  "home": "The land of the Cyclopes",
+  "tags": [
+   "monster",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "penelope",
+  "name": "Penelope",
+  "greek": "Πηνελόπη",
+  "icon": "spider-web",
+  "when": 136.1,
+  "row": 2,
+  "role": "Queen of Ithaca",
+  "summary": "She holds off her suitors for years by unpicking her weaving each night.",
+  "ancient": "Homer, Odyssey 2, 19, 23",
+  "wikipedia": "https://en.wikipedia.org/wiki/Penelope",
+  "image": {
+   "src": "img/1996-286.jpg",
+   "title": "Study for Penelope",
+   "date": "about 1806",
+   "credit": "Cleveland Museum of Art, 1996.286, CC0.",
+   "url": "https://clevelandart.org/art/1996.286",
+   "top": true
+  },
+  "aka": "the circumspect",
+  "intro": "As clever as her husband, careful, patient and hard to deceive.",
+  "symbols": "Loom",
+  "home": "Ithaca",
+  "tags": [
+   "mortal",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "hecuba",
+  "name": "Hecuba",
+  "greek": "Ἑκάβη",
+  "icon": "crowned-heart",
+  "when": 91.0,
+  "row": 6,
+  "role": "Queen of Troy",
+  "summary": "Wife of Priam and mother of Hector. She watches the war take her sons.",
+  "ancient": "Homer, Iliad 22, 24",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hecuba",
+  "intro": "The proud and fierce queen of Troy, who loses almost everything.",
+  "symbols": "Crown, veil",
+  "home": "Troy",
+  "tags": [
+   "mortal",
+   "metamorphosis",
+   "trojan"
+  ]
+ },
+ {
+  "id": "nestor",
+  "name": "Nestor",
+  "greek": "Νέστωρ",
+  "icon": "wizard-face",
+  "when": 99.3,
+  "row": 0,
+  "role": "Old counsellor",
+  "summary": "The oldest of the Greek kings, full of advice and long memories.",
+  "ancient": "Homer, Iliad 1, 9; Odyssey 3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nestor_(mythology)",
+  "aka": "the Gerenian horseman",
+  "intro": "The oldest of the Greek leaders, full of advice and long memories.",
+  "symbols": "Golden cup",
+  "home": "Pylos",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "diomedes",
+  "name": "Diomedes",
+  "greek": "Διομήδης",
+  "icon": "spears",
+  "when": 102.8,
+  "row": 2,
+  "role": "Fearless warrior",
+  "summary": "A young Greek king who, with Athena's help, even wounds gods.",
+  "ancient": "Homer, Iliad 5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Diomedes",
+  "aka": "of the great war cry",
+  "intro": "A young king who is brave, disciplined and favoured by Athena.",
+  "symbols": "Spear, chariot",
+  "home": "Argos",
+  "tags": [
+   "hero",
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "chryseis",
+  "name": "Chryseis",
+  "greek": "Χρυσηίς",
+  "icon": "laurels",
+  "when": 113.2,
+  "row": 0,
+  "role": "Daughter of a priest",
+  "summary": "A captive whose father is a priest of Apollo. Agamemnon's refusal to free her brings a plague.",
+  "ancient": "Homer, Iliad 1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chryseis",
+  "aka": "daughter of Chryses",
+  "intro": "A captive whose father's prayer brings a god into the war.",
+  "symbols": "Priest's garland",
+  "home": "Chryse",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "ajax",
+  "name": "Ajax",
+  "greek": "Αἴας",
+  "icon": "trident-shield",
+  "when": 115.3,
+  "row": 1,
+  "role": "The great defender",
+  "summary": "A giant of a man with a huge shield, the strongest Greek after Achilles.",
+  "ancient": "Homer, Iliad 7; Odyssey 11",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ajax_the_Great",
+  "aka": "bulwark of the Greeks",
+  "intro": "A giant of few words, the most reliable defender in the army.",
+  "symbols": "Tower shield of seven hides",
+  "home": "Salamis",
+  "tags": [
+   "hero",
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "briseis",
+  "name": "Briseis",
+  "greek": "Βρισηίς",
+  "icon": "woman-elf-face",
+  "when": 107.4,
+  "row": 1,
+  "role": "Captive of Achilles",
+  "summary": "A captive given to Achilles. Agamemnon's taking her starts the quarrel of the Iliad.",
+  "ancient": "Homer, Iliad 1, 19",
+  "wikipedia": "https://en.wikipedia.org/wiki/Briseis",
+  "aka": "of the lovely cheeks",
+  "intro": "A woman taken in a raid, passed between two proud men and given a voice only briefly.",
+  "home": "Lyrnessus",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "andromache",
+  "name": "Andromache",
+  "greek": "Ἀνδρομάχη",
+  "icon": "broken-heart",
+  "when": 115.8,
+  "row": 3,
+  "role": "Wife of Hector",
+  "summary": "Hector's wife, who begs him not to go out and fight.",
+  "ancient": "Homer, Iliad 6, 22",
+  "wikipedia": "https://en.wikipedia.org/wiki/Andromache",
+  "aka": "white-armed",
+  "intro": "A devoted and clear-sighted wife who foresees what the war will cost her.",
+  "symbols": "Loom, veil",
+  "home": "Born at Thebe below Mount Placus",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "sarpedon",
+  "name": "Sarpedon",
+  "greek": "Σαρπηδών",
+  "icon": "barbed-spear",
+  "when": 109.0,
+  "row": 2,
+  "role": "Ally of Troy",
+  "summary": "A son of Zeus fighting for Troy. Zeus mourns that he cannot save him.",
+  "ancient": "Homer, Iliad 16",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sarpedon_(Trojan_War_hero)",
+  "image": {
+   "src": "img/1945-13.jpg",
+   "title": "Etruscan bronze handle: Sleep and Death carry a fallen warrior",
+   "date": "400–375 BCE",
+   "credit": "Cleveland Museum of Art, 1945.13, CC0.",
+   "url": "https://clevelandart.org/art/1945.13"
+  },
+  "aka": "leader of the Lycians",
+  "intro": "A son of Zeus who thinks seriously about what a prince owes his people.",
+  "symbols": "Two spears",
+  "home": "Lycia",
+  "tags": [
+   "hero",
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "aeneas",
+  "name": "Aeneas",
+  "greek": "Αἰνείας",
+  "icon": "ancient-sword",
+  "when": 109.5,
+  "row": 4,
+  "role": "Trojan who survives",
+  "summary": "Son of Aphrodite, fated to survive the war. The Romans later made him their ancestor.",
+  "ancient": "Homer, Iliad 20",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aeneas",
+  "image": {
+   "src": "img/1960-26.jpg",
+   "title": "Drawing: Aeneas saving his father Anchises at the fall of Troy",
+   "date": "1587–88",
+   "credit": "Cleveland Museum of Art, 1960.26, CC0.",
+   "url": "https://clevelandart.org/art/1960.26"
+  },
+  "aka": "pious, in Roman poetry",
+  "intro": "Son of a goddess, a dutiful warrior who survives. The Romans made him the ancestor of their people.",
+  "symbols": "Household gods",
+  "home": "Mount Ida",
+  "roman": "Aeneas",
+  "tags": [
+   "hero",
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "telemachus",
+  "name": "Telemachus",
+  "greek": "Τηλέμαχος",
+  "icon": "bow-arrow",
+  "when": 120.9,
+  "row": 1,
+  "role": "Son of Odysseus",
+  "summary": "He grows up without his father and sets out to find news of him.",
+  "ancient": "Homer, Odyssey 1–4, 16",
+  "wikipedia": "https://en.wikipedia.org/wiki/Telemachus",
+  "aka": "the thoughtful",
+  "intro": "A shy young man who grows up during the story into his father's partner.",
+  "symbols": "Spear",
+  "home": "Ithaca",
+  "image": {
+   "src": "img/2014-14.jpg",
+   "title": "Drawing: Telemachus, urged by Mentor, leaving the island of Calypso",
+   "date": "1800",
+   "credit": "Cleveland Museum of Art, 2014.14, CC0.",
+   "url": "https://clevelandart.org/art/2014.14"
+  },
+  "tags": [
+   "mortal",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "aeolus",
+  "name": "Aeolus",
+  "greek": "Αἴολος",
+  "icon": "big-wave",
+  "when": 122.0,
+  "row": 4,
+  "role": "Keeper of the winds",
+  "summary": "He gives Odysseus a bag holding the contrary winds.",
+  "ancient": "Homer, Odyssey 10",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aeolus_(Odyssey)",
+  "aka": "steward of the winds",
+  "intro": "A friendly king whom Zeus has put in charge of the winds.",
+  "symbols": "Bag of winds",
+  "home": "A floating island",
+  "tags": [
+   "deity",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "circe",
+  "name": "Circe",
+  "greek": "Κίρκη",
+  "icon": "potion-ball",
+  "when": 123.6,
+  "row": 5,
+  "role": "Enchantress",
+  "summary": "She turns men into pigs, then becomes a host and guide to Odysseus.",
+  "ancient": "Homer, Odyssey 10, 12",
+  "wikipedia": "https://en.wikipedia.org/wiki/Circe",
+  "image": {
+   "src": "img/1925-1220.jpg",
+   "title": "Print: Circe giving drink to the companions of Odysseus",
+   "date": "1540s",
+   "credit": "Cleveland Museum of Art, 1925.1220, CC0.",
+   "url": "https://clevelandart.org/art/1925.1220"
+  },
+  "aka": "of the braided hair",
+  "intro": "A goddess of transformation, daughter of the Sun, dangerous at first and then a true helper.",
+  "symbols": "Wand, drugs",
+  "home": "Aeaea",
+  "tags": [
+   "mortal",
+   "odyssey",
+   "sorcery"
+  ]
+ },
+ {
+  "id": "tiresias",
+  "name": "Tiresias",
+  "greek": "Τειρεσίας",
+  "icon": "crystal-eye",
+  "when": 125.2,
+  "row": 6,
+  "role": "Blind prophet",
+  "summary": "The prophet whose ghost tells Odysseus what lies ahead.",
+  "ancient": "Homer, Odyssey 11",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tiresias",
+  "aka": "the Theban seer",
+  "intro": "The most famous prophet in Greek story, who keeps his mind even among the dead.",
+  "symbols": "Staff",
+  "home": "Thebes, then the underworld",
+  "tags": [
+   "mortal",
+   "odyssey",
+   "thebes"
+  ]
+ },
+ {
+  "id": "sirens",
+  "name": "Sirens",
+  "greek": "Σειρῆνες",
+  "icon": "harpy",
+  "when": 129.8,
+  "row": 5,
+  "role": "Deadly singers",
+  "summary": "Their song draws sailors to their death.",
+  "ancient": "Homer, Odyssey 12",
+  "wikipedia": "https://en.wikipedia.org/wiki/Siren_(mythology)",
+  "image": {
+   "src": "img/1992-368.jpg",
+   "title": "Athenian drinking cup with Sirens and stags",
+   "date": "about 540 BCE",
+   "credit": "Cleveland Museum of Art, 1992.368, CC0.",
+   "url": "https://clevelandart.org/art/1992.368"
+  },
+  "intro": "Singers who offer knowledge that no one survives hearing. Ancient art shows them as birds with human heads, not as mermaids.",
+  "symbols": "Bird bodies, song",
+  "home": "A flowery island",
+  "tags": [
+   "monster",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "scylla",
+  "name": "Scylla",
+  "greek": "Σκύλλα",
+  "icon": "hydra",
+  "when": 128.7,
+  "row": 0,
+  "role": "Six-headed monster",
+  "summary": "She snatches sailors from passing ships, across the strait from the whirlpool Charybdis.",
+  "ancient": "Homer, Odyssey 12",
+  "wikipedia": "https://en.wikipedia.org/wiki/Scylla",
+  "image": {
+   "src": "img/1971-176.jpg",
+   "title": "Print: Glaucus and Scylla, before she became a monster",
+   "date": "about 1661",
+   "credit": "Cleveland Museum of Art, 1971.176, CC0.",
+   "url": "https://clevelandart.org/art/1971.176"
+  },
+  "intro": "A monster hidden in a cave, who takes one sailor with each head.",
+  "symbols": "Six necks, barking voice",
+  "home": "A cliff on the strait",
+  "tags": [
+   "monster",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "calypso",
+  "name": "Calypso",
+  "greek": "Καλυψώ",
+  "icon": "waves",
+  "when": 130.3,
+  "row": 3,
+  "role": "Nymph of Ogygia",
+  "summary": "She keeps Odysseus on her island for seven years.",
+  "ancient": "Homer, Odyssey 5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Calypso_(mythology)",
+  "aka": "the concealer",
+  "intro": "A lonely and generous goddess on a far island. Her name suggests hiding.",
+  "symbols": "Loom, cave",
+  "home": "Ogygia",
+  "tags": [
+   "nymph",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "eumaeus",
+  "name": "Eumaeus",
+  "greek": "Εὔμαιος",
+  "icon": "boar",
+  "when": 130.8,
+  "row": 1,
+  "role": "Loyal swineherd",
+  "summary": "A servant who stays faithful and shelters the disguised Odysseus.",
+  "ancient": "Homer, Odyssey 14",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eumaeus",
+  "aka": "noble swineherd",
+  "intro": "Born a prince and sold as a child, he is the most loyal and hospitable man on the island.",
+  "symbols": "Staff, dogs",
+  "home": "Ithaca",
+  "tags": [
+   "mortal",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "nausicaa",
+  "name": "Nausicaa",
+  "greek": "Ναυσικάα",
+  "icon": "ship-bow",
+  "when": 131.9,
+  "row": 4,
+  "role": "Phaeacian princess",
+  "summary": "She finds the shipwrecked Odysseus and sends him to her parents for help.",
+  "ancient": "Homer, Odyssey 6",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nausicaa",
+  "image": {
+   "src": "img/1965-540.jpg",
+   "title": "Daumier, a comic view of Odysseus meeting Nausicaa",
+   "date": "1842",
+   "credit": "Cleveland Museum of Art, 1965.540, CC0.",
+   "url": "https://clevelandart.org/art/1965.540"
+  },
+  "aka": "white-armed",
+  "intro": "A young princess with good sense, courage and kindness.",
+  "symbols": "Ball, mule cart",
+  "home": "Scheria",
+  "tags": [
+   "mortal",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "argos",
+  "name": "Argos",
+  "greek": "Ἄργος",
+  "icon": "sniffing-dog",
+  "when": 132.4,
+  "row": 0,
+  "role": "The old dog",
+  "summary": "Odysseus's dog, who waits twenty years to see him again.",
+  "ancient": "Homer, Odyssey 17",
+  "wikipedia": "https://en.wikipedia.org/wiki/Argos_(dog)",
+  "aka": "the swift hound",
+  "intro": "Once a tireless hunting dog, now old and neglected.",
+  "home": "Ithaca",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "antinous",
+  "name": "Antinous",
+  "greek": "Ἀντίνοος",
+  "icon": "crossed-swords",
+  "when": 133.5,
+  "row": 5,
+  "role": "Chief suitor",
+  "summary": "The most arrogant of the men courting Penelope and eating up the household.",
+  "ancient": "Homer, Odyssey 17–22",
+  "wikipedia": "https://en.wikipedia.org/wiki/Antinous_(mythology)",
+  "intro": "The most violent and arrogant of the young men who want Penelope.",
+  "symbols": "Golden cup",
+  "home": "Ithaca",
+  "tags": [
+   "mortal",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "eurycleia",
+  "name": "Eurycleia",
+  "greek": "Εὐρύκλεια",
+  "icon": "candle-flame",
+  "when": 135.6,
+  "row": 4,
+  "role": "Old nurse",
+  "summary": "The nurse who knows Odysseus by an old scar.",
+  "ancient": "Homer, Odyssey 19",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eurycleia",
+  "intro": "The old servant who nursed both father and son and misses nothing.",
+  "symbols": "Water basin",
+  "home": "Ithaca",
+  "tags": [
+   "mortal",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "laertes",
+  "name": "Laertes",
+  "greek": "Λαέρτης",
+  "icon": "wheat",
+  "when": 136.6,
+  "row": 6,
+  "role": "Father of Odysseus",
+  "summary": "The old king, living quietly on his farm and grieving for his son.",
+  "ancient": "Homer, Odyssey 24",
+  "wikipedia": "https://en.wikipedia.org/wiki/Laertes",
+  "aka": "old hero",
+  "intro": "A former king who has retired to his farm in grief.",
+  "symbols": "Hoe, orchard",
+  "home": "Ithaca",
+  "tags": [
+   "mortal",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "mnemosyne",
+  "name": "Mnemosyne",
+  "greek": "Μνημοσύνη",
+  "icon": "candle-flame",
+  "when": 6.7,
+  "row": 4,
+  "role": "Goddess of memory",
+  "summary": "A Titan. After nine nights with Zeus she bears the nine Muses.",
+  "ancient": "Hesiod, Theogony 53–61",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mnemosyne",
+  "aka": "Memory",
+  "intro": "Memory itself, as a goddess. Before writing, every song and genealogy depended on her, which is why she is the mother of the Muses.",
+  "home": "Pieria",
+  "roman": "Moneta",
+  "tags": [
+   "titan",
+   "deity"
+  ]
+ },
+ {
+  "id": "muses",
+  "name": "Muses",
+  "greek": "Μοῦσαι",
+  "icon": "harp",
+  "when": 18.6,
+  "row": 3,
+  "role": "Nine goddesses of song and learning",
+  "summary": "The nine daughters of Zeus and Memory. Poets begin by asking for their help. Each has her own art and her own point on the map.",
+  "ancient": "Hesiod, Theogony 75–79",
+  "wikipedia": "https://en.wikipedia.org/wiki/Muses",
+  "image": {
+   "src": "img/2003-6-3.jpg",
+   "title": "Charles Meynier, Apollo with Urania, Muse of Astronomy",
+   "date": "1798",
+   "credit": "Cleveland Museum of Art, 2003.6.3, CC0.",
+   "url": "https://clevelandart.org/art/2003.6.3"
+  },
+  "aka": "daughters of Memory",
+  "intro": "Goddesses who give poets, singers and scholars their gift. The word museum comes from them.",
+  "symbols": "Lyre, scroll, laurel",
+  "home": "Mount Helicon, Pieria",
+  "roman": "Camenae",
+  "tags": [
+   "deity",
+   "muse"
+  ]
+ },
+ {
+  "id": "leto",
+  "name": "Leto",
+  "greek": "Λητώ",
+  "icon": "palm-tree",
+  "when": 9.3,
+  "row": 0,
+  "role": "Mother of Apollo and Artemis",
+  "summary": "A Titan's daughter who finds on Delos a place to give birth to the twins.",
+  "ancient": "Homeric Hymn to Apollo",
+  "wikipedia": "https://en.wikipedia.org/wiki/Leto",
+  "aka": "gentle Leto",
+  "intro": "A quiet goddess, honoured chiefly as the mother of two great ones. Her children defend her name fiercely.",
+  "symbols": "Palm tree",
+  "home": "Delos",
+  "roman": "Latona",
+  "tags": [
+   "titan",
+   "deity"
+  ]
+ },
+ {
+  "id": "ares",
+  "name": "Ares",
+  "greek": "Ἄρης",
+  "icon": "bloody-sword",
+  "when": 17.0,
+  "row": 4,
+  "role": "God of war",
+  "summary": "Son of Zeus and Hera. He fights for Troy and is wounded by a mortal.",
+  "ancient": "Iliad 5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ares",
+  "image": {
+   "src": "img/1924-333.jpg",
+   "title": "Print: Venus, Mars and Cupid",
+   "date": "1508",
+   "credit": "Cleveland Museum of Art, 1924.333, CC0.",
+   "url": "https://clevelandart.org/art/1924.333"
+  },
+  "aka": "bane of mortals",
+  "intro": "The god of the violence of battle, not of its strategy. The Greeks feared him more than they loved him.",
+  "symbols": "Spear, helmet",
+  "home": "Thrace",
+  "roman": "Mars",
+  "tags": [
+   "olympian",
+   "deity"
+  ]
+ },
+ {
+  "id": "orpheus",
+  "name": "Orpheus",
+  "greek": "Ὀρφεύς",
+  "icon": "lyre",
+  "when": 71.7,
+  "row": 3,
+  "role": "The singer who went below",
+  "summary": "His music moves animals, trees and even the rulers of the dead. He nearly brings his wife back, and loses her by looking behind him.",
+  "ancient": "Ovid, Metamorphoses 10",
+  "wikipedia": "https://en.wikipedia.org/wiki/Orpheus",
+  "image": {
+   "src": "img/1930-579.jpg",
+   "title": "Print: Orpheus charming the animals",
+   "date": "about 1505",
+   "credit": "Cleveland Museum of Art, 1930.579, CC0.",
+   "url": "https://clevelandart.org/art/1930.579"
+  },
+  "aka": "the Thracian singer",
+  "intro": "The first great musician among mortals. Later religious groups treated him as a prophet.",
+  "symbols": "Lyre",
+  "home": "Thrace",
+  "tags": [
+   "hero",
+   "mortal"
+  ]
+ },
+ {
+  "id": "eurydice",
+  "name": "Eurydice",
+  "greek": "Εὐρυδίκη",
+  "icon": "snake",
+  "when": 73.3,
+  "row": 2,
+  "role": "Wife of Orpheus",
+  "summary": "She dies of a snake bite and is lost a second time on the way up from the underworld.",
+  "ancient": "Ovid, Metamorphoses 10",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eurydice",
+  "image": {
+   "src": "img/2009-152-a.jpg",
+   "title": "Drawing: Orpheus and Eurydice",
+   "date": "about 1761",
+   "credit": "Cleveland Museum of Art, 2009.152.a, CC0.",
+   "url": "https://clevelandart.org/art/2009.152.a"
+  },
+  "intro": "A nymph remembered through her husband's journey to win her back.",
+  "symbols": "Snake",
+  "home": "Thrace",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "neoptolemus",
+  "name": "Neoptolemus",
+  "greek": "Νεοπτόλεμος",
+  "icon": "sword-brandish",
+  "when": 111.6,
+  "row": 1,
+  "role": "Son of Achilles",
+  "summary": "He joins the war after his father's death and kills Priam at the altar.",
+  "ancient": "Apollodorus, Epitome 5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Neoptolemus",
+  "aka": "also called Pyrrhus, the red-haired",
+  "intro": "The son of Achilles, who has his father's strength with less of his pity.",
+  "symbols": "Spear, shield",
+  "home": "Scyros",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "philoctetes",
+  "name": "Philoctetes",
+  "greek": "Φιλοκτήτης",
+  "icon": "arrow-cluster",
+  "when": 117.2,
+  "row": 5,
+  "role": "Keeper of Heracles' bow",
+  "summary": "Left on Lemnos with a wound, then fetched back to Troy, where he shoots Paris.",
+  "ancient": "Sophocles, Philoctetes",
+  "wikipedia": "https://en.wikipedia.org/wiki/Philoctetes",
+  "intro": "A great archer made bitter by being abandoned.",
+  "symbols": "Bow and poisoned arrows",
+  "home": "Malis",
+  "tags": [
+   "hero",
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "penthesilea",
+  "name": "Penthesilea",
+  "greek": "Πενθεσίλεια",
+  "icon": "swordwoman",
+  "when": 105.4,
+  "row": 6,
+  "role": "Queen of the Amazons",
+  "summary": "She comes to help Troy and is killed by Achilles.",
+  "ancient": "Apollodorus, Epitome 5.1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Penthesilea",
+  "intro": "A warrior queen, daughter of Ares, who comes to Troy seeking glory and release from guilt.",
+  "symbols": "Axe, crescent shield",
+  "home": "The land of the Amazons",
+  "tags": [
+   "hero",
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "memnon",
+  "name": "Memnon",
+  "greek": "Μέμνων",
+  "icon": "sunrise",
+  "when": 111.1,
+  "row": 5,
+  "role": "Son of Dawn",
+  "summary": "King of the Ethiopians and ally of Troy, killed by Achilles.",
+  "ancient": "Apollodorus, Epitome 5.3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Memnon",
+  "image": {
+   "src": "img/1952-259.jpg",
+   "title": "Etruscan mirror: Dawn (Thesan) and Memnon",
+   "date": "about 470–460 BCE",
+   "credit": "Cleveland Museum of Art, 1952.259, CC0.",
+   "url": "https://clevelandart.org/art/1952.259"
+  },
+  "aka": "son of the Dawn",
+  "intro": "A handsome and noble king from the edge of the world.",
+  "symbols": "Armour of Hephaestus",
+  "home": "Ethiopia",
+  "tags": [
+   "hero",
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "calchas",
+  "name": "Calchas",
+  "greek": "Κάλχας",
+  "icon": "bird-twitter",
+  "when": 96.2,
+  "row": 1,
+  "role": "Seer of the Greek army",
+  "summary": "He reads the signs at Aulis and explains the plague.",
+  "ancient": "Iliad 1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Calchas",
+  "aka": "best of bird-readers",
+  "intro": "The army's prophet, who reads the will of the gods in the flight of birds.",
+  "symbols": "Staff, birds",
+  "home": "Mycenae",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "laocoon",
+  "name": "Laocoön",
+  "greek": "Λαοκόων",
+  "icon": "sea-serpent",
+  "when": 118.8,
+  "row": 6,
+  "role": "Priest of Troy",
+  "summary": "He warns against the wooden horse and is killed by snakes from the sea.",
+  "ancient": "Virgil, Aeneid 2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Laocoön",
+  "image": {
+   "src": "img/1939-654-a.jpg",
+   "title": "Drawing: study of Laocoön",
+   "date": "second half of the 1500s",
+   "credit": "Cleveland Museum of Art, 1939.654.a, CC0.",
+   "url": "https://clevelandart.org/art/1939.654.a"
+  },
+  "intro": "A priest who trusts his suspicion more than appearances.",
+  "symbols": "Serpents",
+  "home": "Troy",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "glaucus",
+  "name": "Glaucus",
+  "greek": "Γλαῦκος",
+  "icon": "swap-bag",
+  "when": 112.1,
+  "row": 3,
+  "role": "Lycian prince",
+  "summary": "Friend of Sarpedon. He swaps golden armour for bronze with Diomedes.",
+  "ancient": "Iliad 6",
+  "wikipedia": "https://en.wikipedia.org/wiki/Glaucus_(son_of_Hippolochus)",
+  "intro": "A noble Lycian, friendly even on a battlefield.",
+  "symbols": "Golden armour",
+  "home": "Lycia",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "pandarus",
+  "name": "Pandarus",
+  "greek": "Πάνδαρος",
+  "icon": "bow-arrow",
+  "when": 100.9,
+  "row": 6,
+  "role": "Trojan ally and archer",
+  "summary": "His arrow breaks the truce.",
+  "ancient": "Iliad 4–5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pandarus",
+  "intro": "A skilled archer who is vain and easily persuaded.",
+  "symbols": "Bow of ibex horn",
+  "home": "Zelea",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "phoenix",
+  "name": "Phoenix",
+  "greek": "Φοῖνιξ",
+  "icon": "walking-boot",
+  "when": 99.8,
+  "row": 2,
+  "role": "Old tutor of Achilles",
+  "summary": "He pleads with Achilles to return to the fighting.",
+  "ancient": "Iliad 9",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phoenix_(son_of_Amyntor)",
+  "aka": "old horseman",
+  "intro": "An exile taken in by Peleus, who became almost a second father to Achilles.",
+  "symbols": "Staff",
+  "home": "Phthia",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "dolon",
+  "name": "Dolon",
+  "greek": "Δόλων",
+  "icon": "wolf-head",
+  "when": 113.7,
+  "row": 2,
+  "role": "Trojan spy",
+  "summary": "He goes out in a wolf skin and is caught by Odysseus and Diomedes.",
+  "ancient": "Iliad 10",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dolon_(mythology)",
+  "aka": "the swift",
+  "intro": "Quick on his feet and greedy for reward, but not brave.",
+  "symbols": "Wolf skin",
+  "home": "Troy",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "rhesus",
+  "name": "Rhesus",
+  "greek": "Ῥῆσος",
+  "icon": "horse-head",
+  "when": 117.7,
+  "row": 2,
+  "role": "King of the Thracians",
+  "summary": "Killed in his sleep for his white horses.",
+  "ancient": "Iliad 10",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rhesus_of_Thrace",
+  "intro": "A splendid newcomer who never gets to fight.",
+  "symbols": "White horses, golden armour",
+  "home": "Thrace",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "polydamas",
+  "name": "Polydamas",
+  "greek": "Πουλυδάμας",
+  "icon": "eagle-emblem",
+  "when": 114.2,
+  "row": 5,
+  "role": "Hector's cautious friend",
+  "summary": "He gives good advice that Hector ignores.",
+  "ancient": "Iliad 12, 18",
+  "wikipedia": "https://en.wikipedia.org/wiki/Polydamas_(mythology)",
+  "aka": "the prudent",
+  "intro": "Born the same night as Hector, as good with words as Hector is with the spear.",
+  "symbols": "Eagle omen",
+  "home": "Troy",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "deiphobus",
+  "name": "Deiphobus",
+  "greek": "Δηίφοβος",
+  "icon": "spears",
+  "when": 96.7,
+  "row": 3,
+  "role": "Son of Priam",
+  "summary": "Athena takes his shape to deceive Hector.",
+  "ancient": "Iliad 22",
+  "wikipedia": "https://en.wikipedia.org/wiki/Deiphobus",
+  "aka": "of the white shield",
+  "intro": "One of Priam's leading sons, who marries Helen after Paris dies.",
+  "symbols": "Shield",
+  "home": "Troy",
+  "tags": [
+   "mortal",
+   "trojan"
+  ]
+ },
+ {
+  "id": "alcinous",
+  "name": "Alcinous",
+  "greek": "Ἀλκίνοος",
+  "icon": "sailboat",
+  "when": 123.0,
+  "row": 2,
+  "role": "King of the Phaeacians",
+  "summary": "He welcomes Odysseus and sends him home.",
+  "ancient": "Odyssey 6–13",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alcinous",
+  "aka": "the great-hearted",
+  "intro": "A generous ruler of a happy island of seafarers.",
+  "symbols": "Sceptre",
+  "home": "Scheria",
+  "tags": [
+   "mortal",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "arete",
+  "name": "Arete",
+  "greek": "Ἀρήτη",
+  "icon": "queen-crown",
+  "when": 122.5,
+  "row": 0,
+  "role": "Queen of the Phaeacians",
+  "summary": "Mother of Nausicaa. Odysseus asks her first for help.",
+  "ancient": "Odyssey 7",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arete_(mythology)",
+  "aka": "virtue",
+  "intro": "A respected queen whose judgement even settles men's quarrels.",
+  "symbols": "Spindle",
+  "home": "Scheria",
+  "tags": [
+   "mortal",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "demodocus",
+  "name": "Demodocus",
+  "greek": "Δημόδοκος",
+  "icon": "lyre",
+  "when": 126.2,
+  "row": 2,
+  "role": "Blind singer",
+  "summary": "His song of Troy makes Odysseus weep.",
+  "ancient": "Odyssey 8",
+  "wikipedia": "https://en.wikipedia.org/wiki/Demodocus_(Odyssey_character)",
+  "aka": "the divine singer",
+  "intro": "A blind poet, often seen as a picture of Homer himself.",
+  "symbols": "Lyre",
+  "home": "Scheria",
+  "tags": [
+   "mortal",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "charybdis",
+  "name": "Charybdis",
+  "greek": "Χάρυβδις",
+  "icon": "vortex",
+  "when": 128.2,
+  "row": 6,
+  "role": "The whirlpool",
+  "summary": "She swallows the sea three times a day, across the strait from Scylla.",
+  "ancient": "Odyssey 12",
+  "wikipedia": "https://en.wikipedia.org/wiki/Charybdis",
+  "aka": "the divine whirlpool",
+  "intro": "The sea itself turned deadly, swallowing and throwing up three times a day.",
+  "symbols": "Fig tree above her",
+  "home": "The strait",
+  "tags": [
+   "monster",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "irus",
+  "name": "Irus",
+  "greek": "Ἶρος",
+  "icon": "punch",
+  "when": 134.0,
+  "row": 3,
+  "role": "Beggar of Ithaca",
+  "summary": "He picks a fight with the disguised Odysseus.",
+  "ancient": "Odyssey 18",
+  "wikipedia": "https://en.wikipedia.org/wiki/Irus",
+  "aka": "nickname of Arnaeus",
+  "intro": "A big, greedy beggar who runs errands, named after the messenger goddess Iris.",
+  "home": "Ithaca",
+  "tags": [
+   "mortal",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "philoetius",
+  "name": "Philoetius",
+  "greek": "Φιλοίτιος",
+  "icon": "cow",
+  "when": 137.7,
+  "row": 1,
+  "role": "Loyal cattle herder",
+  "summary": "He stands with Odysseus against the suitors.",
+  "ancient": "Odyssey 20–22",
+  "wikipedia": "https://en.wikipedia.org/wiki/Philoetius",
+  "aka": "leader of men",
+  "intro": "An honest herdsman who has never stopped hoping for his master.",
+  "symbols": "Oxen",
+  "home": "Ithaca",
+  "tags": [
+   "mortal",
+   "odyssey"
+  ]
+ },
+ {
+  "id": "calliope",
+  "name": "Calliope",
+  "greek": "Καλλιόπη",
+  "icon": "scroll-quill",
+  "when": 21.2,
+  "row": 0,
+  "role": "Muse of epic poetry",
+  "summary": "The eldest of the nine. She is the mother of Orpheus, and later readers took her to be the voice behind Homer.",
+  "ancient": "Apollodorus, Library 1.3.2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Calliope",
+  "aka": "beautiful-voiced",
+  "intro": "The eldest and most honoured of the nine, who also attends upon kings and gives them eloquence.",
+  "symbols": "Writing tablet, scroll",
+  "home": "Mount Helicon",
+  "image": {
+   "src": "img/2003-6-4.jpg",
+   "title": "Charles Meynier, Calliope, Muse of Epic Poetry",
+   "date": "1798",
+   "credit": "Cleveland Museum of Art, 2003.6.4, CC0.",
+   "url": "https://clevelandart.org/art/2003.6.4"
+  },
+  "tags": [
+   "deity",
+   "muse"
+  ]
+ },
+ {
+  "id": "clio",
+  "name": "Clio",
+  "greek": "Κλειώ",
+  "icon": "scroll-unfurled",
+  "when": 21.7,
+  "row": 2,
+  "role": "Muse of history",
+  "summary": "She mocks Aphrodite for loving Adonis, is made to love a mortal in return, and bears Hyacinthus.",
+  "ancient": "Apollodorus, Library 1.3.3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Clio",
+  "aka": "she who gives fame",
+  "intro": "The Muse who keeps deeds from being forgotten. Her name is linked to the Greek word for glory.",
+  "symbols": "Scroll",
+  "home": "Mount Helicon",
+  "image": {
+   "src": "img/2003-6-5.jpg",
+   "title": "Charles Meynier, Clio, Muse of History",
+   "date": "1800",
+   "credit": "Cleveland Museum of Art, 2003.6.5, CC0.",
+   "url": "https://clevelandart.org/art/2003.6.5"
+  },
+  "tags": [
+   "deity",
+   "muse"
+  ]
+ },
+ {
+  "id": "erato",
+  "name": "Erato",
+  "greek": "Ἐρατώ",
+  "icon": "chained-heart",
+  "when": 22.3,
+  "row": 4,
+  "role": "Muse of love poetry",
+  "summary": "Poets call on her when a story turns to love, as when Medea falls for Jason.",
+  "ancient": "Apollonius, Argonautica 3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Erato",
+  "aka": "the lovely",
+  "intro": "The Muse of love songs. Her name is close to the word for desire.",
+  "symbols": "Small lyre",
+  "home": "Mount Helicon",
+  "image": {
+   "src": "img/2003-6-2.jpg",
+   "title": "Charles Meynier, Erato, Muse of Lyrical Poetry",
+   "date": "1800",
+   "credit": "Cleveland Museum of Art, 2003.6.2, CC0.",
+   "url": "https://clevelandart.org/art/2003.6.2"
+  },
+  "tags": [
+   "deity",
+   "muse"
+  ]
+ },
+ {
+  "id": "euterpe",
+  "name": "Euterpe",
+  "greek": "Εὐτέρπη",
+  "icon": "flute",
+  "when": 22.8,
+  "row": 6,
+  "role": "Muse of music",
+  "summary": "Muse of the flute. With the river Strymon she has a son, Rhesus, though some name Calliope.",
+  "ancient": "Apollodorus, Library 1.3.4",
+  "wikipedia": "https://en.wikipedia.org/wiki/Euterpe",
+  "aka": "giver of delight",
+  "intro": "The Muse of flute music and of songs that give pleasure.",
+  "symbols": "Double flute",
+  "home": "Mount Helicon",
+  "image": {
+   "src": "img/1924-432-18.jpg",
+   "title": "Print: Euterpe, from the Tarocchi series of Apollo and the Muses",
+   "date": "before 1467",
+   "credit": "Cleveland Museum of Art, 1924.432.18, CC0.",
+   "url": "https://clevelandart.org/art/1924.432.18"
+  },
+  "tags": [
+   "deity",
+   "muse"
+  ]
+ },
+ {
+  "id": "melpomene",
+  "name": "Melpomene",
+  "greek": "Μελπομένη",
+  "icon": "drama-masks",
+  "when": 23.3,
+  "row": 1,
+  "role": "Muse of tragedy",
+  "summary": "In one account she is the mother of the Sirens.",
+  "ancient": "Apollodorus, Library 1.3.4",
+  "wikipedia": "https://en.wikipedia.org/wiki/Melpomene",
+  "aka": "the singer",
+  "intro": "First a Muse of song in general, later the face of tragedy.",
+  "symbols": "Tragic mask, buskins",
+  "home": "Mount Helicon",
+  "image": {
+   "src": "img/1924-432-17.jpg",
+   "title": "Print: Melpomene, from the Tarocchi series of Apollo and the Muses",
+   "date": "before 1467",
+   "credit": "Cleveland Museum of Art, 1924.432.17, CC0.",
+   "url": "https://clevelandart.org/art/1924.432.17"
+  },
+  "tags": [
+   "deity",
+   "muse"
+  ]
+ },
+ {
+  "id": "polyhymnia",
+  "name": "Polyhymnia",
+  "greek": "Πολύμνια",
+  "icon": "prayer",
+  "when": 23.9,
+  "row": 3,
+  "role": "Muse of sacred song",
+  "summary": "Muse of hymns to the gods. Few myths of her own survive.",
+  "ancient": "Hesiod, Theogony 78",
+  "wikipedia": "https://en.wikipedia.org/wiki/Polyhymnia",
+  "aka": "many hymns",
+  "intro": "The serious Muse of hymns to the gods, usually shown wrapped and lost in thought.",
+  "symbols": "Veil, thoughtful pose",
+  "home": "Mount Helicon",
+  "image": {
+   "src": "img/2003-6-1.jpg",
+   "title": "Charles Meynier, Polyhymnia, Muse of Eloquence",
+   "date": "1800",
+   "credit": "Cleveland Museum of Art, 2003.6.1, CC0.",
+   "url": "https://clevelandart.org/art/2003.6.1"
+  },
+  "tags": [
+   "deity",
+   "muse"
+  ]
+ },
+ {
+  "id": "terpsichore",
+  "name": "Terpsichore",
+  "greek": "Τερψιχόρη",
+  "icon": "musical-notes",
+  "when": 24.4,
+  "row": 5,
+  "role": "Muse of dance",
+  "summary": "Other writers name her, not Melpomene, as the mother of the Sirens.",
+  "ancient": "Apollonius, Argonautica 4",
+  "wikipedia": "https://en.wikipedia.org/wiki/Terpsichore",
+  "aka": "delighting in dance",
+  "intro": "The Muse of dancing and of the chorus that dances as it sings.",
+  "symbols": "Lyre",
+  "home": "Mount Helicon",
+  "image": {
+   "src": "img/1968-212.jpg",
+   "title": "Terpsichore Lyran, Muse of Lyric Poetry",
+   "date": "1816",
+   "credit": "Cleveland Museum of Art, 1968.212, CC0.",
+   "url": "https://clevelandart.org/art/1968.212"
+  },
+  "tags": [
+   "deity",
+   "muse"
+  ]
+ },
+ {
+  "id": "thalia",
+  "name": "Thalia",
+  "greek": "Θάλεια",
+  "icon": "theater-curtains",
+  "when": 26.5,
+  "row": 2,
+  "role": "Muse of comedy",
+  "summary": "With Apollo she is the mother of the Corybantes, wild dancing spirits.",
+  "ancient": "Apollodorus, Library 1.3.4",
+  "wikipedia": "https://en.wikipedia.org/wiki/Thalia",
+  "aka": "the flourishing",
+  "intro": "The cheerful Muse of comedy and country poetry.",
+  "symbols": "Comic mask, shepherd's staff",
+  "home": "Mount Helicon",
+  "image": {
+   "src": "img/1924-432-16.jpg",
+   "title": "Print: Thalia, from the Tarocchi series of Apollo and the Muses",
+   "date": "before 1467",
+   "credit": "Cleveland Museum of Art, 1924.432.16, CC0.",
+   "url": "https://clevelandart.org/art/1924.432.16"
+  },
+  "tags": [
+   "deity",
+   "muse"
+  ]
+ },
+ {
+  "id": "urania",
+  "name": "Urania",
+  "greek": "Οὐρανία",
+  "icon": "orbital",
+  "when": 27.0,
+  "row": 4,
+  "role": "Muse of astronomy",
+  "summary": "She reads the stars and is often shown with a globe.",
+  "ancient": "Hesiod, Theogony 78",
+  "wikipedia": "https://en.wikipedia.org/wiki/Urania",
+  "image": {
+   "src": "img/2003-6-3.jpg",
+   "title": "Charles Meynier, Apollo with Urania, Muse of Astronomy",
+   "date": "1798",
+   "credit": "Cleveland Museum of Art, 2003.6.3, CC0.",
+   "url": "https://clevelandart.org/art/2003.6.3"
+  },
+  "aka": "the heavenly",
+  "intro": "The Muse of the stars, called on by astronomers and later by poets of the heavens.",
+  "symbols": "Globe, compass",
+  "home": "Mount Helicon",
+  "tags": [
+   "deity",
+   "muse"
+  ]
+ },
+ {
+  "id": "laius",
+  "name": "Laius",
+  "greek": "Λάιος",
+  "icon": "chariot",
+  "when": 69.1,
+  "row": 5,
+  "role": "Old king of Thebes",
+  "summary": "Warned that his son would kill him, he has the baby left on a mountain. He dies at a crossroads.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Laius",
+  "intro": "A king who tries to escape an oracle by cruelty.",
+  "home": "Thebes",
+  "tags": [
+   "mortal",
+   "thebes"
+  ]
+ },
+ {
+  "id": "jocasta",
+  "name": "Jocasta",
+  "greek": "Ἰοκάστη",
+  "icon": "queen-crown",
+  "when": 74.9,
+  "row": 1,
+  "role": "Queen of Thebes",
+  "summary": "Wife of Laius and then, without knowing it, of her own son. She takes her life when the truth comes out.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jocasta",
+  "intro": "A practical, protective queen who distrusts prophecies. Homer calls her Epicaste.",
+  "aka": "called Epicaste by Homer",
+  "symbols": "Golden brooches",
+  "home": "Thebes",
+  "tags": [
+   "mortal",
+   "thebes"
+  ]
+ },
+ {
+  "id": "creon",
+  "name": "Creon",
+  "greek": "Κρέων",
+  "icon": "crown",
+  "when": 79.7,
+  "row": 2,
+  "role": "Brother of Jocasta, later king",
+  "summary": "He rules Thebes after Oedipus, forbids the burial of Polynices and loses his family for it.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Creon",
+  "intro": "A cautious man who becomes rigid once he holds power.",
+  "symbols": "Sceptre",
+  "home": "Thebes",
+  "tags": [
+   "mortal",
+   "thebes"
+  ]
+ },
+ {
+  "id": "ismene",
+  "name": "Ismene",
+  "greek": "Ἰσμήνη",
+  "icon": "walk",
+  "when": 81.8,
+  "row": 1,
+  "role": "Sister of Antigone",
+  "summary": "She is afraid to help bury her brother, then wants to share the punishment.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ismene",
+  "intro": "The gentler and more careful of the two sisters.",
+  "home": "Thebes",
+  "tags": [
+   "mortal",
+   "thebes"
+  ]
+ },
+ {
+  "id": "polynices",
+  "name": "Polynices",
+  "greek": "Πολυνείκης",
+  "icon": "spears",
+  "when": 82.3,
+  "row": 3,
+  "role": "Son of Oedipus",
+  "summary": "Driven out by his brother, he leads an army against Thebes. They kill each other.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Polynices",
+  "intro": "His name means much quarrelling.",
+  "symbols": "Shield",
+  "home": "Thebes, then Argos",
+  "tags": [
+   "mortal",
+   "thebes"
+  ]
+ },
+ {
+  "id": "eteocles",
+  "name": "Eteocles",
+  "greek": "Ἐτεοκλῆς",
+  "icon": "broken-shield",
+  "when": 85.4,
+  "row": 2,
+  "role": "Son of Oedipus",
+  "summary": "He holds Thebes against his brother and dies fighting him.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eteocles",
+  "intro": "The brother who defends the city and will not share its throne.",
+  "symbols": "Shield",
+  "home": "Thebes",
+  "tags": [
+   "mortal",
+   "thebes"
+  ]
+ },
+ {
+  "id": "haemon",
+  "name": "Haemon",
+  "greek": "Αἵμων",
+  "icon": "walk",
+  "when": 86.0,
+  "row": 5,
+  "role": "Son of Creon",
+  "summary": "Promised to Antigone, he argues with his father and dies beside her.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Haemon",
+  "intro": "A respectful son who chooses love and justice over obedience.",
+  "home": "Thebes",
+  "tags": [
+   "mortal",
+   "thebes"
+  ]
+ },
+ {
+  "id": "phaedra",
+  "name": "Phaedra",
+  "greek": "Φαίδρα",
+  "icon": "queen-crown",
+  "when": 71.2,
+  "row": 0,
+  "role": "Wife of Theseus",
+  "summary": "Made to love her stepson by Aphrodite, she dies and leaves a false accusation.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phaedra",
+  "intro": "A Cretan princess, sister of Ariadne, torn between desire and her good name.",
+  "symbols": "Writing tablet",
+  "home": "Born in Crete, lives in Athens and Troezen",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "hippolytus",
+  "name": "Hippolytus",
+  "greek": "Ἱππόλυτος",
+  "icon": "horse-head",
+  "when": 70.7,
+  "row": 6,
+  "role": "Son of Theseus",
+  "summary": "He rejects love, is falsely accused and dies under his father's curse.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hippolytus",
+  "intro": "A proud young hunter devoted to Artemis.",
+  "symbols": "Horses, bow",
+  "home": "Troezen",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "pentheus",
+  "name": "Pentheus",
+  "greek": "Πενθεύς",
+  "icon": "crown",
+  "when": 59.1,
+  "row": 0,
+  "role": "King of Thebes",
+  "summary": "He refuses to accept Dionysus and is torn apart by the women, led by his own mother.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pentheus",
+  "intro": "A young ruler who wants control above all, and is secretly curious.",
+  "symbols": "Fir tree",
+  "home": "Thebes",
+  "tags": [
+   "mortal",
+   "thebes"
+  ]
+ },
+ {
+  "id": "agave",
+  "name": "Agave",
+  "greek": "Ἀγαύη",
+  "icon": "open-palm",
+  "when": 47.3,
+  "row": 2,
+  "role": "Daughter of Cadmus",
+  "summary": "Maddened by Dionysus, she kills her son without knowing him.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Agave",
+  "intro": "A Theban princess, sister of Semele.",
+  "symbols": "Wand of ivy",
+  "home": "Thebes",
+  "tags": [
+   "mortal",
+   "thebes"
+  ]
+ },
+ {
+  "id": "io",
+  "name": "Io",
+  "greek": "Ἰώ",
+  "icon": "cow",
+  "when": 37.0,
+  "row": 2,
+  "role": "Priestess turned into a cow",
+  "summary": "Loved by Zeus and hounded by Hera, she wanders as far as Egypt.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Io",
+  "intro": "A princess of Argos, ancestor of great families including that of Heracles.",
+  "symbols": "Horns, gadfly",
+  "home": "Argos",
+  "tags": [
+   "mortal",
+   "metamorphosis"
+  ]
+ },
+ {
+  "id": "electra",
+  "name": "Electra",
+  "greek": "Ἠλέκτρα",
+  "icon": "amphora",
+  "when": 104.9,
+  "row": 3,
+  "role": "Daughter of Agamemnon",
+  "summary": "She mourns her father for years and helps her brother avenge him.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Electra",
+  "intro": "Unbending in grief and loyalty, she is the heroine of plays by two great poets.",
+  "symbols": "Water jar",
+  "home": "Mycenae",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "aegisthus",
+  "name": "Aegisthus",
+  "greek": "Αἴγισθος",
+  "icon": "dripping-sword",
+  "when": 100.4,
+  "row": 4,
+  "role": "Lover of Clytemnestra",
+  "summary": "He shares in the murder of Agamemnon and is killed by Orestes.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aegisthus",
+  "intro": "A cousin of Agamemnon with an old family grudge.",
+  "home": "Mycenae",
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "furies",
+  "name": "Furies",
+  "greek": "Ἐρινύες",
+  "icon": "snake",
+  "when": 110.0,
+  "row": 0,
+  "role": "Avengers of family blood",
+  "summary": "They hunt Orestes, are outvoted in court and accept a new home in Athens.",
+  "wikipedia": "https://en.wikipedia.org/wiki/Erinyes",
+  "intro": "Ancient goddesses who punish those who harm their own kin. Politely called the Kindly Ones.",
+  "aka": "the Kindly Ones",
+  "symbols": "Snakes, torches, whips",
+  "home": "Beneath the earth, later Athens",
+  "roman": "Furiae, Dirae",
+  "tags": [
+   "deity"
+  ]
+ },
+ {
+  "id": "eros",
+  "name": "Eros",
+  "greek": "Ἔρως",
+  "icon": "heart-wings",
+  "when": 11.4,
+  "role": "God of desire",
+  "summary": "His arrows make gods and mortals fall in love. The Romans call him Cupid.",
+  "intro": "Hesiod makes him one of the first powers of the world. Later writers make him the winged son of Aphrodite.",
+  "ancient": "Hesiod, Theogony 116–122; Ovid, Metamorphoses 1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eros",
+  "row": 2,
+  "image": {
+   "src": "img/1962-37.jpg",
+   "title": "Cupid and Psyche",
+   "date": "1817",
+   "credit": "Cleveland Museum of Art, 1962.37, CC0.",
+   "url": "https://clevelandart.org/art/1962.37"
+  },
+  "roman": "Cupid, Amor",
+  "tags": [
+   "deity"
+  ]
+ },
+ {
+  "id": "psyche",
+  "name": "Psyche",
+  "greek": "Ψυχή",
+  "icon": "candle-flame",
+  "when": 19.6,
+  "role": "The soul, wife of Eros",
+  "summary": "A mortal princess who loses Eros, wins him back and becomes immortal.",
+  "intro": "Her name means breath or soul. Her story survives in a Latin novel, written long after Homer.",
+  "ancient": "Apuleius, The Golden Ass 4–6",
+  "wikipedia": "https://en.wikipedia.org/wiki/Psyche_(mythology)",
+  "row": 1,
+  "image": {
+   "src": "img/1962-37.jpg",
+   "title": "Cupid and Psyche",
+   "date": "1817",
+   "credit": "Cleveland Museum of Art, 1962.37, CC0.",
+   "url": "https://clevelandart.org/art/1962.37"
+  },
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "echo",
+  "name": "Echo",
+  "greek": "Ἠχώ",
+  "icon": "musical-notes",
+  "when": 30.9,
+  "role": "Nymph of the repeated voice",
+  "summary": "A mountain nymph who can only repeat what others say.",
+  "intro": "Punished by Hera and rejected by Narcissus, she fades until only her voice is left.",
+  "ancient": "Ovid, Metamorphoses 3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Echo_(mythology)",
+  "row": 0,
+  "tags": [
+   "nymph",
+   "metamorphosis"
+  ]
+ },
+ {
+  "id": "narcissus",
+  "name": "Narcissus",
+  "greek": "Νάρκισσος",
+  "icon": "daisy",
+  "when": 33.9,
+  "role": "In love with his reflection",
+  "summary": "A beautiful youth who scorns everyone and falls in love with his own face.",
+  "intro": "Where he dies, the flower named after him grows.",
+  "ancient": "Ovid, Metamorphoses 3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Narcissus_(mythology)",
+  "row": 1,
+  "image": {
+   "src": "img/1988-150.jpg",
+   "title": "Drawing: Narcissus",
+   "date": "first half of the 1600s",
+   "credit": "Cleveland Museum of Art, 1988.150, CC0.",
+   "url": "https://clevelandart.org/art/1988.150"
+  },
+  "tags": [
+   "mortal",
+   "metamorphosis"
+  ]
+ },
+ {
+  "id": "daphne",
+  "name": "Daphne",
+  "greek": "Δάφνη",
+  "icon": "laurels",
+  "when": 36.5,
+  "role": "The nymph who became laurel",
+  "summary": "A river's daughter who flees Apollo and is turned into a tree.",
+  "intro": "The laurel stayed sacred to Apollo, and crowned the winners at his games at Delphi.",
+  "ancient": "Ovid, Metamorphoses 1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Daphne",
+  "row": 0,
+  "image": {
+   "src": "img/1992-230.jpg",
+   "title": "Apollo and Daphne",
+   "date": "about 1700",
+   "credit": "Cleveland Museum of Art, 1992.230, CC0.",
+   "url": "https://clevelandart.org/art/1992.230"
+  },
+  "tags": [
+   "nymph",
+   "metamorphosis"
+  ]
+ },
+ {
+  "id": "arachne",
+  "name": "Arachne",
+  "greek": "Ἀράχνη",
+  "icon": "spider-web",
+  "when": 41.4,
+  "role": "The weaver",
+  "summary": "A Lydian girl who matches Athena at weaving and is turned into a spider.",
+  "intro": "Her story is a warning about pride, and also about how gods treat people who are right.",
+  "ancient": "Ovid, Metamorphoses 6",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arachne",
+  "row": 0,
+  "image": {
+   "src": "img/1930-97.jpg",
+   "title": "Print: Arachne",
+   "date": "1884",
+   "credit": "Cleveland Museum of Art, 1930.97, CC0.",
+   "url": "https://clevelandart.org/art/1930.97"
+  },
+  "tags": [
+   "mortal",
+   "metamorphosis"
+  ]
+ },
+ {
+  "id": "midas",
+  "name": "Midas",
+  "greek": "Μίδας",
+  "icon": "coins-pile",
+  "when": 41.9,
+  "role": "King of the golden touch",
+  "summary": "A king of Phrygia whose wish for gold nearly starves him.",
+  "intro": "A real king called Midas ruled Phrygia in the 700s BCE; the golden touch is legend.",
+  "ancient": "Ovid, Metamorphoses 11",
+  "wikipedia": "https://en.wikipedia.org/wiki/Midas",
+  "row": 3,
+  "image": {
+   "src": "img/1968-256.jpg",
+   "title": "Print: Silenus and King Midas",
+   "date": "mid-1500s",
+   "credit": "Cleveland Museum of Art, 1968.256, CC0.",
+   "url": "https://clevelandart.org/art/1968.256"
+  },
+  "tags": [
+   "mortal",
+   "metamorphosis"
+  ]
+ },
+ {
+  "id": "pygmalion",
+  "name": "Pygmalion",
+  "greek": "Πυγμαλίων",
+  "icon": "anvil",
+  "when": 45.7,
+  "role": "Sculptor of Cyprus",
+  "summary": "He carves a woman out of ivory, and Aphrodite brings her to life.",
+  "intro": "His story is behind many later works about creators who love what they make.",
+  "ancient": "Ovid, Metamorphoses 10",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pygmalion_(mythology)",
+  "row": 3,
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "eurystheus",
+  "name": "Eurystheus",
+  "greek": "Εὐρυσθεύς",
+  "icon": "crown",
+  "when": 76.5,
+  "role": "King who sets the labours",
+  "summary": "King of Tiryns and Mycenae, whom Heracles must serve.",
+  "intro": "Hera had him born first, so that the throne meant for Heracles went to him.",
+  "ancient": "Apollodorus, Library 2.5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eurystheus",
+  "row": 2,
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "deianira",
+  "name": "Deianira",
+  "greek": "Δῃάνειρα",
+  "icon": "chained-heart",
+  "when": 84.4,
+  "role": "Wife of Heracles",
+  "summary": "Her love charm turns out to be the poison that ends his life.",
+  "intro": "Sophocles tells her story with great sympathy in Women of Trachis.",
+  "ancient": "Apollodorus, Library 2.7",
+  "wikipedia": "https://en.wikipedia.org/wiki/Deianira",
+  "row": 4,
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "pelias",
+  "name": "Pelias",
+  "greek": "Πελίας",
+  "icon": "imperial-crown",
+  "when": 67.0,
+  "role": "Usurping king of Iolcus",
+  "summary": "He sends Jason after the Golden Fleece to be rid of him.",
+  "intro": "A son of Poseidon who takes a throne that is not his.",
+  "ancient": "Apollodorus, Library 1.9",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pelias",
+  "row": 4,
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "aeetes",
+  "name": "Aeetes",
+  "greek": "Αἰήτης",
+  "icon": "sun-spear",
+  "when": 75.4,
+  "role": "King of Colchis",
+  "summary": "Keeper of the Golden Fleece and father of Medea.",
+  "intro": "He is a son of the Sun and a brother of Circe.",
+  "ancient": "Apollodorus, Library 1.9",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ae%C3%ABtes",
+  "row": 4,
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "atlas",
+  "name": "Atlas",
+  "greek": "Ἄτλας",
+  "icon": "earth-africa-europe",
+  "when": 7.2,
+  "role": "Titan who holds up the sky",
+  "summary": "Punished by Zeus to carry the sky on his shoulders at the western edge of the world.",
+  "intro": "In Ovid, Perseus turns him into a mountain with Medusa's head, and the Atlas Mountains carry his name.",
+  "ancient": "Hesiod, Theogony 507–520; Ovid, Metamorphoses 4",
+  "wikipedia": "https://en.wikipedia.org/wiki/Atlas_(mythology)",
+  "row": 2,
+  "tags": [
+   "titan",
+   "deity"
+  ]
+ },
+ {
+  "id": "phaethon",
+  "name": "Phaethon",
+  "greek": "Φαέθων",
+  "icon": "chariot",
+  "when": 34.4,
+  "role": "The boy who drove the sun",
+  "summary": "Son of the sun god, who falls from the sky after losing control of the chariot.",
+  "intro": "His name means shining. After his fall his sisters turn into trees that weep amber.",
+  "ancient": "Ovid, Metamorphoses 1.747–2.400",
+  "wikipedia": "https://en.wikipedia.org/wiki/Phaethon",
+  "row": 3,
+  "tags": [
+   "mortal",
+   "metamorphosis"
+  ]
+ },
+ {
+  "id": "callisto",
+  "name": "Callisto",
+  "greek": "Καλλιστώ",
+  "icon": "star-formation",
+  "when": 38.6,
+  "role": "Nymph turned into a bear",
+  "summary": "A follower of Artemis whom Hera turns into a bear, and Zeus places among the stars.",
+  "intro": "She becomes the constellation of the Great Bear.",
+  "ancient": "Ovid, Metamorphoses 2.401–530",
+  "wikipedia": "https://en.wikipedia.org/wiki/Callisto_(mythology)",
+  "row": 1,
+  "image": {
+   "src": "img/2023-45.jpg",
+   "title": "Drawing: Jupiter (Zeus) in the guise of Diana (Artemis) and Callisto",
+   "date": "1733",
+   "credit": "Cleveland Museum of Art, 2023.45, CC0.",
+   "url": "https://clevelandart.org/art/2023.45"
+  },
+  "tags": [
+   "nymph",
+   "metamorphosis"
+  ]
+ },
+ {
+  "id": "actaeon",
+  "name": "Actaeon",
+  "greek": "Ἀκταίων",
+  "icon": "deer",
+  "when": 49.7,
+  "role": "Hunter turned into a deer",
+  "summary": "He sees Artemis bathing, and is changed into a deer and set upon by his own hounds.",
+  "intro": "Ovid says it was a mistake, not a crime, that brought him to the pool.",
+  "ancient": "Ovid, Metamorphoses 3.138–252",
+  "wikipedia": "https://en.wikipedia.org/wiki/Actaeon",
+  "row": 1,
+  "tags": [
+   "mortal",
+   "metamorphosis"
+  ]
+ },
+ {
+  "id": "pyramus",
+  "name": "Pyramus",
+  "greek": "Πύραμος",
+  "icon": "bloody-sword",
+  "when": 51.3,
+  "role": "Lover from Babylon",
+  "summary": "He loves Thisbe through a crack in a wall, and dies under a mulberry tree.",
+  "intro": "Shakespeare played with the story in A Midsummer Night's Dream, and it is often compared with Romeo and Juliet.",
+  "ancient": "Ovid, Metamorphoses 4.55–166",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pyramus_and_Thisbe",
+  "row": 0,
+  "image": {
+   "src": "img/1950-396.jpg",
+   "title": "Print: Pyramus and Thisbe",
+   "date": "about 1510",
+   "credit": "Cleveland Museum of Art, 1950.396, CC0.",
+   "url": "https://clevelandart.org/art/1950.396"
+  },
+  "tags": [
+   "mortal",
+   "metamorphosis"
+  ]
+ },
+ {
+  "id": "thisbe",
+  "name": "Thisbe",
+  "greek": "Θίσβη",
+  "icon": "broken-heart",
+  "when": 52.3,
+  "role": "Lover from Babylon",
+  "summary": "She flees a lioness, then finds Pyramus dying and follows him in death.",
+  "intro": "Her veil, dropped as she runs, causes the tragedy.",
+  "ancient": "Ovid, Metamorphoses 4.55–166",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pyramus_and_Thisbe",
+  "row": 3,
+  "tags": [
+   "mortal",
+   "metamorphosis"
+  ]
+ },
+ {
+  "id": "niobe",
+  "name": "Niobe",
+  "greek": "Νιόβη",
+  "icon": "tombstone",
+  "when": 55.4,
+  "role": "Queen who boasted",
+  "summary": "She boasts that she has more children than Leto, and loses them all.",
+  "intro": "She turns into a rock that weeps; Homer already mentions her in the Iliad.",
+  "ancient": "Ovid, Metamorphoses 6.146–312; Homer, Iliad 24",
+  "wikipedia": "https://en.wikipedia.org/wiki/Niobe",
+  "row": 2,
+  "tags": [
+   "mortal",
+   "metamorphosis",
+   "thebes"
+  ]
+ },
+ {
+  "id": "philemon",
+  "name": "Philemon",
+  "greek": "Φιλήμων",
+  "icon": "oak",
+  "when": 49.1,
+  "role": "Old man who welcomed the gods",
+  "summary": "A poor old man who, with his wife Baucis, hosts Zeus and Hermes.",
+  "intro": "Their story is the classic Greek tale of hospitality, called xenia.",
+  "ancient": "Ovid, Metamorphoses 8.611–724",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baucis_and_Philemon",
+  "row": 3,
+  "image": {
+   "src": "img/1943-571.jpg",
+   "title": "Print: Jupiter (Zeus) and Mercury (Hermes) at the house of Philemon and Baucis",
+   "date": "1613",
+   "credit": "Cleveland Museum of Art, 1943.571, CC0.",
+   "url": "https://clevelandart.org/art/1943.571"
+  },
+  "tags": [
+   "mortal",
+   "metamorphosis"
+  ]
+ },
+ {
+  "id": "baucis",
+  "name": "Baucis",
+  "greek": "Βαυκίς",
+  "icon": "campfire",
+  "when": 59.6,
+  "role": "Old woman who welcomed the gods",
+  "summary": "She shares her last food with two strangers, and is rewarded.",
+  "intro": "She and Philemon become an oak and a linden, side by side.",
+  "ancient": "Ovid, Metamorphoses 8.611–724",
+  "wikipedia": "https://en.wikipedia.org/wiki/Baucis_and_Philemon",
+  "row": 4,
+  "tags": [
+   "mortal",
+   "metamorphosis"
+  ]
+ },
+ {
+  "id": "deucalion",
+  "name": "Deucalion",
+  "greek": "Δευκαλίων",
+  "icon": "raft",
+  "when": 32.3,
+  "role": "Survivor of the flood",
+  "summary": "Son of Prometheus, who remakes humankind from stones after the flood.",
+  "intro": "In some versions Prometheus warns him to build a chest or boat.",
+  "ancient": "Ovid, Metamorphoses 1.313–415; Apollodorus, Library 1.7.2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Deucalion",
+  "row": 2,
+  "tags": [
+   "mortal",
+   "metamorphosis"
+  ]
+ },
+ {
+  "id": "pyrrha",
+  "name": "Pyrrha",
+  "greek": "Πύρρα",
+  "icon": "rock",
+  "when": 39.1,
+  "role": "Survivor of the flood",
+  "summary": "Wife of Deucalion; the stones she throws become women.",
+  "intro": "She is the daughter of Epimetheus and Pandora.",
+  "ancient": "Ovid, Metamorphoses 1.313–415; Apollodorus, Library 1.7.2",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pyrrha_(mythology)",
+  "row": 4,
+  "tags": [
+   "mortal",
+   "metamorphosis"
+  ]
+ },
+ {
+  "id": "bellerophon",
+  "name": "Bellerophon",
+  "greek": "Βελλεροφόντης",
+  "icon": "horse-head",
+  "when": 52.8,
+  "role": "Tamer of Pegasus",
+  "summary": "He kills the Chimera riding the winged horse Pegasus.",
+  "intro": "Later he tries to fly to Olympus on Pegasus, and is thrown down.",
+  "ancient": "Homer, Iliad 6.155–205; Apollodorus, Library 2.3.1",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bellerophon",
+  "row": 5,
+  "image": {
+   "src": "img/1977-179.jpg",
+   "title": "Red-figure situla: Bellerophon slaying the Chimaera",
+   "date": "about 350 BCE",
+   "credit": "Cleveland Museum of Art, 1977.179, CC0.",
+   "url": "https://clevelandart.org/art/1977.179"
+  },
+  "tags": [
+   "hero",
+   "mortal"
+  ]
+ },
+ {
+  "id": "sisyphus",
+  "name": "Sisyphus",
+  "greek": "Σίσυφος",
+  "icon": "rock",
+  "when": 46.2,
+  "role": "King who cheated death",
+  "summary": "Punished for ever in the Underworld by rolling a boulder uphill.",
+  "intro": "Homer already describes the stone that rolls back down each time.",
+  "ancient": "Homer, Odyssey 11.593–600; Apollodorus, Library 1.9.3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sisyphus",
+  "row": 5,
+  "tags": [
+   "mortal"
+  ]
+ },
+ {
+  "id": "atalanta",
+  "name": "Atalanta",
+  "greek": "Ἀταλάντη",
+  "icon": "boar",
+  "when": 62.8,
+  "role": "Huntress and runner",
+  "summary": "A swift huntress who takes part in the hunt for the Calydonian boar.",
+  "intro": "In one story only golden apples, dropped in her path, make her lose a footrace.",
+  "ancient": "Apollodorus, Library 3.9.2; Ovid, Metamorphoses 10.560–707",
+  "wikipedia": "https://en.wikipedia.org/wiki/Atalanta",
+  "row": 4,
+  "image": {
+   "src": "img/1966-114.jpg",
+   "title": "White-ground lekythos: Atalanta and Erotes",
+   "date": "about 500–490 BCE",
+   "credit": "Cleveland Museum of Art, 1966.114, CC0.",
+   "url": "https://clevelandart.org/art/1966.114"
+  },
+  "tags": [
+   "hero",
+   "mortal"
+  ]
+ },
+ {
+  "id": "adamastor",
+  "name": "Adamastor",
+  "greek": "",
+  "icon": "rock",
+  "when": 13.5,
+  "role": "Giant turned into a cape",
+  "summary": "A giant who loved the sea nymph Thetis and was turned to stone.",
+  "intro": "He is not in ancient Greek myth but a creation of Camões, who gives him the old story of the giants who fought the gods.",
+  "ancient": "Camões, Os Lusíadas, Canto V",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adamastor",
+  "tags": [
+   "monster",
+   "metamorphosis"
+  ],
+  "row": 3
+ },
+ {
+  "id": "luso",
+  "name": "Luso",
+  "greek": "",
+  "icon": "wine-glass",
+  "when": 48.6,
+  "role": "Companion of Bacchus",
+  "summary": "A legendary friend of Bacchus whose name Camões gives to Lusitania, that is, to Portugal.",
+  "intro": "The Portuguese poet's name for themselves, the Lusíadas, means the sons of Luso.",
+  "ancient": "Camões, Os Lusíadas, Canto I",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lusus",
+  "tags": [
+   "mortal"
+  ],
+  "row": 6
+ },
+ {
+  "id": "hyacinthus",
+  "name": "Hyacinthus",
+  "greek": "Ὑάκινθος",
+  "icon": "daisy",
+  "when": 40.9,
+  "role": "Spartan prince loved by Apollo",
+  "summary": "A beautiful young prince loved by Apollo. While they throw the discus together, the jealous west wind Zephyrus blows the disc off course and it strikes Hyacinthus dead.",
+  "intro": "From his blood Apollo makes the hyacinth flower. Sparta kept an annual festival, the Hyacinthia, in his honour.",
+  "ancient": "Ovid, Metamorphoses 10.162–219; Apollodorus, Library 1.3.3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hyacinthus_(mythology)",
+  "tags": [
+   "mortal",
+   "metamorphosis"
+  ],
+  "row": 6
+ },
+ {
+  "id": "adonis",
+  "name": "Adonis",
+  "greek": "Ἄδωνις",
+  "icon": "boar",
+  "when": 42.5,
+  "role": "Beautiful youth loved by Aphrodite",
+  "summary": "Aphrodite falls in love with him and begs him not to hunt dangerous beasts. He hunts a wild boar anyway, and it kills him. Red anemones grow from his blood.",
+  "intro": "Persephone also loves him, so Zeus rules that he spends part of the year with each goddess. The story was tied to a yearly mourning festival.",
+  "ancient": "Ovid, Metamorphoses 10.503–739; Apollodorus, Library 3.14.4",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adonis",
+  "tags": [
+   "mortal",
+   "metamorphosis"
+  ],
+  "row": 5
+ },
+ {
+  "id": "ganymede",
+  "name": "Ganymede",
+  "greek": "Γανυμήδης",
+  "icon": "eagle-emblem",
+  "when": 44.6,
+  "role": "Trojan prince, cupbearer of the gods",
+  "summary": "A Trojan prince, the most beautiful of mortals. Zeus, in the shape of an eagle, carries him off to Olympus to pour the gods' wine.",
+  "intro": "He is given eternal youth. His father Tros is paid with immortal horses, and later writers make Ganymede the constellation Aquarius.",
+  "ancient": "Homer, Iliad 20.231–235; Homeric Hymn to Aphrodite 202–217",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ganymede_(mythology)",
+  "tags": [
+   "mortal",
+   "trojan"
+  ],
+  "row": 6
+ },
+ {
+  "id": "selene",
+  "name": "Selene",
+  "greek": "Σελήνη",
+  "icon": "sun-cloud",
+  "when": 20.7,
+  "role": "Goddess of the Moon",
+  "summary": "The Moon as a goddess, who drives her silver chariot across the night sky. She is a sister of Helios, the Sun, and of Eos, the dawn.",
+  "intro": "She loves the sleeping shepherd Endymion and visits him each night. Later writers often blend her with Artemis.",
+  "ancient": "Hesiod, Theogony 371–374; Homeric Hymn 32",
+  "wikipedia": "https://en.wikipedia.org/wiki/Selene",
+  "tags": [
+   "titan",
+   "deity"
+  ],
+  "row": 5
+ },
+ {
+  "id": "helios",
+  "name": "Helios",
+  "greek": "Ἥλιος",
+  "icon": "sun",
+  "when": 19.1,
+  "role": "God of the Sun",
+  "summary": "The Sun as a god, who drives a blazing chariot across the sky each day and sails back around the world by night in a golden cup. He sees everything.",
+  "intro": "Because he sees everything, he is the one who tells Demeter where Persephone went. His son Phaethon once tries to drive the chariot and fails.",
+  "ancient": "Hesiod, Theogony 371–374; Homeric Hymn 31",
+  "wikipedia": "https://en.wikipedia.org/wiki/Helios",
+  "tags": [
+   "titan",
+   "deity"
+  ],
+  "row": 6
+ },
+ {
+  "id": "eos",
+  "name": "Eos",
+  "greek": "Ἠώς",
+  "icon": "sunrise",
+  "when": 24.9,
+  "role": "Goddess of the dawn",
+  "summary": "Sister of Helios and Selene, she opens the gates of the sky each morning with rosy fingers. She often falls in love with mortal men, among them Tithonus.",
+  "intro": "Homer's favourite epithet for her is “rosy-fingered”. Her tears for her son Memnon, killed at Troy, are said to be the morning dew.",
+  "ancient": "Hesiod, Theogony 371–382; Homer, Iliad 1.477",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eos",
+  "tags": [
+   "titan",
+   "deity"
+  ],
+  "row": 0
+ },
+ {
+  "id": "tithonus",
+  "name": "Tithonus",
+  "greek": "Τιθωνός",
+  "icon": "candle-flame",
+  "when": 26.0,
+  "role": "Lover of the dawn, who grows old for ever",
+  "summary": "A Trojan prince, brother of Priam, whom Eos carries off. She asks Zeus to make him immortal but forgets to ask for eternal youth.",
+  "intro": "He shrivels with age until only his voice is left. In a later tale Eos turns him into a cicada.",
+  "ancient": "Homeric Hymn to Aphrodite 218–238",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tithonus",
+  "tags": [
+   "mortal",
+   "trojan",
+   "metamorphosis"
+  ],
+  "row": 6
+ },
+ {
+  "id": "endymion",
+  "name": "Endymion",
+  "greek": "Ἐνδυμίων",
+  "icon": "bed",
+  "when": 34.9,
+  "role": "Shepherd loved by the Moon",
+  "summary": "A handsome young shepherd who sleeps for ever on Mount Latmos. The moon goddess Selene loves him and comes down to him each night.",
+  "intro": "In one version Zeus lets him choose his fate, and he picks an endless sleep without growing old.",
+  "ancient": "Apollodorus, Library 1.7.5; Apollonius of Rhodes, Argonautica 4.57–66",
+  "wikipedia": "https://en.wikipedia.org/wiki/Endymion_(mythology)",
+  "tags": [
+   "mortal"
+  ],
+  "row": 6
+ },
+ {
+  "id": "zephyrus",
+  "name": "Zephyrus",
+  "greek": "Ζέφυρος",
+  "icon": "whirlwind",
+  "when": 28.6,
+  "role": "God of the west wind",
+  "summary": "The soft west wind that brings spring. In one story he loves Hyacinthus and, jealous that Apollo is preferred, blows the discus into the boy's head.",
+  "intro": "He is also said to be the husband of Iris and a father of Achilles's horses.",
+  "ancient": "Hesiod, Theogony 378–380; Homer, Iliad 16.149–151",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zephyrus",
+  "tags": [
+   "deity"
+  ],
+  "row": 3
+ },
+ {
+  "id": "pan",
+  "name": "Pan",
+  "greek": "Πάν",
+  "icon": "flute",
+  "when": 27.9,
+  "role": "God of shepherds and wild places",
+  "summary": "A goat-legged god of flocks, mountains and caves, who lives in Arcadia. His shout can fill travellers with sudden fear, and from his name comes the word panic.",
+  "intro": "He plays the pipes he makes from reeds. In the stories he is usually a rejected lover, chasing nymphs who escape him.",
+  "ancient": "Homeric Hymn 19; Herodotus 6.105",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pan_(god)",
+  "tags": [
+   "deity"
+  ],
+  "row": 0
+ },
+ {
+  "id": "syrinx",
+  "name": "Syrinx",
+  "greek": "Σῦριγξ",
+  "icon": "grass",
+  "when": 30.2,
+  "role": "Nymph who became the reeds",
+  "summary": "An Arcadian nymph who follows Artemis and wants to stay unmarried. Pursued by Pan, she runs to the river Ladon and prays to be changed.",
+  "intro": "She becomes a bed of reeds. Pan cuts them to different lengths and binds them together to make the first panpipes, called syrinx in Greek.",
+  "ancient": "Ovid, Metamorphoses 1.689–712",
+  "wikipedia": "https://en.wikipedia.org/wiki/Syrinx_(mythology)",
+  "tags": [
+   "nymph",
+   "metamorphosis"
+  ],
+  "row": 4
+ },
+ {
+  "id": "marsyas",
+  "name": "Marsyas",
+  "greek": "Μαρσύας",
+  "icon": "flute",
+  "when": 55.9,
+  "role": "Satyr who challenged Apollo",
+  "summary": "A satyr who finds the double flute that Athena threw away, and learns to play it superbly. He challenges Apollo and his lyre to a contest, with the Muses as judges.",
+  "intro": "Apollo wins, and punishes him cruelly. The tale is a warning about boasting of one's skill before the gods.",
+  "ancient": "Apollodorus, Library 1.4.2; Ovid, Metamorphoses 6.382–400",
+  "wikipedia": "https://en.wikipedia.org/wiki/Marsyas",
+  "tags": [
+   "metamorphosis"
+  ],
+  "row": 0
+ },
+ {
+  "id": "silenus",
+  "name": "Silenus",
+  "greek": "Σειληνός",
+  "icon": "wine-glass",
+  "when": 61.2,
+  "role": "Old satyr, tutor of Dionysus",
+  "summary": "An old, fat, usually drunk satyr who raised Dionysus and follows his band. He is also said to be wise, though his wisdom comes with the wine.",
+  "intro": "When King Midas captures him, Silenus tells him that the best thing for humans is never to be born. Midas returns him to Dionysus.",
+  "ancient": "Ovid, Metamorphoses 11.85–145; Pausanias 1.23.5",
+  "wikipedia": "https://en.wikipedia.org/wiki/Silenus",
+  "tags": [
+   "deity"
+  ],
+  "row": 5
+ },
+ {
+  "id": "meleager",
+  "name": "Meleager",
+  "greek": "Μελέαγρος",
+  "icon": "spears",
+  "when": 67.5,
+  "role": "Prince of Calydon and hunter of the boar",
+  "summary": "A prince who leads the hunt for the huge boar that Artemis sent against Calydon. He gives the hide to Atalanta, and in the quarrel that follows kills his mother's brothers.",
+  "intro": "His mother Althaea then burns the log on which his life depends, and he dies.",
+  "ancient": "Homer, Iliad 9.529–599; Ovid, Metamorphoses 8.260–546",
+  "wikipedia": "https://en.wikipedia.org/wiki/Meleager",
+  "tags": [
+   "hero",
+   "mortal"
+  ],
+  "row": 6
+ },
+ {
+  "id": "argonauts",
+  "name": "The Argonauts",
+  "greek": "Ἀργοναῦται",
+  "icon": "galley",
+  "when": 73.9,
+  "role": "Jason's crew of heroes",
+  "summary": "The heroes who sail on the ship Argo with Jason to fetch the Golden Fleece. Heracles, Orpheus, Peleus and the twins Castor and Pollux are among them.",
+  "intro": "The poet Apollonius of Rhodes tells their voyage at length. The ship carries a speaking timber from the oak of Dodona.",
+  "ancient": "Apollonius of Rhodes, Argonautica; Pindar, Pythian 4",
+  "wikipedia": "https://en.wikipedia.org/wiki/Argonauts",
+  "tags": [
+   "hero"
+  ],
+  "row": 6
+ },
+ {
+  "id": "amazons",
+  "name": "The Amazons",
+  "greek": "Ἀμαζόνες",
+  "icon": "swordwoman",
+  "when": 78.6,
+  "role": "Nation of warrior women",
+  "summary": "A people of warrior women at the edge of the known world, children of Ares. They ride, hunt and fight, and heroes are sent against them.",
+  "intro": "Heracles fights them for their queen's belt, and Theseus carries off one of them. They also come to Troy to help Priam.",
+  "ancient": "Herodotus 4.110–117; Apollodorus, Library 2.5.9",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amazons",
+  "tags": [
+   "mortal"
+  ],
+  "row": 6
+ },
+ {
+  "id": "hippolyta",
+  "name": "Hippolyta",
+  "greek": "Ἱππολύτη",
+  "icon": "queen-crown",
+  "when": 80.7,
+  "role": "Queen of the Amazons",
+  "summary": "Queen of the Amazons, who owns a war belt given to her by Ares. Heracles is sent to fetch it as his ninth labour.",
+  "intro": "In some tellings she dies in the fight. In others the Amazon taken by Theseus is Antiope or Hippolyta, and she is the mother of Hippolytus.",
+  "ancient": "Apollodorus, Library 2.5.9; Plutarch, Theseus 26–28",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hippolyta",
+  "tags": [
+   "mortal"
+  ],
+  "row": 4
+ },
+ {
+  "id": "seven",
+  "name": "The Seven Against Thebes",
+  "greek": "Ἑπτὰ ἐπὶ Θήβας",
+  "icon": "spears",
+  "when": 82.8,
+  "role": "Seven champions who march on Thebes",
+  "summary": "Seven champions, led by Polynices and by Adrastus of Argos, march against Thebes to win Polynices his half of the throne. Each attacks one of the seven gates.",
+  "intro": "All but one die before the walls, and the brothers Polynices and Eteocles kill each other. Aeschylus made the siege into a famous play.",
+  "ancient": "Aeschylus, Seven Against Thebes; Apollodorus, Library 3.6.3–8",
+  "wikipedia": "https://en.wikipedia.org/wiki/Seven_against_Thebes",
+  "tags": [
+   "thebes",
+   "hero"
+  ],
+  "row": 5
+ },
+ {
+  "id": "pegasus",
+  "name": "Pegasus",
+  "greek": "Πήγασος",
+  "icon": "horse-head",
+  "when": 87.0,
+  "role": "The winged horse",
+  "summary": "A winged horse that springs from Medusa's blood when Perseus cuts off her head. He is the son of Poseidon.",
+  "intro": "Bellerophon tames him with a golden bridle from Athena. Pegasus then carries the thunderbolts of Zeus. His hoof strikes a spring on Mount Helicon, the Hippocrene, sacred to the Muses.",
+  "ancient": "Hesiod, Theogony 280–286; Pindar, Olympian 13",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pegasus",
+  "tags": [
+   "monster"
+  ],
+  "row": 3
+ },
+ {
+  "id": "chimera",
+  "name": "The Chimera",
+  "greek": "Χίμαιρα",
+  "icon": "lion",
+  "when": 88.6,
+  "role": "Fire-breathing monster of Lycia",
+  "summary": "A monster with the head of a lion, the body of a goat and a snake for a tail, which breathes fire. It terrorises the country of Lycia.",
+  "intro": "King Iobates sends Bellerophon to kill it, hoping the hero will die. Bellerophon shoots it from the air, riding Pegasus.",
+  "ancient": "Homer, Iliad 6.179–183; Hesiod, Theogony 319–325",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chimera_(mythology)",
+  "tags": [
+   "monster"
+  ],
+  "row": 4
+ }
+]

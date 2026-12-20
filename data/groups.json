@@ -1,0 +1,37 @@
+[
+ {
+  "id": "gods",
+  "title": "Gods and beginnings",
+  "intro": "How the world and the gods came to be."
+ },
+ {
+  "id": "tales",
+  "title": "Loves and transformations",
+  "intro": "Short, famous myths about desire, pride and change."
+ },
+ {
+  "id": "heroes",
+  "title": "The age of heroes",
+  "intro": "Monsters, mazes and daring escapes, a generation or more before Troy."
+ },
+ {
+  "id": "troy",
+  "title": "The Trojan War",
+  "intro": "Start with the whole war, then read Homer's account of its tenth year."
+ },
+ {
+  "id": "home",
+  "title": "The way home",
+  "intro": "What happens to the winners."
+ },
+ {
+  "id": "stage",
+  "title": "On the stage",
+  "intro": "Key tragedies, mostly performed in Athens in the 5th century BCE, retold scene by scene."
+ },
+ {
+  "id": "echoes",
+  "title": "Later retellings",
+  "intro": "Greek myths reborn in later poems, not told by the Greeks themselves."
+ }
+]

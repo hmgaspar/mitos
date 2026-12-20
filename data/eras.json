@@ -1,0 +1,32 @@
+[
+ {
+  "id": "gods",
+  "title": "Age of gods",
+  "from": 0.0,
+  "to": 29.65
+ },
+ {
+  "id": "mingle",
+  "title": "Gods and mortals",
+  "from": 29.65,
+  "to": 48.85
+ },
+ {
+  "id": "heroes",
+  "title": "Age of heroes",
+  "from": 48.85,
+  "to": 83.6
+ },
+ {
+  "id": "troy",
+  "title": "The Iliad: Troy",
+  "from": 83.6,
+  "to": 116.5
+ },
+ {
+  "id": "return",
+  "title": "The Odyssey: home",
+  "from": 116.5,
+  "to": 139.7
+ }
+]

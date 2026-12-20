@@ -1,0 +1,988 @@
+{
+ "myth": {
+  "art": "dante",
+  "width": 2000,
+  "height": 1700,
+  "places": [
+   {
+    "id": "d-wood",
+    "name": "The dark wood",
+    "x": 230,
+    "y": 330,
+    "kind": "known",
+    "rank": 1,
+    "icon": "oak",
+    "characters": [
+     "dante",
+     "virgil",
+     "muses",
+     "beasts",
+     "lucia"
+    ],
+    "note": "Dante is lost here at the start of the poem. Virgil finds him, and the Muses are called on for help.",
+    "source": "Dante, Inferno, Cantos I–II"
+   },
+   {
+    "id": "d-gate",
+    "name": "Gate of Hell",
+    "x": 490,
+    "y": 510,
+    "kind": "known",
+    "rank": 1,
+    "icon": "medieval-gate",
+    "characters": [
+     "charon"
+    ],
+    "note": "The gate and the river Acheron, where Charon ferries the dead.",
+    "source": "Dante, Inferno, Canto III"
+   },
+   {
+    "id": "d-limbo",
+    "name": "Limbo",
+    "x": 330,
+    "y": 600,
+    "kind": "known",
+    "rank": 1,
+    "icon": "laurels",
+    "characters": [
+     "homer",
+     "aeneas",
+     "orpheus",
+     "beatrice",
+     "horace",
+     "ovid",
+     "lucan",
+     "camilla",
+     "caesar",
+     "saladin",
+     "aristotle",
+     "socrates",
+     "plato",
+     "cicero",
+     "seneca",
+     "averroes",
+     "limbo-sages",
+     "patriarchs",
+     "marcia",
+     "juvenal",
+     "electra",
+     "penthesilea",
+     "antigone"
+    ],
+    "note": "The first circle, where the great pagan poets and heroes wait. Beatrice came down here to ask Virgil for help.",
+    "source": "Dante, Inferno, Canto IV"
+   },
+   {
+    "id": "d-lust",
+    "name": "Second circle: Lust",
+    "x": 650,
+    "y": 690,
+    "kind": "known",
+    "rank": 2,
+    "icon": "whirlwind",
+    "characters": [
+     "minos",
+     "dido",
+     "francesca",
+     "helen",
+     "achilles",
+     "semiramis",
+     "cleopatra",
+     "tristan",
+     "paolo",
+     "lancelot"
+    ],
+    "note": "Minos judges the dead and a storm carries the lovers round and round. Dido, Helen, Achilles and Francesca are here.",
+    "source": "Dante, Inferno, Cantos V"
+   },
+   {
+    "id": "d-glut",
+    "name": "Third circle: Gluttony",
+    "x": 360,
+    "y": 790,
+    "kind": "known",
+    "rank": 2,
+    "icon": "sniffing-dog",
+    "characters": [
+     "cerberus",
+     "ciacco"
+    ],
+    "note": "Cerberus guards the circle of rain and mud.",
+    "source": "Dante, Inferno, Canto VI"
+   },
+   {
+    "id": "d-greed",
+    "name": "Fourth circle: Greed",
+    "x": 640,
+    "y": 890,
+    "kind": "known",
+    "rank": 2,
+    "icon": "coins-pile",
+    "characters": [
+     "plutus",
+     "fortune"
+    ],
+    "note": "Plutus, the god of wealth, guards those who hoarded or wasted money.",
+    "source": "Dante, Inferno, Canto VII"
+   },
+   {
+    "id": "d-dis",
+    "name": "The city of Dis",
+    "x": 380,
+    "y": 1000,
+    "kind": "known",
+    "rank": 1,
+    "icon": "fire",
+    "characters": [
+     "phlegyas",
+     "furies",
+     "medusa",
+     "farinata",
+     "erichtho",
+     "heavenly-messenger",
+     "farinata-cav",
+     "frederick"
+    ],
+    "note": "Phlegyas ferries them across the Styx to the walls of Dis. The Furies call for Medusa, and heretics lie in burning tombs inside.",
+    "source": "Dante, Inferno, Cantos VIII–X"
+   },
+   {
+    "id": "d-violence",
+    "name": "Seventh circle: Violence",
+    "x": 640,
+    "y": 1120,
+    "kind": "known",
+    "rank": 2,
+    "icon": "minotaur",
+    "characters": [
+     "minotaur",
+     "nessus",
+     "harpies",
+     "brunetto",
+     "theseus",
+     "chiron",
+     "alexander",
+     "pier-vigna",
+     "capaneus",
+     "crete-old",
+     "cronus",
+     "rhea"
+    ],
+    "note": "The Minotaur guards the way. Centaurs patrol the river of blood, and harpies nest in the wood of the suicides.",
+    "source": "Dante, Inferno, Cantos XII–XVII"
+   },
+   {
+    "id": "d-malebolge",
+    "name": "Eighth circle: Malebolge",
+    "x": 370,
+    "y": 1250,
+    "kind": "known",
+    "rank": 1,
+    "icon": "snake",
+    "characters": [
+     "geryon",
+     "tiresias",
+     "odysseus",
+     "diomedes",
+     "guido-montefeltro",
+     "circe",
+     "polynices",
+     "eteocles",
+     "phaethon"
+    ],
+    "note": "Geryon carries them down. In the ditches below, Tiresias, Odysseus and Diomedes are punished for fraud and false counsel.",
+    "source": "Dante, Inferno, Cantos XVI–XXVI"
+   },
+   {
+    "id": "d-giants",
+    "name": "The giants",
+    "x": 600,
+    "y": 1380,
+    "kind": "known",
+    "rank": 2,
+    "icon": "cyclops",
+    "characters": [
+     "antaeus",
+     "nimrod",
+     "ephialtes"
+    ],
+    "note": "Giants stand round the well that leads to the last circle. Antaeus lowers Dante and Virgil down.",
+    "source": "Dante, Inferno, Canto XXXI"
+   },
+   {
+    "id": "d-cocytus",
+    "name": "Ninth circle: Cocytus",
+    "x": 380,
+    "y": 1480,
+    "kind": "known",
+    "rank": 2,
+    "icon": "water-drop",
+    "characters": [
+     "ugolino"
+    ],
+    "note": "A frozen lake for traitors. Count Ugolino gnaws at his enemy's skull.",
+    "source": "Dante, Inferno, Cantos XXXII–XXXIII"
+   },
+   {
+    "id": "d-centre",
+    "name": "The centre of the Earth",
+    "x": 490,
+    "y": 1600,
+    "kind": "known",
+    "rank": 1,
+    "icon": "skull-crossed-bones",
+    "characters": [
+     "lucifer"
+    ],
+    "note": "Lucifer is frozen here at the centre, the lowest point of the universe. Dante and Virgil climb down his body and out the other side.",
+    "source": "Dante, Inferno, Canto XXXIV"
+   },
+   {
+    "id": "d-shore",
+    "name": "The shore of Purgatory",
+    "x": 1380,
+    "y": 1340,
+    "kind": "known",
+    "rank": 1,
+    "icon": "sunrise",
+    "characters": [
+     "cato",
+     "calliope",
+     "boat-angel"
+    ],
+    "note": "Cato guards the shore. The poet calls on Calliope, the Muse of epic, to help him sing of the second realm.",
+    "source": "Dante, Purgatorio, Canto I"
+   },
+   {
+    "id": "d-terraces",
+    "name": "The seven terraces",
+    "x": 1620,
+    "y": 1060,
+    "kind": "known",
+    "rank": 1,
+    "icon": "rock",
+    "characters": [
+     "statius"
+    ],
+    "note": "The mountain's terraces, one for each of the seven sins. On the fifth, the Roman poet Statius joins Virgil and Dante.",
+    "source": "Dante, Purgatorio, Cantos XXI–XXII"
+   },
+   {
+    "id": "d-eden",
+    "name": "The Earthly Paradise",
+    "x": 1480,
+    "y": 800,
+    "kind": "known",
+    "rank": 1,
+    "icon": "apple-seeds",
+    "characters": [
+     "matelda",
+     "beatrice",
+     "leah",
+     "eve",
+     "griffin",
+     "harlot-giant"
+    ],
+    "note": "At the top of the mountain Matelda guides Dante through the garden, and Beatrice appears.",
+    "source": "Dante, Purgatorio, Cantos XXVIII–XXXIII"
+   },
+   {
+    "id": "d-spheres",
+    "name": "The heavenly spheres",
+    "x": 1480,
+    "y": 420,
+    "kind": "known",
+    "rank": 1,
+    "icon": "sun",
+    "characters": [
+     "apollo",
+     "marsyas",
+     "glaucus"
+    ],
+    "note": "Dante rises with Beatrice through the spheres. At the start of this part he calls on Apollo for help.",
+    "source": "Dante, Paradiso, Canto I"
+   },
+   {
+    "id": "d-mars",
+    "name": "The sphere of Mars",
+    "x": 1655,
+    "y": 330,
+    "kind": "known",
+    "rank": 2,
+    "icon": "spear-feather",
+    "characters": [
+     "cacciaguida",
+     "charlemagne",
+     "roland"
+    ],
+    "note": "Dante meets his ancestor Cacciaguida, who tells him he will be exiled.",
+    "source": "Dante, Paradiso, Cantos XV–XVII"
+   },
+   {
+    "id": "d-empyrean",
+    "name": "The Empyrean",
+    "x": 1480,
+    "y": 60,
+    "kind": "known",
+    "rank": 1,
+    "icon": "stars-stack",
+    "characters": [
+     "bernard",
+     "mary",
+     "rachel",
+     "bernard-hold",
+     "god"
+    ],
+    "note": "The highest heaven, outside space and time. Saint Bernard takes over from Beatrice as guide.",
+    "source": "Dante, Paradiso, Canto XXXI"
+   },
+   {
+    "id": "d-ante",
+    "name": "The antechamber of Hell",
+    "x": 420,
+    "y": 430,
+    "kind": "known",
+    "rank": 2,
+    "icon": "sitting-dog",
+    "characters": [],
+    "note": "Before the river, the souls of those who never took a side run behind a banner, stung by wasps.",
+    "source": "Dante, Inferno, Canto III"
+   },
+   {
+    "id": "d-styx",
+    "name": "Fifth circle: the Styx",
+    "x": 520,
+    "y": 945,
+    "kind": "known",
+    "rank": 2,
+    "icon": "water-drop",
+    "characters": [
+     "filippo-argenti"
+    ],
+    "note": "The angry fight each other in the marsh of the Styx and the sullen lie beneath the water.",
+    "source": "Dante, Inferno, Canto VII–VIII"
+   },
+   {
+    "id": "d-b1",
+    "name": "Malebolge, first ditch",
+    "x": 210,
+    "y": 1180,
+    "kind": "known",
+    "rank": 2,
+    "icon": "snake",
+    "characters": [
+     "jason",
+     "medea"
+    ],
+    "note": "Panderers and seducers are whipped by horned demons.",
+    "source": "Dante, Inferno, Canto XVIII"
+   },
+   {
+    "id": "d-b2",
+    "name": "Malebolge, second ditch",
+    "x": 300,
+    "y": 1130,
+    "kind": "known",
+    "rank": 2,
+    "icon": "snake",
+    "characters": [
+     "thais"
+    ],
+    "note": "Flatterers sink in filth.",
+    "source": "Dante, Inferno, Canto XVIII"
+   },
+   {
+    "id": "d-b3",
+    "name": "Malebolge, third ditch",
+    "x": 420,
+    "y": 1150,
+    "kind": "known",
+    "rank": 2,
+    "icon": "fire",
+    "characters": [
+     "simon-magus",
+     "nicholas-iii",
+     "boniface"
+    ],
+    "note": "Simoniacs are stuck head down in holes, their feet burning.",
+    "source": "Dante, Inferno, Canto XIX"
+   },
+   {
+    "id": "d-b4",
+    "name": "Malebolge, fourth ditch",
+    "x": 520,
+    "y": 1210,
+    "kind": "known",
+    "rank": 2,
+    "icon": "all-seeing-eye",
+    "characters": [
+     "manto",
+     "amphiaraus"
+    ],
+    "note": "Diviners walk with their heads twisted backwards.",
+    "source": "Dante, Inferno, Canto XX"
+   },
+   {
+    "id": "d-b5",
+    "name": "Malebolge, fifth ditch",
+    "x": 540,
+    "y": 1290,
+    "kind": "known",
+    "rank": 2,
+    "icon": "dripping-sword",
+    "characters": [
+     "malacoda",
+     "ciampolo"
+    ],
+    "note": "Grafters boil in pitch while the Malebranche demons guard them.",
+    "source": "Dante, Inferno, Canto XXI–XXII"
+   },
+   {
+    "id": "d-b6",
+    "name": "Malebolge, sixth ditch",
+    "x": 480,
+    "y": 1360,
+    "kind": "known",
+    "rank": 2,
+    "icon": "hood",
+    "characters": [
+     "catalano",
+     "crucified"
+    ],
+    "note": "Hypocrites walk in cloaks of gilded lead.",
+    "source": "Dante, Inferno, Canto XXIII"
+   },
+   {
+    "id": "d-b7",
+    "name": "Malebolge, seventh ditch",
+    "x": 360,
+    "y": 1370,
+    "kind": "known",
+    "rank": 2,
+    "icon": "snake",
+    "characters": [
+     "vanni-fucci",
+     "cacus",
+     "heracles",
+     "cadmus"
+    ],
+    "note": "Thieves are bitten by snakes and change shape with them.",
+    "source": "Dante, Inferno, Canto XXIV–XXV"
+   },
+   {
+    "id": "d-b9",
+    "name": "Malebolge, ninth ditch",
+    "x": 230,
+    "y": 1300,
+    "kind": "known",
+    "rank": 2,
+    "icon": "broadsword",
+    "characters": [
+     "mohammed",
+     "bertran",
+     "geri-bello"
+    ],
+    "note": "Sowers of discord are cut open by a demon’s sword and heal only to be cut again.",
+    "source": "Dante, Inferno, Canto XXVIII"
+   },
+   {
+    "id": "d-b10",
+    "name": "Malebolge, tenth ditch",
+    "x": 240,
+    "y": 1380,
+    "kind": "known",
+    "rank": 2,
+    "icon": "death-skull",
+    "characters": [
+     "capocchio",
+     "gianni-schicchi",
+     "myrrha",
+     "sinon",
+     "hecuba"
+    ],
+    "note": "Falsifiers suffer from plague, thirst and madness.",
+    "source": "Dante, Inferno, Canto XXIX–XXX"
+   },
+   {
+    "id": "d-caina",
+    "name": "Caina",
+    "x": 250,
+    "y": 1450,
+    "kind": "known",
+    "rank": 2,
+    "icon": "water-drop",
+    "characters": [
+     "mordred"
+    ],
+    "note": "The first region of the ice, for those who betrayed their family.",
+    "source": "Dante, Inferno, Canto XXXII"
+   },
+   {
+    "id": "d-antenora",
+    "name": "Antenora",
+    "x": 520,
+    "y": 1520,
+    "kind": "known",
+    "rank": 2,
+    "icon": "water-drop",
+    "characters": [
+     "bocca",
+     "ugolino-sons",
+     "ruggieri"
+    ],
+    "note": "The second region, for those who betrayed their country or party.",
+    "source": "Dante, Inferno, Canto XXXII"
+   },
+   {
+    "id": "d-ptolomea",
+    "name": "Ptolomea",
+    "x": 270,
+    "y": 1560,
+    "kind": "known",
+    "rank": 2,
+    "icon": "water-drop",
+    "characters": [
+     "fra-alberigo"
+    ],
+    "note": "The third region, for those who betrayed their guests.",
+    "source": "Dante, Inferno, Canto XXXIII"
+   },
+   {
+    "id": "d-judecca",
+    "name": "Judecca",
+    "x": 520,
+    "y": 1590,
+    "kind": "known",
+    "rank": 2,
+    "icon": "water-drop",
+    "characters": [
+     "judas",
+     "brutus"
+    ],
+    "note": "The last region, where those who betrayed their benefactors lie wholly under the ice.",
+    "source": "Dante, Inferno, Canto XXXIV"
+   },
+   {
+    "id": "d-ante-purg",
+    "name": "Ante-Purgatory",
+    "x": 1400,
+    "y": 1220,
+    "kind": "known",
+    "rank": 2,
+    "icon": "rock",
+    "characters": [
+     "casella",
+     "manfred",
+     "belacqua",
+     "buonconte",
+     "pia"
+    ],
+    "note": "The lower slope, where souls who repented late wait before they may climb.",
+    "source": "Dante, Purgatorio, Cantos II–VIII"
+   },
+   {
+    "id": "d-valley",
+    "name": "The valley of the princes",
+    "x": 1500,
+    "y": 1170,
+    "kind": "known",
+    "rank": 2,
+    "icon": "daisy",
+    "characters": [
+     "sordello",
+     "valley-princes",
+     "nino-visconti",
+     "malaspina"
+    ],
+    "note": "A flowery valley where negligent rulers sing the evening hymn.",
+    "source": "Dante, Purgatorio, Cantos VII–VIII"
+   },
+   {
+    "id": "d-purg-gate",
+    "name": "The gate of Purgatory",
+    "x": 1560,
+    "y": 1120,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "gate-angel",
+     "ganymede",
+     "tithonus"
+    ],
+    "note": "Three steps and a guardian angel who cuts seven P’s on Dante’s forehead.",
+    "source": "Dante, Purgatorio, Canto IX"
+   },
+   {
+    "id": "d-t1",
+    "name": "First terrace: Pride",
+    "x": 1680,
+    "y": 1100,
+    "kind": "known",
+    "rank": 2,
+    "icon": "rock",
+    "characters": [
+     "omberto",
+     "oderisi",
+     "salvani",
+     "trajan",
+     "niobe",
+     "arachne"
+    ],
+    "note": "The proud bend under heavy stones, and carvings show humility and pride.",
+    "source": "Dante, Purgatorio, Cantos X–XII"
+   },
+   {
+    "id": "d-t2",
+    "name": "Second terrace: Envy",
+    "x": 1700,
+    "y": 1010,
+    "kind": "known",
+    "rank": 2,
+    "icon": "crystal-eye",
+    "characters": [
+     "sapia",
+     "guido-duca"
+    ],
+    "note": "The envious sit in rough cloaks with their eyes sewn shut with wire.",
+    "source": "Dante, Purgatorio, Cantos XIII–XV"
+   },
+   {
+    "id": "d-t3",
+    "name": "Third terrace: Wrath",
+    "x": 1620,
+    "y": 940,
+    "kind": "known",
+    "rank": 2,
+    "icon": "fire",
+    "characters": [
+     "marco-lombardo"
+    ],
+    "note": "The wrathful walk in a thick black smoke.",
+    "source": "Dante, Purgatorio, Cantos XV–XVII"
+   },
+   {
+    "id": "d-t4",
+    "name": "Fourth terrace: Sloth",
+    "x": 1560,
+    "y": 880,
+    "kind": "known",
+    "rank": 2,
+    "icon": "walking-boot",
+    "characters": [],
+    "note": "The slothful run without rest, calling out examples of zeal.",
+    "source": "Dante, Purgatorio, Cantos XVII–XVIII"
+   },
+   {
+    "id": "d-t5",
+    "name": "Fifth terrace: Avarice",
+    "x": 1680,
+    "y": 850,
+    "kind": "known",
+    "rank": 2,
+    "icon": "coins-pile",
+    "characters": [
+     "siren",
+     "adrian-v",
+     "hugh-capet",
+     "midas"
+    ],
+    "note": "The greedy lie face down in the dust, bound hand and foot.",
+    "source": "Dante, Purgatorio, Cantos XIX–XXI"
+   },
+   {
+    "id": "d-t6",
+    "name": "Sixth terrace: Gluttony",
+    "x": 1640,
+    "y": 780,
+    "kind": "known",
+    "rank": 2,
+    "icon": "apple-seeds",
+    "characters": [
+     "forese",
+     "bonagiunta",
+     "meleager"
+    ],
+    "note": "The gluttons grow thin and hungry beside a tree they cannot reach.",
+    "source": "Dante, Purgatorio, Cantos XXII–XXIV"
+   },
+   {
+    "id": "d-t7",
+    "name": "Seventh terrace: Lust",
+    "x": 1560,
+    "y": 720,
+    "kind": "known",
+    "rank": 2,
+    "icon": "flame",
+    "characters": [
+     "guinizelli",
+     "arnaut",
+     "pasiphae"
+    ],
+    "note": "The lustful walk through flame, singing hymns and calling out examples of chastity.",
+    "source": "Dante, Purgatorio, Cantos XXV–XXVII"
+   },
+   {
+    "id": "d-moon",
+    "name": "The Moon",
+    "x": 1290,
+    "y": 600,
+    "kind": "known",
+    "rank": 2,
+    "icon": "sun-cloud",
+    "characters": [
+     "piccarda",
+     "constance"
+    ],
+    "note": "The first sphere, for souls who broke their vows.",
+    "source": "Dante, Paradiso, Cantos II–V"
+   },
+   {
+    "id": "d-mercury",
+    "name": "Mercury",
+    "x": 1650,
+    "y": 560,
+    "kind": "known",
+    "rank": 2,
+    "icon": "caduceus",
+    "characters": [
+     "justinian",
+     "romeo"
+    ],
+    "note": "The sphere of those who sought fame through good deeds.",
+    "source": "Dante, Paradiso, Cantos V–VII"
+   },
+   {
+    "id": "d-venus",
+    "name": "Venus",
+    "x": 1290,
+    "y": 440,
+    "kind": "known",
+    "rank": 2,
+    "icon": "heart-wings",
+    "characters": [
+     "charles-martel",
+     "cunizza",
+     "folquet",
+     "rahab"
+    ],
+    "note": "The sphere of loving spirits.",
+    "source": "Dante, Paradiso, Cantos VIII–IX"
+   },
+   {
+    "id": "d-sun",
+    "name": "The Sun",
+    "x": 1480,
+    "y": 520,
+    "kind": "known",
+    "rank": 2,
+    "icon": "sun",
+    "characters": [
+     "aquinas",
+     "albertus",
+     "solomon",
+     "boethius",
+     "siger",
+     "bonaventure",
+     "francis",
+     "dominic"
+    ],
+    "note": "The sphere of the wise, where two rings of theologians dance and sing.",
+    "source": "Dante, Paradiso, Cantos X–XIV"
+   },
+   {
+    "id": "d-jupiter",
+    "name": "Jupiter",
+    "x": 1320,
+    "y": 250,
+    "kind": "known",
+    "rank": 2,
+    "icon": "eagle-emblem",
+    "characters": [
+     "eagle",
+     "david",
+     "ripheus"
+    ],
+    "note": "The sphere of just rulers, who form the shape of an eagle.",
+    "source": "Dante, Paradiso, Cantos XVIII–XX"
+   },
+   {
+    "id": "d-saturn",
+    "name": "Saturn",
+    "x": 1630,
+    "y": 200,
+    "kind": "known",
+    "rank": 2,
+    "icon": "stars-stack",
+    "characters": [
+     "peter-damian",
+     "benedict"
+    ],
+    "note": "The sphere of contemplatives, with a golden ladder that climbs out of sight.",
+    "source": "Dante, Paradiso, Cantos XXI–XXII"
+   },
+   {
+    "id": "d-fixed",
+    "name": "The fixed stars",
+    "x": 1320,
+    "y": 130,
+    "kind": "known",
+    "rank": 2,
+    "icon": "star-formation",
+    "characters": [
+     "peter-ap",
+     "james",
+     "john-ap",
+     "adam"
+    ],
+    "note": "Dante is examined by Peter, James and John on faith, hope and love.",
+    "source": "Dante, Paradiso, Cantos XXII–XXVII"
+   },
+   {
+    "id": "d-primum",
+    "name": "The Primum Mobile",
+    "x": 1660,
+    "y": 110,
+    "kind": "known",
+    "rank": 2,
+    "icon": "orbital",
+    "characters": [
+     "gabriel"
+    ],
+    "note": "The last sphere before the Empyrean, where the nine angelic orders circle God.",
+    "source": "Dante, Paradiso, Cantos XXVII–XXX"
+   }
+  ],
+  "journeys": [
+   {
+    "id": "d-hell",
+    "title": "Down through Hell",
+    "intro": "From the dark wood to the centre of the Earth.",
+    "stops": [
+     {
+      "place": "d-wood",
+      "title": "The dark wood",
+      "text": "Dante is lost. Virgil comes to lead him another way."
+     },
+     {
+      "place": "d-gate",
+      "title": "Gate of Hell",
+      "text": "Charon ferries the dead across the Acheron."
+     },
+     {
+      "place": "d-limbo",
+      "title": "Limbo",
+      "text": "The great poets of the past welcome Virgil and make Dante the sixth among them."
+     },
+     {
+      "place": "d-lust",
+      "title": "Second circle",
+      "text": "Minos judges each soul and sends it to its circle."
+     },
+     {
+      "place": "d-glut",
+      "title": "Third circle",
+      "text": "Cerberus barks over the gluttons in the mud."
+     },
+     {
+      "place": "d-greed",
+      "title": "Fourth circle",
+      "text": "Plutus guards those who spent or saved without measure."
+     },
+     {
+      "place": "d-dis",
+      "title": "The city of Dis",
+      "text": "Phlegyas takes them over the Styx. At the walls, the Furies threaten them with Medusa."
+     },
+     {
+      "place": "d-violence",
+      "title": "Seventh circle",
+      "text": "The Minotaur, the centaurs and the harpies guard the violent."
+     },
+     {
+      "place": "d-malebolge",
+      "title": "Malebolge",
+      "text": "Geryon carries them down to the ditches of the fraudulent, where Odysseus burns."
+     },
+     {
+      "place": "d-giants",
+      "title": "The giants",
+      "text": "Antaeus lowers them into the pit."
+     },
+     {
+      "place": "d-cocytus",
+      "title": "The frozen lake",
+      "text": "Traitors are frozen in the ice, Ugolino among them."
+     },
+     {
+      "place": "d-centre",
+      "title": "The centre of the Earth",
+      "text": "They climb down Lucifer's body and come out under the stars on the other side."
+     }
+    ]
+   },
+   {
+    "id": "d-mountain",
+    "title": "Up the mountain",
+    "intro": "From the shore to the garden at the top.",
+    "stops": [
+     {
+      "place": "d-shore",
+      "title": "The shore",
+      "text": "Dawn at the foot of the mountain. Cato tells them to wash and begin the climb.",
+      "via": [
+       [
+        900,
+        1500
+       ],
+       [
+        1200,
+        1450
+       ]
+      ]
+     },
+     {
+      "place": "d-terraces",
+      "title": "The terraces",
+      "text": "Statius joins them, and Virgil explains how the mountain is built."
+     },
+     {
+      "place": "d-eden",
+      "title": "The Earthly Paradise",
+      "text": "Virgil leaves. Matelda and then Beatrice take over."
+     }
+    ]
+   },
+   {
+    "id": "d-heaven",
+    "title": "Through the heavens",
+    "intro": "From the garden to the highest heaven.",
+    "stops": [
+     {
+      "place": "d-eden",
+      "title": "The Earthly Paradise",
+      "text": "Dante and Beatrice start to rise."
+     },
+     {
+      "place": "d-spheres",
+      "title": "The spheres",
+      "text": "They pass from the Moon upward. Dante calls on Apollo."
+     },
+     {
+      "place": "d-mars",
+      "title": "Mars",
+      "text": "Cacciaguida foretells Dante's exile."
+     },
+     {
+      "place": "d-empyrean",
+      "title": "The Empyrean",
+      "text": "The highest heaven, where Saint Bernard becomes the last guide."
+     }
+    ]
+   }
+  ],
+  "title": "The world of the Divine Comedy",
+  "intro": "Hell is a funnel under the northern lands, Purgatory a mountain on the far side of the Earth, and Heaven the spheres above. Dante's own picture, so no real map applies.",
+  "badge": "Dante, Divine Comedy"
+ }
+}

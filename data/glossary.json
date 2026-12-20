@@ -1,0 +1,498 @@
+[
+ {
+  "word": "Achilles' heel",
+  "kind": "name",
+  "from": "Achilles",
+  "text": "A single weak spot. The story that his mother held him by the heel to dip him in the Styx comes long after Homer.",
+  "who": "achilles"
+ },
+ {
+  "word": "Aegis",
+  "kind": "name",
+  "from": "The shield of Zeus and Athena",
+  "text": "\"Under the aegis of\" means under the protection of."
+ },
+ {
+  "word": "Amazon",
+  "kind": "name",
+  "from": "The Amazons",
+  "text": "Warrior women. The South American river was named after a European explorer's report of fighting women.",
+  "who": "penthesilea"
+ },
+ {
+  "word": "Ambrosia",
+  "kind": "same",
+  "from": "Food of the gods",
+  "text": "The Greek word is linked to \"immortal\". Now anything delicious."
+ },
+ {
+  "word": "Amnesia",
+  "kind": "same",
+  "from": "Mnemosyne, memory",
+  "text": "From Greek for \"not remembering\", the same root as the goddess of memory.",
+  "who": "mnemosyne"
+ },
+ {
+  "word": "Aphrodisiac",
+  "kind": "name",
+  "from": "Aphrodite",
+  "text": "Something that stirs desire.",
+  "who": "aphrodite"
+ },
+ {
+  "word": "Apple of discord",
+  "kind": "name",
+  "from": "Eris",
+  "text": "The cause of a quarrel, from the golden apple thrown at a wedding.",
+  "who": "eris"
+ },
+ {
+  "word": "Arachnid",
+  "kind": "same",
+  "from": "Arachne",
+  "text": "Arachne is the Greek for spider. In the myth she is a weaver turned into one by Athena.",
+  "who": "arachne"
+ },
+ {
+  "word": "Atlantic",
+  "kind": "name",
+  "from": "Atlas",
+  "text": "The \"sea of Atlas\", the Titan who holds up the sky in the far west."
+ },
+ {
+  "word": "Atlas",
+  "kind": "name",
+  "from": "Atlas",
+  "text": "A book of maps. The mapmaker Mercator used the name in the 16th century."
+ },
+ {
+  "word": "Aurora",
+  "kind": "name",
+  "from": "Aurora, Roman goddess of dawn",
+  "text": "The Greek goddess is Eos. Now also the northern and southern lights."
+ },
+ {
+  "word": "Boreal",
+  "kind": "name",
+  "from": "Boreas, the north wind",
+  "text": "Northern, as in boreal forest."
+ },
+ {
+  "word": "Cereal",
+  "kind": "name",
+  "from": "Ceres, the Roman Demeter",
+  "text": "Grain, the gift of the goddess of the harvest.",
+  "who": "demeter"
+ },
+ {
+  "word": "Chaos",
+  "kind": "same",
+  "from": "Chaos",
+  "text": "In Hesiod it means a yawning gap, the first thing to exist. The sense of disorder came later.",
+  "who": "chaos"
+ },
+ {
+  "word": "Chimera",
+  "kind": "name",
+  "from": "The Chimaera",
+  "text": "A monster of lion, goat and snake. Now a wild fancy, or a creature with mixed cells."
+ },
+ {
+  "word": "Chronology",
+  "kind": "mixup",
+  "from": "Chronos, time",
+  "text": "From chronos, \"time\". Cronus the Titan is a different word, although the two were already confused in antiquity.",
+  "who": "cronus"
+ },
+ {
+  "word": "Cornucopia",
+  "kind": "name",
+  "from": "The horn of plenty",
+  "text": "Latin for \"horn of plenty\", linked to the goat that fed the infant Zeus."
+ },
+ {
+  "word": "Echo",
+  "kind": "same",
+  "from": "The nymph Echo",
+  "text": "Echo is the Greek for a returning sound. The story gives it a body: a nymph who can only repeat others.",
+  "who": "echo"
+ },
+ {
+  "word": "Electra complex",
+  "kind": "name",
+  "from": "Electra",
+  "text": "Carl Jung's name for a daughter's rivalry with her mother.",
+  "who": "electra"
+ },
+ {
+  "word": "Elysian",
+  "kind": "name",
+  "from": "Elysium",
+  "text": "Blissful. The Champs-Élysées in Paris are the \"Elysian Fields\"."
+ },
+ {
+  "word": "Erotic",
+  "kind": "same",
+  "from": "Eros, desire",
+  "text": "Eros is both the word for passionate love and the god who causes it.",
+  "who": "eros"
+ },
+ {
+  "word": "Europe",
+  "kind": "mixup",
+  "from": "Europa",
+  "text": "The continent shares the princess's name, but where the name comes from is uncertain.",
+  "who": "europa"
+ },
+ {
+  "word": "Geography",
+  "kind": "same",
+  "from": "Gaia, the earth",
+  "text": "From ge, \"earth\", the same idea as the goddess Gaia. So are geology and geometry.",
+  "who": "gaia"
+ },
+ {
+  "word": "Gigantic",
+  "kind": "name",
+  "from": "The Giants",
+  "text": "Huge, from the Gigantes who fought the gods."
+ },
+ {
+  "word": "Halcyon",
+  "kind": "name",
+  "from": "Alcyone",
+  "text": "\"Halcyon days\" are calm, happy ones. Alcyone was turned into a kingfisher, and the sea was said to stay still while it nested."
+ },
+ {
+  "word": "Harmony",
+  "kind": "same",
+  "from": "Harmonia",
+  "text": "The word for a fitting together, and the name of the wife of Cadmus."
+ },
+ {
+  "word": "Hector (to bully)",
+  "kind": "name",
+  "from": "Hector",
+  "text": "The verb comes from rowdy young men in 17th century London who called themselves Hectors. Homer's Hector is no bully.",
+  "who": "hector"
+ },
+ {
+  "word": "Herculean",
+  "kind": "name",
+  "from": "Hercules, the Roman Heracles",
+  "text": "Needing enormous strength, like his labours.",
+  "who": "heracles"
+ },
+ {
+  "word": "Hermaphrodite",
+  "kind": "name",
+  "from": "Hermaphroditus",
+  "text": "A child of Hermes and Aphrodite whose body was joined with a nymph's.",
+  "who": "hermes"
+ },
+ {
+  "word": "Hermetic",
+  "kind": "name",
+  "from": "Hermes",
+  "text": "\"Hermetically sealed\" comes from alchemy and a legendary sage, Hermes Trismegistus, named after the god.",
+  "who": "hermes"
+ },
+ {
+  "word": "Hygiene",
+  "kind": "name",
+  "from": "Hygieia",
+  "text": "Goddess of health."
+ },
+ {
+  "word": "Hypnosis",
+  "kind": "same",
+  "from": "Hypnos, sleep",
+  "text": "Hypnos is sleep and also the god of sleep."
+ },
+ {
+  "word": "Iridescent",
+  "kind": "same",
+  "from": "Iris, the rainbow",
+  "text": "Iris is the rainbow and the gods' messenger. The iris of the eye and the flower share the name."
+ },
+ {
+  "word": "Jovial",
+  "kind": "name",
+  "from": "Jove, the Roman Zeus",
+  "text": "Cheerful, as astrologers said people born under the planet Jupiter would be.",
+  "who": "zeus"
+ },
+ {
+  "word": "Labyrinth",
+  "kind": "same",
+  "from": "The Labyrinth of Crete",
+  "text": "A maze. The word is probably older than Greek, and its origin is uncertain.",
+  "who": "minotaur"
+ },
+ {
+  "word": "Lethargy",
+  "kind": "same",
+  "from": "Lethe, forgetting",
+  "text": "From lethe, \"forgetting\", which is also the river of the underworld."
+ },
+ {
+  "word": "March",
+  "kind": "name",
+  "from": "Mars, the Roman Ares",
+  "text": "The Roman month of the war god.",
+  "who": "ares"
+ },
+ {
+  "word": "Martial",
+  "kind": "name",
+  "from": "Mars, the Roman Ares",
+  "text": "Warlike, as in martial arts and court martial.",
+  "who": "ares"
+ },
+ {
+  "word": "Memory",
+  "kind": "mixup",
+  "from": "Mnemosyne",
+  "text": "\"Memory\" comes from Latin memoria, not from Mnemosyne. The words from the Greek goddess's root are mnemonic and amnesia.",
+  "who": "mnemosyne"
+ },
+ {
+  "word": "Mentor",
+  "kind": "name",
+  "from": "Mentor, friend of Odysseus",
+  "text": "Athena borrows his shape to guide Telemachus. A French novel of 1699 made the name mean a wise adviser.",
+  "who": "telemachus"
+ },
+ {
+  "word": "Mercurial",
+  "kind": "name",
+  "from": "Mercury, the Roman Hermes",
+  "text": "Quick and changeable. The metal mercury is named for him too.",
+  "who": "hermes"
+ },
+ {
+  "word": "Midas touch",
+  "kind": "name",
+  "from": "King Midas",
+  "text": "A talent for making money. In the story it is a curse: even his food turns to gold.",
+  "who": "midas"
+ },
+ {
+  "word": "Mnemonic",
+  "kind": "same",
+  "from": "Mnemosyne",
+  "text": "A memory aid, from the Greek for \"remembering\".",
+  "who": "mnemosyne"
+ },
+ {
+  "word": "Morphine",
+  "kind": "name",
+  "from": "Morpheus",
+  "text": "Named around 1800 after the god of dreams."
+ },
+ {
+  "word": "Museum",
+  "kind": "name",
+  "from": "The Muses",
+  "text": "A mouseion was a shrine of the Muses, and later a place of learning.",
+  "who": "muses"
+ },
+ {
+  "word": "Music",
+  "kind": "name",
+  "from": "The Muses",
+  "text": "Mousike was any art of the Muses, especially sung poetry.",
+  "who": "muses"
+ },
+ {
+  "word": "Narcissism",
+  "kind": "name",
+  "from": "Narcissus",
+  "text": "Self-love, from the youth who could not stop looking at his reflection.",
+  "who": "narcissus"
+ },
+ {
+  "word": "Nectar",
+  "kind": "same",
+  "from": "Drink of the gods",
+  "text": "Now the sweet liquid in flowers."
+ },
+ {
+  "word": "Nemesis",
+  "kind": "same",
+  "from": "Nemesis",
+  "text": "The word for deserved punishment, and the goddess who delivers it. Now a rival who cannot be beaten."
+ },
+ {
+  "word": "Ocean",
+  "kind": "name",
+  "from": "Oceanus",
+  "text": "The great river around the earth."
+ },
+ {
+  "word": "Odyssey",
+  "kind": "name",
+  "from": "Odysseus",
+  "text": "A long journey full of adventures.",
+  "who": "odysseus"
+ },
+ {
+  "word": "Oedipus complex",
+  "kind": "name",
+  "from": "Oedipus",
+  "text": "Freud's name for a child's attachment to one parent and rivalry with the other.",
+  "who": "oedipus"
+ },
+ {
+  "word": "Panacea",
+  "kind": "name",
+  "from": "Panacea",
+  "text": "\"All-healing\", a daughter of the healer Asclepius. A cure for everything."
+ },
+ {
+  "word": "Pandora's box",
+  "kind": "name",
+  "from": "Pandora",
+  "text": "A source of endless trouble. Hesiod's Pandora opens a jar; the box comes from a later mistranslation.",
+  "who": "pandora"
+ },
+ {
+  "word": "Panic",
+  "kind": "name",
+  "from": "Pan",
+  "text": "Sudden fear without a cause, which the wild god Pan was said to send."
+ },
+ {
+  "word": "Phaeton",
+  "kind": "name",
+  "from": "Phaethon",
+  "text": "A light open carriage, named after the boy who lost control of the Sun's chariot."
+ },
+ {
+  "word": "Phobia",
+  "kind": "same",
+  "from": "Phobos, fear",
+  "text": "Phobos is fear, and a son of Ares.",
+  "who": "ares"
+ },
+ {
+  "word": "Plutonium",
+  "kind": "name",
+  "from": "Pluto, a name of Hades",
+  "text": "Named after the planet Pluto, like uranium and neptunium after theirs.",
+  "who": "hades"
+ },
+ {
+  "word": "Procrustean",
+  "kind": "name",
+  "from": "Procrustes",
+  "text": "Forcing everyone to fit one size. This bandit stretched or cut his guests to fit his bed, until Theseus stopped him.",
+  "who": "theseus"
+ },
+ {
+  "word": "Promethean",
+  "kind": "name",
+  "from": "Prometheus",
+  "text": "Boldly creative or defiant.",
+  "who": "prometheus"
+ },
+ {
+  "word": "Psychology",
+  "kind": "same",
+  "from": "Psyche, the soul",
+  "text": "Psyche is breath or soul, and the heroine loved by Eros.",
+  "who": "psyche"
+ },
+ {
+  "word": "Python",
+  "kind": "name",
+  "from": "The serpent Python",
+  "text": "The great snake Apollo killed at Delphi.",
+  "who": "apollo"
+ },
+ {
+  "word": "Saturnine",
+  "kind": "name",
+  "from": "Saturn, the Roman Cronus",
+  "text": "Gloomy, from astrology. Saturday is also Saturn's day.",
+  "who": "cronus"
+ },
+ {
+  "word": "Siren",
+  "kind": "name",
+  "from": "The Sirens",
+  "text": "A warning alarm, or a dangerously tempting voice.",
+  "who": "sirens"
+ },
+ {
+  "word": "Sisyphean",
+  "kind": "name",
+  "from": "Sisyphus",
+  "text": "Endless useless work, like rolling a rock uphill for ever."
+ },
+ {
+  "word": "Stentorian",
+  "kind": "name",
+  "from": "Stentor",
+  "text": "Very loud. Homer's Stentor has the voice of fifty men."
+ },
+ {
+  "word": "Stygian",
+  "kind": "name",
+  "from": "The river Styx",
+  "text": "Very dark and gloomy."
+ },
+ {
+  "word": "Tantalise",
+  "kind": "name",
+  "from": "Tantalus",
+  "text": "To tease with something out of reach, as water and fruit retreat from him."
+ },
+ {
+  "word": "Titanic",
+  "kind": "name",
+  "from": "The Titans",
+  "text": "Enormous. The metal titanium is named after them.",
+  "who": "cronus"
+ },
+ {
+  "word": "Trojan horse",
+  "kind": "name",
+  "from": "The wooden horse",
+  "text": "Something harmful hidden inside a gift, including a kind of computer virus.",
+  "who": "odysseus"
+ },
+ {
+  "word": "Typhoon",
+  "kind": "mixup",
+  "from": "Typhon",
+  "text": "The word has several sources, including Arabic and Chinese. The monster Typhon is only part of the story."
+ },
+ {
+  "word": "Uranium",
+  "kind": "name",
+  "from": "Uranus",
+  "text": "Named in 1789 after the newly found planet Uranus.",
+  "who": "uranus"
+ },
+ {
+  "word": "Venereal",
+  "kind": "name",
+  "from": "Venus, the Roman Aphrodite",
+  "text": "Connected with sex.",
+  "who": "aphrodite"
+ },
+ {
+  "word": "Volcano",
+  "kind": "name",
+  "from": "Vulcan, the Roman Hephaestus",
+  "text": "Through the Italian island Vulcano, thought to be the smith god's forge.",
+  "who": "hephaestus"
+ },
+ {
+  "word": "Zephyr",
+  "kind": "name",
+  "from": "Zephyrus, the west wind",
+  "text": "A gentle breeze."
+ }
+]

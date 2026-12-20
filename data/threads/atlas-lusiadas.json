@@ -1,0 +1,662 @@
+{
+ "real": {
+  "coast": "coast-lusiadas",
+  "places": [
+   {
+    "id": "l-lisboa",
+    "name": "Lisbon",
+    "lon": -9.14,
+    "lat": 38.72,
+    "kind": "known",
+    "rank": 1,
+    "icon": "sailboat",
+    "characters": [
+     "vasco",
+     "paulo",
+     "manuel",
+     "restelo",
+     "camoes",
+     "tagides",
+     "fernando1",
+     "lianor",
+     "beatriz",
+     "duarte",
+     "infante-pedro",
+     "sebastiao",
+     "magalhaes"
+    ],
+    "note": "Where the fleet sails from in 1497. On the beach at Restelo an old man warns against the voyage.",
+    "source": "Camões, Os Lusíadas, Canto IV"
+   },
+   {
+    "id": "l-ourique",
+    "name": "Ourique",
+    "lon": -8.22,
+    "lat": 37.65,
+    "kind": "known",
+    "rank": 2,
+    "icon": "crown",
+    "characters": [
+     "afonso"
+    ],
+    "note": "In 1139 Afonso Henriques defeats five Moorish kings. In the poem Christ appears to him before the battle.",
+    "source": "Camões, Os Lusíadas, Canto III"
+   },
+   {
+    "id": "l-coimbra",
+    "name": "Coimbra",
+    "lon": -8.43,
+    "lat": 40.21,
+    "kind": "known",
+    "rank": 2,
+    "icon": "broken-heart",
+    "characters": [
+     "ines",
+     "pedro",
+     "afonso4",
+     "dinis"
+    ],
+    "note": "Where Inês de Castro was killed in 1355. The poem tells of her love for Prince Pedro and of his revenge.",
+    "source": "Camões, Os Lusíadas, Canto III"
+   },
+   {
+    "id": "l-aljubarrota",
+    "name": "Aljubarrota",
+    "lon": -8.9,
+    "lat": 39.55,
+    "kind": "known",
+    "rank": 2,
+    "icon": "crossed-swords",
+    "characters": [
+     "joao",
+     "nuno",
+     "almada",
+     "rui-pereira"
+    ],
+    "note": "In 1385 King João I and Nuno Álvares Pereira beat the Castilian army, and Portugal stays independent.",
+    "source": "Camões, Os Lusíadas, Canto IV"
+   },
+   {
+    "id": "l-capeverde",
+    "name": "Cape Verde",
+    "lon": -23.6,
+    "lat": 15.0,
+    "kind": "known",
+    "rank": 3,
+    "icon": "palm-tree",
+    "characters": [
+     "vasco"
+    ],
+    "note": "The fleet's last stop before the open Atlantic.",
+    "source": "Camões, Os Lusíadas, Canto V"
+   },
+   {
+    "id": "l-goodhope",
+    "name": "Cape of Good Hope",
+    "lon": 18.47,
+    "lat": -34.36,
+    "kind": "known",
+    "rank": 1,
+    "icon": "big-wave",
+    "characters": [
+     "adamastor",
+     "vasco",
+     "poseidon",
+     "aeolus",
+     "veloso"
+    ],
+    "note": "Here the giant Adamastor rises out of the storm and warns the fleet of the deaths ahead.",
+    "source": "Camões, Os Lusíadas, Canto V"
+   },
+   {
+    "id": "l-mozambique",
+    "name": "Mozambique",
+    "lon": 40.73,
+    "lat": -15.03,
+    "kind": "known",
+    "rank": 2,
+    "icon": "galley",
+    "characters": [
+     "vasco",
+     "dionysus",
+     "regedor-moc",
+     "piloto-moc"
+    ],
+    "note": "The first landing on the African coast. Bacchus stirs the local people against the strangers.",
+    "source": "Camões, Os Lusíadas, Canto I"
+   },
+   {
+    "id": "l-mombasa",
+    "name": "Mombasa",
+    "lon": 39.67,
+    "lat": -4.06,
+    "kind": "known",
+    "rank": 2,
+    "icon": "sinking-ship",
+    "characters": [
+     "vasco",
+     "dionysus",
+     "aphrodite",
+     "rei-mombaca"
+    ],
+    "note": "Bacchus has prepared a trap here. The fleet escapes with divine help.",
+    "source": "Camões, Os Lusíadas, Canto II"
+   },
+   {
+    "id": "l-malindi",
+    "name": "Malindi",
+    "lon": 40.12,
+    "lat": -3.22,
+    "kind": "known",
+    "rank": 1,
+    "icon": "harp",
+    "characters": [
+     "vasco",
+     "melinde",
+     "hermes"
+    ],
+    "note": "A friendly king welcomes the fleet. Vasco tells him the whole history of Portugal.",
+    "source": "Camões, Os Lusíadas, Cantos II–V"
+   },
+   {
+    "id": "l-calicut",
+    "name": "Calicut",
+    "lon": 75.78,
+    "lat": 11.25,
+    "kind": "known",
+    "rank": 1,
+    "icon": "medieval-gate",
+    "characters": [
+     "vasco",
+     "zamorin",
+     "moncaide",
+     "paulo",
+     "nicolau-coelho",
+     "alvaro-diogo",
+     "catual",
+     "perimal",
+     "henrique-meneses"
+    ],
+    "note": "The goal of the voyage. Vasco da Gama meets the Zamorin, ruler of Calicut.",
+    "source": "Camões, Os Lusíadas, Cantos VII–VIII"
+   },
+   {
+    "id": "l-island",
+    "name": "Island of Love",
+    "lon": 62.0,
+    "lat": -4.0,
+    "kind": "traditional",
+    "rank": 2,
+    "icon": "heart-wings",
+    "characters": [
+     "nymphs",
+     "thetis",
+     "eros",
+     "aphrodite",
+     "vasco",
+     "leonardo",
+     "efire",
+     "sirena"
+    ],
+    "note": "On the way home Venus prepares an island where the sailors meet sea nymphs. The poem names no real place, so this spot is only a guess.",
+    "source": "Camões, Os Lusíadas, Canto IX"
+   },
+   {
+    "id": "l-guimaraes",
+    "name": "Guimarães",
+    "lon": -8.29,
+    "lat": 41.44,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "henrique",
+     "teresa",
+     "egas-moniz",
+     "rei-castela"
+    ],
+    "note": "Where Afonso fights his own mother Teresa, and where Egas Moniz saves him from the Castilian siege.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-santarem",
+    "name": "Santarém",
+    "lon": -8.69,
+    "lat": 39.23,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "sancho1",
+     "miralmomini",
+     "teotonio",
+     "mem-moniz"
+    ],
+    "note": "The fortress where Prior Teotónio first climbs the walls and where Sancho holds out against the Miramolim.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-evora",
+    "name": "Évora",
+    "lon": -7.91,
+    "lat": 38.57,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "giraldo",
+     "sertorio"
+    ],
+    "note": "A city taken by the trick of Giraldo the Fearless. Sertorius once made it his seat.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-silves",
+    "name": "Silves",
+    "lon": -8.44,
+    "lat": 37.19,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "paio-correia"
+    ],
+    "note": "A Moorish city of the Algarve, won back by Paio Correia.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-alcacer",
+    "name": "Alcácer do Sal",
+    "lon": -8.51,
+    "lat": 38.37,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "mateus"
+    ],
+    "note": "Taken from the Moors by Bishop Mateus of Lisbon.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-elvas",
+    "name": "Elvas",
+    "lon": -7.16,
+    "lat": 38.88,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "landroal",
+     "gil-fernandes"
+    ],
+    "note": "Home town of Gil Fernandes, who takes revenge on a faithless enemy.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-viseu",
+    "name": "Viseu region",
+    "lon": -7.91,
+    "lat": 40.66,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "viriato"
+    ],
+    "note": "The hills of the shepherd Viriathus, who defied Rome.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-sagres",
+    "name": "Sagres",
+    "lon": -8.95,
+    "lat": 37.02,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "henrique-nav"
+    ],
+    "note": "The cape linked to Prince Henry, who set the discoveries going.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-ceuta",
+    "name": "Ceuta",
+    "lon": -5.32,
+    "lat": 35.89,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "fuas"
+    ],
+    "note": "Across the Strait; Dom Fuas Roupinho wins at sea nearby, and Prince Henry first enters the city.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-fez",
+    "name": "Fez",
+    "lon": -5.0,
+    "lat": 34.03,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "fernando-santo"
+    ],
+    "note": "Where the Holy Prince Fernando dies a captive.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-london",
+    "name": "London",
+    "lon": -0.12,
+    "lat": 51.5,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "lancaster",
+     "damas-inglesas",
+     "magrico"
+    ],
+    "note": "The English court where the Twelve of England fight for the insulted ladies.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-storm",
+    "name": "The storm at sea",
+    "lon": 58.0,
+    "lat": 9.0,
+    "kind": "guess",
+    "rank": 2,
+    "icon": "whirlwind",
+    "characters": [
+     "oceano",
+     "nereu",
+     "proteu",
+     "anfitrite",
+     "tritao",
+     "ino",
+     "boreas",
+     "noto",
+     "oritia",
+     "galateia"
+    ],
+    "note": "Not a real place. In Canto 6 the sea gods and the winds are stirred up against the fleet somewhere on the Indian Ocean.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-diu",
+    "name": "Diu",
+    "lon": 70.98,
+    "lat": 20.71,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "almeida",
+     "heitor-silveira",
+     "noronha"
+    ],
+    "note": "Where the Portuguese beat the Egyptian and Gujarati fleets in 1509.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-goa",
+    "name": "Goa",
+    "lon": 73.83,
+    "lat": 15.5,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "sampaio",
+     "nuno-cunha"
+    ],
+    "note": "The centre of the Portuguese in India, taken by Albuquerque.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-cochin",
+    "name": "Cochin",
+    "lon": 76.26,
+    "lat": 9.97,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "pacheco"
+    ],
+    "note": "Where Duarte Pacheco holds the Portuguese position against the Zamorin’s army.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-redsea",
+    "name": "Red Sea",
+    "lon": 38.5,
+    "lat": 20.0,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "lopo-soares",
+     "sequeira"
+    ],
+    "note": "The Eritrean sea of the poem, entered by Sequeira and Soares.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-massawa",
+    "name": "Massawa",
+    "lon": 39.45,
+    "lat": 15.6,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "cristovao-gama"
+    ],
+    "note": "The Ethiopian coast, where Cristóvão da Gama fights.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-malacca",
+    "name": "Malacca",
+    "lon": 102.25,
+    "lat": 2.2,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "mascarenhas"
+    ],
+    "note": "The trading city in the far east of the poem’s prophecy.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-madagascar",
+    "name": "Madagascar",
+    "lon": 46.9,
+    "lat": -19.0,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "tristao-cunha"
+    ],
+    "note": "The island Tristão da Cunha is said to find, called Saint Lawrence in Canto 1.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-mylapore",
+    "name": "Mylapore",
+    "lon": 80.27,
+    "lat": 13.03,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [],
+    "note": "On the east coast of India, where the apostle Thomas was buried according to tradition.",
+    "source": "Camões, Os Lusíadas"
+   },
+   {
+    "id": "l-ormuz",
+    "name": "Hormuz",
+    "lon": 56.45,
+    "lat": 27.1,
+    "kind": "known",
+    "rank": 2,
+    "icon": "medieval-gate",
+    "characters": [
+     "albuquerque",
+     "meneses"
+    ],
+    "note": "The island kingdom at the mouth of the Persian Gulf that Albuquerque and Meneses are said to bring under tribute.",
+    "source": "Camões, Os Lusíadas"
+   }
+  ],
+  "journeys": [
+   {
+    "id": "l-voyage",
+    "title": "Vasco da Gama's voyage",
+    "intro": "From Lisbon around Africa to India and home, in the order of the sea route.",
+    "stops": [
+     {
+      "place": "l-lisboa",
+      "title": "Departure",
+      "text": "The fleet leaves the Tagus. An old man on the shore curses the greed that sends men to sea."
+     },
+     {
+      "place": "l-capeverde",
+      "title": "Past the islands",
+      "text": "The ships pass the Cape Verde islands and turn out into the open ocean.",
+      "via": [
+       [
+        -20,
+        2
+       ],
+       [
+        -8,
+        -10
+       ]
+      ]
+     },
+     {
+      "place": "l-goodhope",
+      "title": "Adamastor",
+      "text": "Off the southern cape a giant rises from the storm and warns of the deaths to come.",
+      "via": [
+       [
+        0,
+        -22
+       ]
+      ]
+     },
+     {
+      "place": "l-mozambique",
+      "title": "Mozambique",
+      "text": "The fleet reaches the east coast of Africa, and Bacchus sets the people against it.",
+      "via": [
+       [
+        22,
+        -36
+       ],
+       [
+        33,
+        -31
+       ],
+       [
+        37.5,
+        -22
+       ]
+      ]
+     },
+     {
+      "place": "l-mombasa",
+      "title": "A trap at Mombasa",
+      "text": "Bacchus has warned the ruler. The fleet turns back before it enters the harbour.",
+      "via": [
+       [
+        42,
+        -10
+       ]
+      ]
+     },
+     {
+      "place": "l-malindi",
+      "title": "Malindi",
+      "text": "A friendly harbour at last. Here Vasco tells the king the history of Portugal."
+     },
+     {
+      "place": "l-calicut",
+      "title": "Calicut",
+      "text": "A pilot guides them across the Indian Ocean to Calicut, the goal of the voyage."
+     },
+     {
+      "place": "l-island",
+      "title": "The Island of Love",
+      "text": "On the return voyage the gods reward the sailors with an island of nymphs.",
+      "via": [
+       [
+        55,
+        -12
+       ]
+      ]
+     },
+     {
+      "place": "l-lisboa",
+      "title": "Home",
+      "text": "The fleet sails back around Africa and into the Tagus.",
+      "via": [
+       [
+        48,
+        -20
+       ],
+       [
+        45,
+        -31
+       ],
+       [
+        28,
+        -37
+       ],
+       [
+        8,
+        -33
+       ],
+       [
+        -6,
+        -15
+       ],
+       [
+        -18,
+        10
+       ],
+       [
+        -14,
+        30
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "home": [
+   [
+    -24,
+    -37
+   ],
+   [
+    78,
+    42
+   ]
+  ],
+  "homeLabel": "The voyage",
+  "title": "Places of the voyage",
+  "intro": "The route Camões describes, and the places of Portugal's history he tells on the way.",
+  "pz": 520
+ }
+}

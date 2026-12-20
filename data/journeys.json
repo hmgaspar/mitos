@@ -1,0 +1,229 @@
+[
+ {
+  "id": "daedalus",
+  "title": "The flight of Daedalus",
+  "intro": "From the prison on Crete to a safe court in Sicily.",
+  "stops": [
+   {
+    "place": "knossos",
+    "title": "Prison on Crete",
+    "text": "Minos holds the sea and the harbours, so Daedalus builds wings for himself and his son.",
+    "story": "icarus",
+    "step": 4
+   },
+   {
+    "place": "delos",
+    "title": "Past the islands",
+    "text": "They fly north, leaving Delos and Paros behind, with Samos ahead.",
+    "story": "icarus",
+    "step": 7
+   },
+   {
+    "place": "icaria",
+    "title": "The fall",
+    "text": "Icarus climbs too high. His father buries him on the island that takes his name.",
+    "story": "icarus",
+    "step": 8
+   },
+   {
+    "place": "camicus",
+    "title": "Refuge in Sicily",
+    "text": "Daedalus flies west alone and King Cocalus hides him. Minos follows, and never goes home. Virgil instead lands Daedalus at Cumae in Italy.",
+    "story": "icarus",
+    "step": 9,
+    "via": [
+     [
+      23,
+      36.2
+     ],
+     [
+      18,
+      36.6
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "odysseus",
+  "title": "The wanderings of Odysseus",
+  "intro": "Ten years from Troy to Ithaca, in the order things happened. Homer has Odysseus tell much of it as a flashback. Most western stops are later guesses.",
+  "stops": [
+   {
+    "place": "troy",
+    "title": "Leaving Troy",
+    "text": "The war is over and the fleet sets out for home.",
+    "story": "odyssey",
+    "step": 8
+   },
+   {
+    "place": "ismarus",
+    "title": "The Cicones",
+    "text": "A raid goes wrong when the men stay too long.",
+    "story": "odyssey",
+    "step": 8
+   },
+   {
+    "place": "malea",
+    "title": "Storm at Cape Malea",
+    "text": "Almost home, the ships are blown out to sea for nine days.",
+    "story": "odyssey",
+    "step": 8,
+    "via": [
+     [
+      24.9,
+      39.2
+     ],
+     [
+      24.2,
+      37.3
+     ]
+    ]
+   },
+   {
+    "place": "lotus",
+    "title": "The Lotus-eaters",
+    "text": "Those who taste the fruit forget about going home.",
+    "story": "odyssey",
+    "step": 8,
+    "via": [
+     [
+      21,
+      35
+     ]
+    ]
+   },
+   {
+    "place": "cyclopes",
+    "title": "The Cyclops",
+    "text": "Odysseus blinds Polyphemus and earns the anger of Poseidon.",
+    "story": "odyssey",
+    "step": 8,
+    "via": [
+     [
+      13.5,
+      35.4
+     ],
+     [
+      15.5,
+      36.7
+     ]
+    ]
+   },
+   {
+    "place": "aeolia",
+    "title": "The bag of winds",
+    "text": "Aeolus helps once. The crew open the bag within sight of Ithaca and are blown back.",
+    "story": "odyssey",
+    "step": 9,
+    "via": [
+     [
+      15.7,
+      38.15
+     ]
+    ]
+   },
+   {
+    "place": "laestrygonia",
+    "title": "Giants in the harbour",
+    "text": "All the ships but one are destroyed.",
+    "story": "odyssey",
+    "step": 9
+   },
+   {
+    "place": "aeaea",
+    "title": "A year with Circe",
+    "text": "Her magic turns men into pigs. She becomes an ally.",
+    "story": "odyssey",
+    "step": 9,
+    "via": [
+     [
+      13.25,
+      40.95
+     ]
+    ]
+   },
+   {
+    "place": "cumae",
+    "title": "Among the dead",
+    "text": "Odysseus consults Tiresias, then returns to Circe for advice.",
+    "story": "odyssey",
+    "step": 10
+   },
+   {
+    "place": "sirens",
+    "title": "The Sirens",
+    "text": "Tied to the mast, he hears the song and lives.",
+    "story": "odyssey",
+    "step": 11
+   },
+   {
+    "place": "strait",
+    "title": "Scylla and Charybdis",
+    "text": "Six men are lost to save the rest.",
+    "story": "odyssey",
+    "step": 11,
+    "via": [
+     [
+      15.3,
+      39.4
+     ]
+    ]
+   },
+   {
+    "place": "thrinacia",
+    "title": "The cattle of the Sun",
+    "text": "The starving crew eat the sacred cattle. Zeus wrecks the ship.",
+    "story": "odyssey",
+    "step": 11
+   },
+   {
+    "place": "ogygia",
+    "title": "Seven years with Calypso",
+    "text": "Alone, he drifts to her island and is kept there until the gods order his release.",
+    "story": "odyssey",
+    "step": 4,
+    "via": [
+     [
+      15.7,
+      37
+     ],
+     [
+      15.3,
+      36.2
+     ]
+    ]
+   },
+   {
+    "place": "scheria",
+    "title": "The Phaeacians",
+    "text": "Shipwrecked again, he is welcomed, and tells his story.",
+    "story": "odyssey",
+    "step": 5,
+    "via": [
+     [
+      17.5,
+      36.8
+     ],
+     [
+      19,
+      38.7
+     ]
+    ]
+   },
+   {
+    "place": "ithaca",
+    "title": "Home",
+    "text": "He arrives asleep on a Phaeacian ship, with a house full of enemies to face.",
+    "story": "odyssey",
+    "step": 12,
+    "via": [
+     [
+      20.1,
+      39
+     ]
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,2902 @@
+{
+ "id": "dante",
+ "title": "Divine Comedy",
+ "author": "Dante Alighieri",
+ "date": "c. 1308–1320",
+ "icon": "open-book",
+ "blurb": "Dante's journey through Hell, Purgatory and Heaven, with a guide in every part. Greek and Roman figures stand beside the Christian and Italian ones, ordered by canto.",
+ "eras": [
+  {
+   "id": "inf",
+   "title": "Inferno: Hell",
+   "from": 0.0,
+   "to": 128.9,
+   "color": "#b0283a"
+  },
+  {
+   "id": "pur",
+   "title": "Purgatorio: Purgatory",
+   "from": 128.9,
+   "to": 176.0,
+   "color": "#8a6a45"
+  },
+  {
+   "id": "par",
+   "title": "Paradiso: Heaven",
+   "from": 176.0,
+   "to": 218.2,
+   "color": "#d6a730"
+  }
+ ],
+ "characters": [
+  {
+   "id": "dante",
+   "name": "Dante Alighieri",
+   "greek": "",
+   "icon": "walking-boot",
+   "when": 2.8,
+   "row": 3,
+   "role": "The pilgrim and the poet",
+   "summary": "The Florentine poet who is also the hero of his own poem. Lost in a dark wood in 1300, he is led down through Hell, up the mountain of Purgatory and through the heavens.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Dante_Alighieri",
+   "tags": [
+    "historical",
+    "hero"
+   ],
+   "thread": "dante",
+   "intro": "He wrote the poem in exile, in Italian rather than Latin. Greek and Roman myth is everywhere in it, usually as monsters and guardians of Hell."
+  },
+  {
+   "id": "virgil",
+   "name": "Virgil",
+   "greek": "",
+   "icon": "laurel-crown",
+   "when": 2.0,
+   "row": 1,
+   "role": "Roman poet and guide",
+   "summary": "The author of the Aeneid, who guides Dante through Hell and most of Purgatory. He is the voice of human reason, and cannot enter Heaven because he was born before Christ.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Virgil",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante",
+   "intro": "Dante calls him his master and his author. In Aeneid 6, Aeneas had already gone down to the underworld, and Dante's journey follows that one.",
+   "ancient": "Dante, Inferno I"
+  },
+  {
+   "id": "beatrice",
+   "name": "Beatrice",
+   "greek": "",
+   "icon": "sunbeams",
+   "when": 178.2,
+   "row": 3,
+   "role": "Dante's beloved and guide",
+   "summary": "The woman Dante loved from boyhood, who died young. She sends Virgil to rescue him and herself guides him through the heavens.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Beatrice_Portinari",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Paradiso I"
+  },
+  {
+   "id": "charon",
+   "name": "Charon",
+   "greek": "Χάρων",
+   "icon": "canoe",
+   "when": 11.8,
+   "row": 2,
+   "role": "Ferryman of the dead",
+   "summary": "In Greek myth, he rows the dead across the river into Hades. Dante's Charon is a fierce old man with eyes like burning coals, who beats the souls into his boat.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Charon_(mythology)",
+   "tags": [
+    "deity"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Inferno III"
+  },
+  {
+   "id": "homer",
+   "name": "Homer",
+   "greek": "Ὅμηρος",
+   "icon": "open-book",
+   "when": 12.6,
+   "row": 0,
+   "role": "Greek epic poet",
+   "summary": "The poet of the Iliad and the Odyssey. Dante knew his work only through Latin writers, yet places him first among the great poets of the ancient world, sword in hand, in Limbo.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Homer",
+   "tags": [
+    "mortal"
+   ],
+   "thread": "dante",
+   "intro": "Limbo is the first circle, where the wise who lived before Christ wait without torment.",
+   "ancient": "Dante, Inferno IV"
+  },
+  {
+   "id": "dido",
+   "name": "Dido",
+   "greek": "",
+   "icon": "fire",
+   "when": 42.6,
+   "row": 3,
+   "role": "Queen of Carthage",
+   "summary": "In Virgil's Aeneid she loves Aeneas and kills herself when he leaves her. Dante finds her among the lustful, blown about by the storm.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Dido",
+   "tags": [
+    "mortal"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Inferno V"
+  },
+  {
+   "id": "francesca",
+   "name": "Francesca da Rimini",
+   "greek": "",
+   "icon": "heart-wings",
+   "when": 41.8,
+   "row": 1,
+   "role": "Lover blown by the storm",
+   "summary": "A woman killed with her lover Paolo by her husband in about 1285. She tells Dante that reading a tale of love led them to their first kiss, and Dante faints with pity.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Francesca_da_Rimini",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Inferno V"
+  },
+  {
+   "id": "cerberus",
+   "name": "Cerberus",
+   "greek": "Κέρβερος",
+   "icon": "sniffing-dog",
+   "when": 53.4,
+   "row": 6,
+   "role": "Three-headed hound",
+   "summary": "The hound that guards Hades in Greek myth. In Dante he watches over the gluttons lying in the mud, until Virgil throws earth into his three mouths.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Cerberus",
+   "tags": [
+    "monster"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Inferno VI"
+  },
+  {
+   "id": "plutus",
+   "name": "Plutus",
+   "greek": "Πλοῦτος",
+   "icon": "coins-pile",
+   "when": 49.2,
+   "row": 4,
+   "role": "God of wealth",
+   "summary": "In Greek myth, the god of wealth. Dante makes him a wolfish demon who guards the fourth circle, where the greedy and the wasteful push great weights against each other.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Plutus_(mythology)",
+   "tags": [
+    "deity"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Inferno VII"
+  },
+  {
+   "id": "phlegyas",
+   "name": "Phlegyas",
+   "greek": "Φλεγύας",
+   "icon": "raft",
+   "when": 58.4,
+   "row": 3,
+   "role": "Boatman of the Styx",
+   "summary": "In Greek myth, a king who burned Apollo's temple out of rage. Dante makes him the ferryman who rows the poets across the marsh of the angry.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Phlegyas",
+   "tags": [
+    "mortal"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Inferno VIII"
+  },
+  {
+   "id": "farinata",
+   "name": "Farinata",
+   "greek": "",
+   "icon": "tombstone",
+   "when": 62.8,
+   "row": 2,
+   "role": "Proud heretic",
+   "summary": "A Florentine party leader who rises from his burning tomb to ask about Florence, as if Hell were nothing. Dante admires his pride.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Farinata_degli_Uberti",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Inferno X"
+  },
+  {
+   "id": "nessus",
+   "name": "Nessus",
+   "greek": "Νέσσος",
+   "icon": "horse-head",
+   "when": 69.8,
+   "row": 6,
+   "role": "Centaur guide",
+   "summary": "The centaur whom Heracles shot with a poisoned arrow, in Greek myth. Dante makes him a guard of the violent, and he carries Dante across the river of boiling blood.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Nessus_(mythology)",
+   "tags": [
+    "monster"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Inferno XII"
+  },
+  {
+   "id": "harpies",
+   "name": "The Harpies",
+   "greek": "Ἅρπυιαι",
+   "icon": "harpy",
+   "when": 71.4,
+   "row": 3,
+   "role": "Winged women",
+   "summary": "In Greek myth, monsters with women's faces and birds' bodies. Dante puts them in the wood of the suicides, where they feed on the trees that were once people.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Harpy",
+   "tags": [
+    "monster"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Inferno XIII"
+  },
+  {
+   "id": "brunetto",
+   "name": "Brunetto Latini",
+   "greek": "",
+   "icon": "scroll-unfurled",
+   "when": 79.4,
+   "row": 1,
+   "role": "Dante's old teacher",
+   "summary": "A Florentine writer and statesman who taught Dante how people make themselves eternal through their work. Dante speaks to him with great respect and grief.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Brunetto_Latini",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Inferno XV"
+  },
+  {
+   "id": "geryon",
+   "name": "Geryon",
+   "greek": "Γηρυών",
+   "icon": "snake",
+   "when": 80.2,
+   "row": 6,
+   "role": "Monster of fraud",
+   "summary": "In Greek myth, a giant whose cattle Heracles stole. Dante gives him a kind man's face and a serpent's body with a stinging tail, and he flies the poets down the cliff.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Geryon",
+   "tags": [
+    "monster"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Inferno XVII"
+  },
+  {
+   "id": "antaeus",
+   "name": "Antaeus",
+   "greek": "Ἀνταῖος",
+   "icon": "cyclops",
+   "when": 120.2,
+   "row": 5,
+   "role": "Giant who lifts",
+   "summary": "In Greek myth, a giant wrestler who grew stronger when he touched the earth, until Heracles lifted him up and crushed him. In Dante he picks up the poets and sets them down in the lowest pit of Hell.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Antaeus",
+   "tags": [
+    "monster"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Inferno XXXI"
+  },
+  {
+   "id": "ugolino",
+   "name": "Count Ugolino",
+   "greek": "",
+   "icon": "skull-crossed-bones",
+   "when": 125.8,
+   "row": 3,
+   "role": "Starved traitor",
+   "summary": "A Pisan count locked in a tower with his sons and left to starve. In Hell he gnaws the skull of the archbishop who betrayed him, and tells Dante how his children died.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ugolino_della_Gherardesca",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Inferno XXXIII"
+  },
+  {
+   "id": "lucifer",
+   "name": "Lucifer",
+   "greek": "",
+   "icon": "feathered-wing",
+   "when": 130.0,
+   "row": 1,
+   "role": "King of Hell",
+   "summary": "The fallen angel, frozen to his chest in ice at the centre of the earth. He has three faces and chews Judas, Brutus and Cassius, the greatest traitors.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Satan",
+   "tags": [],
+   "thread": "dante",
+   "ancient": "Dante, Inferno XXXIV"
+  },
+  {
+   "id": "cato",
+   "name": "Cato",
+   "greek": "",
+   "icon": "ancient-columns",
+   "when": 136.6,
+   "row": 4,
+   "role": "Guardian of Purgatory",
+   "summary": "A Roman who killed himself rather than live under Caesar. Dante makes him the guardian of the shore of Purgatory, a stern old man who lets the poets pass.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Cato_the_Younger",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Purgatorio I"
+  },
+  {
+   "id": "statius",
+   "name": "Statius",
+   "greek": "",
+   "icon": "lyre",
+   "when": 161.8,
+   "row": 5,
+   "role": "Roman poet",
+   "summary": "A Roman poet who wrote the Thebaid and the Achilleid. In Purgatory he joins the poets and says that reading Virgil made him a poet.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Statius",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante",
+   "intro": "Dante, who did not know that this was not true, believed that Statius had become a Christian.",
+   "ancient": "Dante, Purgatorio XXI"
+  },
+  {
+   "id": "matelda",
+   "name": "Matelda",
+   "greek": "",
+   "icon": "daisy",
+   "when": 172.6,
+   "row": 5,
+   "role": "Guardian of the Earthly Paradise",
+   "summary": "A woman who gathers flowers in the garden at the top of Purgatory. She leads Dante to the rivers Lethe and Eunoe, which take away the memory of sin and bring back the memory of good.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Matelda",
+   "tags": [],
+   "thread": "dante",
+   "ancient": "Dante, Purgatorio XXVIII"
+  },
+  {
+   "id": "cacciaguida",
+   "name": "Cacciaguida",
+   "greek": "",
+   "icon": "spartan-helmet",
+   "when": 199.4,
+   "row": 6,
+   "role": "Dante's ancestor",
+   "summary": "A crusader and Dante's great-great-grandfather, whom he meets in the heaven of Mars. He tells Dante of the exile that is coming and urges him to tell the truth in his poem.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Cacciaguida",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Paradiso XV"
+  },
+  {
+   "id": "bernard",
+   "name": "Bernard of Clairvaux",
+   "greek": "",
+   "icon": "prayer",
+   "when": 213.4,
+   "row": 1,
+   "role": "Last guide",
+   "summary": "A medieval monk who replaces Beatrice as Dante's guide at the very end. He prays to the Virgin Mary so that Dante can see God.",
+   "wikipedia": "https://en.wikipedia.org/wiki/Bernard_of_Clairvaux",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante",
+   "ancient": "Dante, Paradiso XXXI"
+  },
+  {
+   "id": "beasts",
+   "name": "The three beasts",
+   "greek": "",
+   "icon": "lion",
+   "when": 0.0,
+   "row": 0,
+   "role": "Leopard, lion and she-wolf",
+   "summary": "They block Dante’s way up the sunny hill. The she-wolf is the worst and drives him back down to where Virgil finds him.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Divine_Comedy",
+   "tags": [
+    "monster"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "lucia",
+   "name": "Saint Lucy",
+   "greek": "",
+   "icon": "sunbeams",
+   "when": 5.6,
+   "row": 5,
+   "role": "Heavenly helper",
+   "summary": "Mary asks Lucy to help Dante, and Lucy goes to Beatrice, who then goes to Virgil. In Purgatory she carries the sleeping Dante to the gate.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Saint_Lucy",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "mary",
+   "name": "The Virgin Mary",
+   "greek": "",
+   "icon": "laurels",
+   "when": 11.0,
+   "row": 4,
+   "role": "The gracious lady in heaven",
+   "summary": "In Heaven she sees Dante lost and begins the chain of help. In Paradise Bernard prays to her to let Dante see God.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Mary,_mother_of_Jesus",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "rachel",
+   "name": "Rachel",
+   "greek": "",
+   "icon": "woman-elf-face",
+   "when": 4.8,
+   "row": 2,
+   "role": "Beatrice’s neighbour in heaven",
+   "summary": "Beatrice says she was sitting beside Rachel when Lucy found her. Rachel stands for the contemplative life.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Rachel",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "horace",
+   "name": "Horace",
+   "greek": "",
+   "icon": "scroll-quill",
+   "when": 28.2,
+   "row": 4,
+   "role": "Satirist in Limbo",
+   "summary": "One of the four great poets who welcome Virgil and make Dante the sixth among them.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Horace",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "ovid",
+   "name": "Ovid",
+   "greek": "",
+   "icon": "scroll-quill",
+   "when": 16.0,
+   "row": 5,
+   "role": "Poet of the Metamorphoses",
+   "summary": "The third of the four poets in Limbo. Dante uses his stories again and again, for example for Cadmus, Arethusa and Myrrha.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ovid",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "lucan",
+   "name": "Lucan",
+   "greek": "",
+   "icon": "scroll-quill",
+   "when": 22.0,
+   "row": 2,
+   "role": "Epic poet of the civil war",
+   "summary": "The fourth poet who greets Virgil in Limbo, with Homer, Horace and Ovid.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Lucan",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "camilla",
+   "name": "Camilla",
+   "greek": "",
+   "icon": "swordwoman",
+   "when": 13.4,
+   "row": 6,
+   "role": "Warrior maiden of Italy",
+   "summary": "The warrior maiden of the Aeneid, seen in Limbo beside Penthesilea and King Latinus with his daughter Lavinia.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Camilla_(mythology)",
+   "tags": [
+    "hero",
+    "mortal"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "caesar",
+   "name": "Julius Caesar",
+   "greek": "",
+   "icon": "centurion-helmet",
+   "when": 20.0,
+   "row": 3,
+   "role": "Armed Roman with hawk’s eyes",
+   "summary": "Dante sees him in armour among the spirits in the castle, with eyes like a hawk.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Julius_Caesar",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "saladin",
+   "name": "Saladin",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 32.2,
+   "row": 2,
+   "role": "Muslim sultan, alone in Limbo",
+   "summary": "The sultan who won Jerusalem back stands apart, as a model of noble courtesy among the unbaptized.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Saladin",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "aristotle",
+   "name": "Aristotle",
+   "greek": "",
+   "icon": "open-book",
+   "when": 18.0,
+   "row": 4,
+   "role": "Master of those who know",
+   "summary": "Seated among the philosophers, who all honour him. Socrates and Plato stand nearest to him.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Aristotle",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "socrates",
+   "name": "Socrates",
+   "greek": "",
+   "icon": "open-book",
+   "when": 29.0,
+   "row": 0,
+   "role": "Philosopher in Limbo",
+   "summary": "One of the two philosophers who stand closest to Aristotle.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Socrates",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "plato",
+   "name": "Plato",
+   "greek": "",
+   "icon": "open-book",
+   "when": 17.2,
+   "row": 1,
+   "role": "Philosopher in Limbo",
+   "summary": "The other philosopher who stands closest to Aristotle.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Plato",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "cicero",
+   "name": "Cicero (Tully)",
+   "greek": "",
+   "icon": "scroll-quill",
+   "when": 22.8,
+   "row": 5,
+   "role": "Moral philosopher",
+   "summary": "Named as Tully among the philosophers, together with Orpheus, Linus and Seneca.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Cicero",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "seneca",
+   "name": "Seneca",
+   "greek": "",
+   "icon": "open-book",
+   "when": 15.2,
+   "row": 2,
+   "role": "Moral philosopher",
+   "summary": "The Stoic is named among the sages in Limbo.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Seneca_the_Younger",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "averroes",
+   "name": "Averroes",
+   "greek": "",
+   "icon": "open-book",
+   "when": 20.8,
+   "row": 6,
+   "role": "The Commentator",
+   "summary": "The Arab philosopher who wrote the great commentary on Aristotle is among the sages, with Avicenna, Galen and Hippocrates.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Averroes",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "limbo-sages",
+   "name": "The sages of Limbo",
+   "greek": "",
+   "icon": "open-book",
+   "when": 33.0,
+   "row": 5,
+   "role": "Democritus, Thales, Euclid and others",
+   "summary": "Dante lists many more: Democritus, Diogenes, Anaxagoras, Thales, Empedocles, Heraclitus, Zeno, Dioscorides, Ptolemy, Euclid, Hippocrates, Avicenna and Galen.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Limbo",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "patriarchs",
+   "name": "The Old Testament saved",
+   "greek": "",
+   "icon": "dove",
+   "when": 19.2,
+   "row": 0,
+   "role": "Taken out of Limbo by Christ",
+   "summary": "Virgil tells how a mighty one came and took out Adam, Abel, Noah, Moses, Abraham and David, and many others, and made them blessed. Before them, no soul had been saved.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Harrowing_of_Hell",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "semiramis",
+   "name": "Semiramis",
+   "greek": "",
+   "icon": "queen-crown",
+   "when": 40.6,
+   "row": 5,
+   "role": "Queen of Babylon",
+   "summary": "Placed first among the lustful. She made lust lawful in her own law to hide her shame.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Semiramis",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "cleopatra",
+   "name": "Cleopatra",
+   "greek": "",
+   "icon": "queen-crown",
+   "when": 37.8,
+   "row": 3,
+   "role": "Queen of Egypt",
+   "summary": "Named in the storm of lovers, after Helen and before Paris, Tristan and many more.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Cleopatra",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "tristan",
+   "name": "Tristan",
+   "greek": "",
+   "icon": "heart-wings",
+   "when": 39.8,
+   "row": 2,
+   "role": "Knight of love",
+   "summary": "The knight of the romance who loved Iseult is carried in the same wind.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Tristan",
+   "tags": [
+    "mortal"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "paolo",
+   "name": "Paolo Malatesta",
+   "greek": "",
+   "icon": "heart-wings",
+   "when": 36.6,
+   "row": 0,
+   "role": "Francesca’s lover, silent",
+   "summary": "He weeps all the time that Francesca tells their story. They read about Lancelot and kissed, and he never speaks.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Paolo_and_Francesca",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "lancelot",
+   "name": "Lancelot",
+   "greek": "",
+   "icon": "heart-wings",
+   "when": 38.6,
+   "row": 6,
+   "role": "Knight in the book they read",
+   "summary": "Francesca says that the story of how Lancelot was held by love is what led her and Paolo to their first kiss. The book was their Galehaut.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Lancelot",
+   "tags": [
+    "mortal"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "ciacco",
+   "name": "Ciacco",
+   "greek": "",
+   "icon": "pig",
+   "when": 46.0,
+   "row": 3,
+   "role": "Florentine glutton",
+   "summary": "A Florentine lying in the mud who talks to Dante, and who foretells the fighting of the Black and White parties in Florence.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ciacco",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "fortune",
+   "name": "Fortune",
+   "greek": "",
+   "icon": "orbital",
+   "when": 46.8,
+   "row": 6,
+   "role": "Minister of worldly goods",
+   "summary": "Virgil explains that Fortune is an angelic power set to move wealth from person to person, and she is blessed, not cruel, though people curse her.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Fortuna",
+   "tags": [
+    "deity"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "filippo-argenti",
+   "name": "Filippo Argenti",
+   "greek": "",
+   "icon": "punch",
+   "when": 52.6,
+   "row": 4,
+   "role": "Florentine of the black temper",
+   "summary": "He reaches for the boat in the Styx. Dante pushes him back and the other muddy souls tear him apart.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Filippo_Argenti",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "erichtho",
+   "name": "Erichtho",
+   "greek": "",
+   "icon": "wizard-face",
+   "when": 54.6,
+   "row": 3,
+   "role": "Thessalian witch",
+   "summary": "Virgil says that she once sent him into the deepest circle to fetch a spirit, so he knows the way.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Erichtho",
+   "tags": [
+    "monster"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "heavenly-messenger",
+   "name": "The heavenly messenger",
+   "greek": "",
+   "icon": "winged-scepter",
+   "when": 56.8,
+   "row": 6,
+   "role": "Angel who opens the gate of Dis",
+   "summary": "Walks over the Styx, opens the gate of Dis with a wand and scolds the demons for their pride. He does not speak to Dante.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Angel",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "marcia",
+   "name": "Marcia",
+   "greek": "",
+   "icon": "queen-crown",
+   "when": 132.8,
+   "row": 2,
+   "role": "Wife of Cato",
+   "summary": "Cato says she still lives in Limbo and would still move him, but the river between them now forbids it.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Marcia_(wife_of_Cato)",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "casella",
+   "name": "Casella",
+   "greek": "",
+   "icon": "musical-notes",
+   "when": 135.8,
+   "row": 1,
+   "role": "Dante’s musician friend",
+   "summary": "Dante tries three times to embrace him. At Dante’s request he sings one of Dante’s own love poems and all the souls stop to listen.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Casella",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "boat-angel",
+   "name": "The angel of the boat",
+   "greek": "",
+   "icon": "winged-scepter",
+   "when": 137.8,
+   "row": 0,
+   "role": "Ferryman of the saved",
+   "summary": "An angel brings souls to the shore in a light boat. He is the opposite of Charon, and needs no oar or sail.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Angel",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "manfred",
+   "name": "Manfred",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 138.6,
+   "row": 3,
+   "role": "Excommunicated king of Sicily",
+   "summary": "He shows his wounds and says that, though the Church cursed him, he repented at the last moment. He asks Dante to tell his daughter Constance.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Manfred,_King_of_Sicily",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "belacqua",
+   "name": "Belacqua",
+   "greek": "",
+   "icon": "sitting-dog",
+   "when": 139.4,
+   "row": 6,
+   "role": "The lazy lute-maker",
+   "summary": "Dante knew him in Florence. He sits hugging his knees, and says that there is no point in climbing, for God’s angel would not let him through yet.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Belacqua_(Divine_Comedy)",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "buonconte",
+   "name": "Buonconte da Montefeltro",
+   "greek": "",
+   "icon": "spartan-helmet",
+   "when": 140.6,
+   "row": 2,
+   "role": "Died at Campaldino",
+   "summary": "Dante’s fellow in the battle of Campaldino. He tells how he died with Mary’s name on his lips and how an angel and a devil fought over his soul.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Buonconte_da_Montefeltro",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "pia",
+   "name": "La Pia",
+   "greek": "",
+   "icon": "woman-elf-face",
+   "when": 141.4,
+   "row": 5,
+   "role": "Lady of Siena",
+   "summary": "She asks Dante only to remember her when he is back in the world. She says that she was killed by her husband in the Maremma.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/La_Pia_de%27_Tolomei",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "sordello",
+   "name": "Sordello",
+   "greek": "",
+   "icon": "musical-notes",
+   "when": 142.6,
+   "row": 1,
+   "role": "Mantuan poet and guide",
+   "summary": "When he hears that Virgil is from Mantua he embraces him. He guides them to the valley of the princes and warns them to rest before dark.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Sordello",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "valley-princes",
+   "name": "The princes in the valley",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 143.4,
+   "row": 4,
+   "role": "Rudolph, Ottokar, Peter III, Charles of Anjou, Henry III",
+   "summary": "Sordello names the negligent rulers sitting in the flowers. They are marked by their quarrels, such as the two enemies Peter and Charles, who now sing together.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ante-Purgatory",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "nino-visconti",
+   "name": "Nino Visconti",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 145.4,
+   "row": 3,
+   "role": "Judge of Gallura",
+   "summary": "Dante’s friend, glad to see he is among the saved. He asks him to ask his daughter to pray for him, and complains of his widow’s remarriage.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Nino_Visconti",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "malaspina",
+   "name": "Currado Malaspina",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 144.6,
+   "row": 0,
+   "role": "Lord of Lunigiana",
+   "summary": "He asks about his country, and Dante praises the Malaspina name. He foretells that Dante will experience their hospitality within seven years.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Malaspina",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "gate-angel",
+   "name": "The angel at the gate",
+   "greek": "",
+   "icon": "winged-scepter",
+   "when": 147.4,
+   "row": 2,
+   "role": "Doorkeeper of Purgatory",
+   "summary": "Sits on the top step with a bright sword. He cuts seven P’s on Dante’s forehead, one for each of the capital sins, and opens the gate with Peter’s two keys.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Purgatorio",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "omberto",
+   "name": "Omberto Aldobrandesco",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 151.4,
+   "row": 0,
+   "role": "Proud Count of Santafiora",
+   "summary": "Bent under a great stone, he says that his ancestors’ blood made him so arrogant that he scorned everyone, and it caused his death.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Omberto_Aldobrandeschi",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "oderisi",
+   "name": "Oderisi da Gubbio",
+   "greek": "",
+   "icon": "scroll-quill",
+   "when": 152.2,
+   "row": 3,
+   "role": "Illuminator of manuscripts",
+   "summary": "He says that Franco of Bologna’s pages are now brighter than his own, and that fame is like a breath of wind. He names Cimabue and Giotto as an example.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Oderisi_da_Gubbio",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "salvani",
+   "name": "Provenzan Salvani",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 150.2,
+   "row": 4,
+   "role": "Lord of Siena",
+   "summary": "Oderisi tells his story. He saved a friend by begging in the square of Siena, and this act got him out of waiting below.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Provenzan_Salvani",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "trajan",
+   "name": "Trajan",
+   "greek": "",
+   "icon": "centurion-helmet",
+   "when": 149.4,
+   "row": 1,
+   "role": "Emperor of the carved example",
+   "summary": "Carved in the rock, he stops to hear a widow’s plea for justice. It is an example of humility, and Dante is shown it on the first terrace.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Trajan",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "sapia",
+   "name": "Sapia of Siena",
+   "greek": "",
+   "icon": "woman-elf-face",
+   "when": 155.0,
+   "row": 5,
+   "role": "Envious lady",
+   "summary": "With her eyes sewn shut, she tells how she rejoiced at her fellow citizens’ defeat. Peter Pettinaio’s prayers shortened her wait.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Sapia_Salvani",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "guido-duca",
+   "name": "Guido del Duca",
+   "greek": "",
+   "icon": "scroll-quill",
+   "when": 156.2,
+   "row": 1,
+   "role": "Envious man of Romagna",
+   "summary": "He admits that his blood was burned with envy, and laments how the cities of the Arno valley have degenerated, together with Rinier da Calboli.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Guido_del_Duca",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "marco-lombardo",
+   "name": "Marco Lombardo",
+   "greek": "",
+   "icon": "hood",
+   "when": 157.0,
+   "row": 4,
+   "role": "Courtier in the smoke",
+   "summary": "In the dark smoke of the wrathful, he teaches Dante that the world is bad through bad leadership, not because the stars decide.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Marco_Lombardo",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "siren",
+   "name": "The Siren",
+   "greek": "",
+   "icon": "harpy",
+   "when": 158.2,
+   "row": 0,
+   "role": "Dream of false pleasure",
+   "summary": "In Dante’s dream, she claims to have turned Ulysses from his road. A holy woman strips her and the stench of her belly wakes him.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Siren_(mythology)",
+   "tags": [
+    "monster"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "adrian-v",
+   "name": "Pope Adrian V",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 159.0,
+   "row": 3,
+   "role": "Greedy pope lying face down",
+   "summary": "He says that he found out only a month after his election how heavy the cloak is, and he will not let Dante kneel to him, for in the next life all are servants.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Pope_Adrian_V",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "hugh-capet",
+   "name": "Hugh Capet",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 159.8,
+   "row": 6,
+   "role": "Founder of the French kings",
+   "summary": "He says he was the root of a bad tree whose branches have shadowed the Christian lands. He calls himself a butcher’s son, a tale from Dante’s time.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Hugh_Capet",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "juvenal",
+   "name": "Juvenal",
+   "greek": "",
+   "icon": "scroll-quill",
+   "when": 163.8,
+   "row": 4,
+   "role": "Satirist, Virgil’s friend",
+   "summary": "Statius tells how Juvenal came down to Limbo and spoke of Virgil’s love, so they knew each other long before.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Juvenal",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "forese",
+   "name": "Forese Donati",
+   "greek": "",
+   "icon": "pig",
+   "when": 165.0,
+   "row": 0,
+   "role": "Friend, gluttonous no more",
+   "summary": "His wasted face is almost unrecognizable. He says that his wife Nella’s prayers brought him up quickly, and he foretells doom for the women of Florence.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Forese_Donati",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "bonagiunta",
+   "name": "Bonagiunta da Lucca",
+   "greek": "",
+   "icon": "scroll-quill",
+   "when": 165.8,
+   "row": 3,
+   "role": "Poet of Lucca",
+   "summary": "He asks if Dante is the author of the new rhymes of love. Dante’s answer describes the “sweet new style”, written as love dictates.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Bonagiunta_Orbicciani",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "guinizelli",
+   "name": "Guido Guinizelli",
+   "greek": "",
+   "icon": "scroll-quill",
+   "when": 168.6,
+   "row": 5,
+   "role": "Father of the sweet new style",
+   "summary": "Dante calls him father to himself and to those who write sweet rhymes of love. He points to Arnaut as an even better craftsman.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Guido_Guinizelli",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "arnaut",
+   "name": "Arnaut Daniel",
+   "greek": "",
+   "icon": "scroll-quill",
+   "when": 167.8,
+   "row": 2,
+   "role": "Provençal poet",
+   "summary": "Answers in his own Provençal tongue and then goes back into the fire, asking Dante to pray for him in due time.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Arnaut_Daniel",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "leah",
+   "name": "Leah",
+   "greek": "",
+   "icon": "woman-elf-face",
+   "when": 170.6,
+   "row": 4,
+   "role": "Lady gathering flowers, in Dante’s dream",
+   "summary": "In a dream, she sings that she picks flowers for a garland to please herself in the mirror, unlike her sister Rachel, who never leaves her mirror.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Leah",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "eve",
+   "name": "Eve",
+   "greek": "",
+   "icon": "woman-elf-face",
+   "when": 173.4,
+   "row": 3,
+   "role": "The first woman",
+   "summary": "Dante, seeing the procession in Eden, blames the only woman who could not bear a veil for the loss of such joy, from the beginning.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Eve",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "griffin",
+   "name": "The Griffin",
+   "greek": "",
+   "icon": "lion",
+   "when": 174.6,
+   "row": 6,
+   "role": "Pulls the chariot of the Church",
+   "summary": "Half eagle, half lion, it draws the triumphal chariot in the procession in Eden. It stands for Christ, who is both divine and human.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Griffin",
+   "tags": [
+    "monster"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "harlot-giant",
+   "name": "The giant and the harlot",
+   "greek": "",
+   "icon": "cyclops",
+   "when": 175.4,
+   "row": 2,
+   "role": "Attack on the chariot",
+   "summary": "At the end of the Church’s dream-history, the harlot is bound to the chariot by a giant, who drags it away into the wood. It speaks of the French pope’s court.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Divine_Comedy",
+   "tags": [
+    "monster"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "farinata-cav",
+   "name": "Cavalcante Cavalcanti",
+   "greek": "",
+   "icon": "death-skull",
+   "when": 61.2,
+   "row": 4,
+   "role": "Father of Dante’s friend",
+   "summary": "Rising from a tomb, he asks why his son Guido is not with Dante. Dante’s answer makes him think his son is dead, and he falls back.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Cavalcante_dei_Cavalcanti",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "frederick",
+   "name": "Emperor Frederick II",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 62.0,
+   "row": 0,
+   "role": "Heretic in a burning tomb",
+   "summary": "Farinata points him out among the thousand heretics in the burning tombs, with Cardinal Ottaviano.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Frederick_II,_Holy_Roman_Emperor",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "chiron",
+   "name": "Chiron",
+   "greek": "",
+   "icon": "horse-head",
+   "when": 66.2,
+   "row": 2,
+   "role": "Leader of the centaurs",
+   "summary": "The wise centaur speaks to the guards of the river of blood, and picks Nessus to take Dante across. He notices that Dante’s feet move the stones.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Chiron",
+   "tags": [
+    "monster",
+    "hero"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "alexander",
+   "name": "Alexander",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 67.0,
+   "row": 5,
+   "role": "Tyrant in the river of blood",
+   "summary": "Named by Nessus among the tyrants who are plunged in the boiling blood, with Dionysius of Syracuse.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Alexander_the_Great",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "pier-vigna",
+   "name": "Pier della Vigna",
+   "greek": "",
+   "icon": "oak",
+   "when": 70.6,
+   "row": 0,
+   "role": "Chancellor turned into a tree",
+   "summary": "Dante breaks a branch and blood speaks. He was the trusted secretary of Frederick II, ruined by envy, and he killed himself.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Pier_della_Vigna",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "capaneus",
+   "name": "Capaneus",
+   "greek": "",
+   "icon": "lightning-arc",
+   "when": 73.2,
+   "row": 6,
+   "role": "Blasphemer under the fire",
+   "summary": "One of the seven kings at Thebes, he lies unbowed under the rain of fire and shouts that he is the same in death as in life.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Capaneus",
+   "tags": [
+    "hero",
+    "mortal"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "crete-old",
+   "name": "The Old Man of Crete",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 75.2,
+   "row": 5,
+   "role": "Source of the rivers of Hell",
+   "summary": "A statue under Mount Ida with a golden head and a cracked body. Its tears feed Acheron, Styx, Phlegethon and Cocytus.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Old_Man_of_Crete",
+   "tags": [
+    "monster"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "thais",
+   "name": "Thaïs",
+   "greek": "",
+   "icon": "woman-elf-face",
+   "when": 84.4,
+   "row": 2,
+   "role": "Flatterer in filth",
+   "summary": "Virgil points her out among the flatterers, scratching herself with filthy nails. She is a character in a play, the courtesan who says she is ‘greatly’ admired.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Thais_(hetaera)",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "simon-magus",
+   "name": "Simon Magus",
+   "greek": "",
+   "icon": "fire",
+   "when": 88.4,
+   "row": 0,
+   "role": "Father of simony",
+   "summary": "Dante does not name him, but his name gives the sin its name. The simoniacs are stuck in holes with burning feet.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Simon_Magus",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "nicholas-iii",
+   "name": "Pope Nicholas III",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 86.4,
+   "row": 1,
+   "role": "Simoniac pope",
+   "summary": "Upside down in a hole, he mistakes Dante for Boniface VIII. He tells him that Boniface and Clement V will take his place in the hole.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Pope_Nicholas_III",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "boniface",
+   "name": "Pope Boniface VIII",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 87.6,
+   "row": 4,
+   "role": "Pope still alive in 1300",
+   "summary": "His place in Hell is reserved before he dies. Nicholas III, who thinks Dante is him, is surprised that he came so early.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Pope_Boniface_VIII",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "manto",
+   "name": "Manto",
+   "greek": "",
+   "icon": "woman-elf-face",
+   "when": 89.6,
+   "row": 3,
+   "role": "Prophetess, founder of Mantua",
+   "summary": "Daughter of Tiresias. Virgil says that she wandered, then settled by a marsh where her bones left a city: Mantua, his own birthplace.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Manto",
+   "tags": [
+    "hero",
+    "mortal"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "amphiaraus",
+   "name": "Amphiaraus",
+   "greek": "",
+   "icon": "all-seeing-eye",
+   "when": 90.4,
+   "row": 6,
+   "role": "Seer swallowed by the earth",
+   "summary": "He foresaw his own death at Thebes and was swallowed by the earth. Now he walks backwards, with his head on backwards.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Amphiaraus",
+   "tags": [
+    "hero",
+    "mortal"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "malacoda",
+   "name": "Malacoda and the Malebranche",
+   "greek": "",
+   "icon": "daggers",
+   "when": 93.8,
+   "row": 5,
+   "role": "Demons of the pitch",
+   "summary": "Their leader Malacoda lies about the broken bridge and gives Dante an escort of ten, including Barbariccia, who uses his own wind as a trumpet.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Malebranche",
+   "tags": [
+    "monster"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "ciampolo",
+   "name": "Ciampolo of Navarre",
+   "greek": "",
+   "icon": "two-coins",
+   "when": 94.6,
+   "row": 1,
+   "role": "Grafter tricks the demons",
+   "summary": "A barrator who works for King Thibaut. He promises the demons that he will make other sinners surface, then dives back into the pitch and escapes them.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ciampolo_of_Navarre",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "catalano",
+   "name": "Catalano and Loderingo",
+   "greek": "",
+   "icon": "hood",
+   "when": 96.6,
+   "row": 0,
+   "role": "Jovial Friars of the hypocrites",
+   "summary": "Two Bolognese friars in heavy lead cloaks, once peacemakers in Florence. They tell Dante how to climb out of the ditch.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Catalano_dei_Malavolti",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "crucified",
+   "name": "The crucified one (Caiaphas)",
+   "greek": "",
+   "icon": "daggers",
+   "when": 95.8,
+   "row": 4,
+   "role": "Tradition: the high priest",
+   "summary": "Dante does not name him, but he is traditionally identified as the high priest who urged Jesus’s death. He lies staked on the ground and is trampled by all hypocrites.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Caiaphas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "vanni-fucci",
+   "name": "Vanni Fucci",
+   "greek": "",
+   "icon": "snake",
+   "when": 97.8,
+   "row": 3,
+   "role": "Thief who curses God",
+   "summary": "A thief from Pistoia, who is bitten by a snake and turns to ash and back. He ends by making an obscene gesture at God and the snakes tie him up.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Vanni_Fucci",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "cacus",
+   "name": "Cacus",
+   "greek": "",
+   "icon": "horse-head",
+   "when": 98.6,
+   "row": 6,
+   "role": "Centaur thief with a dragon",
+   "summary": "Covered with snakes and with a fire-breathing dragon on his back, he is the monster Hercules killed for stealing his cattle.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Cacus",
+   "tags": [
+    "monster"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "guido-montefeltro",
+   "name": "Guido da Montefeltro",
+   "greek": "",
+   "icon": "fire",
+   "when": 107.8,
+   "row": 2,
+   "role": "Counsellor in a flame",
+   "summary": "The only soul in Hell who speaks to Dante believing he can never go back and tell. He gave Boniface VIII bad advice and a devil won him from Saint Francis.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Guido_da_Montefeltro",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "mohammed",
+   "name": "Muhammad",
+   "greek": "",
+   "icon": "sunrise",
+   "when": 110.8,
+   "row": 1,
+   "role": "Placed among the schismatics",
+   "summary": "Dante shows him split from chin to belly and tells Dante to warn Fra Dolcino. Dante’s medieval view of Islam as a Christian schism is not a view held today.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Muhammad_in_the_Divine_Comedy",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "bertran",
+   "name": "Bertran de Born",
+   "greek": "",
+   "icon": "scroll-quill",
+   "when": 110.0,
+   "row": 5,
+   "role": "Troubadour who carries his head",
+   "summary": "Holding up his severed head like a lantern, he says that he set a young king against his father, and so he is split from his head.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Bertran_de_Born",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "geri-bello",
+   "name": "Geri del Bello",
+   "greek": "",
+   "icon": "daggers",
+   "when": 112.8,
+   "row": 0,
+   "role": "Dante’s unavenged kinsman",
+   "summary": "Virgil sees him pointing a finger at Dante, because his death has not been avenged by his family, Dante’s included.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Geri_del_Bello",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "capocchio",
+   "name": "Capocchio and Griffolino",
+   "greek": "",
+   "icon": "death-skull",
+   "when": 112.0,
+   "row": 4,
+   "role": "Alchemists",
+   "summary": "Two alchemists with scabs, one a friend of Dante who says that he copied nature well. The other was burned for a joke about flying.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Capocchio",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "gianni-schicchi",
+   "name": "Gianni Schicchi",
+   "greek": "",
+   "icon": "daggers",
+   "when": 116.8,
+   "row": 5,
+   "role": "Impersonator",
+   "summary": "A Florentine who impersonated a dead man to dictate his will, he runs in a frenzy and bites the alchemist Capocchio in the neck.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Gianni_Schicchi",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "myrrha",
+   "name": "Myrrha",
+   "greek": "",
+   "icon": "woman-elf-face",
+   "when": 114.0,
+   "row": 3,
+   "role": "Impersonator of her own kind",
+   "summary": "The mythical Myrrha disguised herself to lie with her father, and is named among the impersonators. Her story comes from Ovid.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Myrrha",
+   "tags": [
+    "hero",
+    "mortal"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "sinon",
+   "name": "Sinon",
+   "greek": "",
+   "icon": "trojan-horse",
+   "when": 116.0,
+   "row": 2,
+   "role": "The Greek liar at Troy",
+   "summary": "The Greek who persuaded the Trojans to take in the wooden horse. In a quarrel with Master Adam he trades punches and insults.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Sinon",
+   "tags": [
+    "hero",
+    "mortal"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "nimrod",
+   "name": "Nimrod",
+   "greek": "",
+   "icon": "cyclops",
+   "when": 121.0,
+   "row": 0,
+   "role": "Giant of the tower",
+   "summary": "He blows a horn and mumbles in a language no one understands. Virgil says that his own speech is as meaningless to others as theirs is to him.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Nimrod",
+   "tags": [
+    "monster"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "ephialtes",
+   "name": "Ephialtes and Briareus",
+   "greek": "",
+   "icon": "cyclops",
+   "when": 118.0,
+   "row": 1,
+   "role": "Giants in chains",
+   "summary": "The giant who challenged the gods is bound with chains. Briareus is a different, huge giant, whom Dante compares with Ephialtes.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ephialtes_and_Otus",
+   "tags": [
+    "monster"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "bocca",
+   "name": "Bocca degli Abati",
+   "greek": "",
+   "icon": "death-skull",
+   "when": 122.6,
+   "row": 6,
+   "role": "Traitor at Montaperti",
+   "summary": "Dante pulls his hair to make him speak, and he refuses to give his name. Another frozen soul names him.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Bocca_degli_Abati",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "mordred",
+   "name": "Mordred",
+   "greek": "",
+   "icon": "broadsword",
+   "when": 121.8,
+   "row": 3,
+   "role": "Traitor to King Arthur",
+   "summary": "Named in Caina as the man whose chest was pierced by Arthur’s lance, so that light passed through his shadow.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Mordred",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "ugolino-sons",
+   "name": "Count Ugolino’s sons",
+   "greek": "",
+   "icon": "death-skull",
+   "when": 127.8,
+   "row": 4,
+   "role": "Starved with their father",
+   "summary": "Ugolino says his sons and grandsons were locked up with him in the tower. They begged him to eat them, and died one by one.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Count_Ugolino",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "ruggieri",
+   "name": "Archbishop Ruggieri",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 123.8,
+   "row": 2,
+   "role": "The one Ugolino gnaws",
+   "summary": "Ugolino’s gnawing of his skull is the revenge for imprisoning him and his children in the Tower of Hunger.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ruggieri_degli_Ubaldini",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "fra-alberigo",
+   "name": "Fra Alberigo",
+   "greek": "",
+   "icon": "fire",
+   "when": 126.6,
+   "row": 1,
+   "role": "Friar of the bad fruit",
+   "summary": "He had his brother and his nephew killed at a banquet, at the signal ‘bring the fruit’. His soul fell to Hell while his body still lives on earth, occupied by a demon.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Alberigo_dei_Manfredi",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "judas",
+   "name": "Judas Iscariot",
+   "greek": "",
+   "icon": "daggers",
+   "when": 131.6,
+   "row": 6,
+   "role": "In Lucifer’s front mouth",
+   "summary": "The worst sinner of all hangs head first in the central mouth of Satan, with his back skinned by claws.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Judas_Iscariot",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "brutus",
+   "name": "Brutus and Cassius",
+   "greek": "",
+   "icon": "daggers",
+   "when": 130.8,
+   "row": 3,
+   "role": "Traitors to Caesar",
+   "summary": "In the other two mouths of Lucifer. Brutus hangs without a sound and Cassius is strong and silent.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Marcus_Junius_Brutus",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "piccarda",
+   "name": "Piccarda Donati",
+   "greek": "",
+   "icon": "woman-elf-face",
+   "when": 182.4,
+   "row": 6,
+   "role": "Nun in the Moon",
+   "summary": "Forese’s sister, taken from her convent by force. She explains that all the blessed are content with the place God gave them: ‘in His will is our peace’.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Piccarda_Donati",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "constance",
+   "name": "Empress Constance",
+   "greek": "",
+   "icon": "queen-crown",
+   "when": 181.6,
+   "row": 3,
+   "role": "Mother of Frederick II",
+   "summary": "Piccarda points her out beside her in the Moon. She too was taken from a convent and, in Dante’s telling, kept her love of God.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Constance,_Queen_of_Sicily",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "justinian",
+   "name": "Emperor Justinian",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 184.4,
+   "row": 5,
+   "role": "Lawgiver in Mercury",
+   "summary": "He tells the history of the Roman eagle from Aeneas to Charlemagne, and says he removed the useless laws from the code.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Justinian_I",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "romeo",
+   "name": "Romeo of Villeneuve",
+   "greek": "",
+   "icon": "hood",
+   "when": 183.6,
+   "row": 2,
+   "role": "Pilgrim minister",
+   "summary": "Justinian says that, though he served the count of Provence well, he was driven out by envy and left poor, a pilgrim begging for bread.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Romeo_of_Villeneuve",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "charles-martel",
+   "name": "Charles Martel of Anjou",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 185.6,
+   "row": 1,
+   "role": "Young prince in Venus",
+   "summary": "Dante’s friend who died young. He talks about how children turn out unlike their fathers, since nature follows heaven’s influence.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Charles_Martel_of_Anjou",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "cunizza",
+   "name": "Cunizza da Romano",
+   "greek": "",
+   "icon": "woman-elf-face",
+   "when": 188.4,
+   "row": 3,
+   "role": "Lady of many loves",
+   "summary": "The sister of Ezzelino, shown in Venus. She says without shame that she was overcome by this star’s light, and that she forgives herself.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Cunizza_da_Romano",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "folquet",
+   "name": "Folquet of Marseille",
+   "greek": "",
+   "icon": "scroll-quill",
+   "when": 186.4,
+   "row": 4,
+   "role": "Troubadour turned bishop",
+   "summary": "A troubadour who became a bishop, he says Dido and Hercules did not burn with love more than he did in his youth. He denounces the greed of the Church’s leaders.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Folquet_de_Marseille",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "rahab",
+   "name": "Rahab",
+   "greek": "",
+   "icon": "woman-elf-face",
+   "when": 187.6,
+   "row": 0,
+   "role": "The woman of Jericho",
+   "summary": "Folquet points her out as the brightest light in Venus. She helped Joshua at Jericho, and was the first soul Christ took from Hell.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Rahab",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "aquinas",
+   "name": "Thomas Aquinas",
+   "greek": "",
+   "icon": "open-book",
+   "when": 190.4,
+   "row": 2,
+   "role": "Theologian in the Sun",
+   "summary": "A Dominican who, in the circle of wise souls, praises Saint Francis, and then names the others in the circle with him: Albert, Solomon, Boethius and Siger.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Thomas_Aquinas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "albertus",
+   "name": "Albertus Magnus",
+   "greek": "",
+   "icon": "open-book",
+   "when": 192.4,
+   "row": 1,
+   "role": "Aquinas’s teacher",
+   "summary": "Aquinas names him as his brother and master, standing beside him in the first circle of the Sun.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Albertus_Magnus",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "solomon",
+   "name": "King Solomon",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 189.2,
+   "row": 6,
+   "role": "Wisest of kings",
+   "summary": "The brightest light in the circle. Aquinas says that his wisdom had no equal, and Solomon later explains how the saved bodies will shine after the resurrection.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Solomon",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "boethius",
+   "name": "Boethius",
+   "greek": "",
+   "icon": "open-book",
+   "when": 191.2,
+   "row": 5,
+   "role": "Last Roman philosopher",
+   "summary": "Aquinas points him out as the soul who shows the deceit of the world to anyone who listens well.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Boethius",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "siger",
+   "name": "Siger of Brabant",
+   "greek": "",
+   "icon": "open-book",
+   "when": 193.2,
+   "row": 4,
+   "role": "Philosopher of the Straw Street",
+   "summary": "Aquinas names him last in the circle. It is a surprise to see him here, since he taught ideas that Aquinas opposed in life.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Siger_of_Brabant",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "bonaventure",
+   "name": "Bonaventure",
+   "greek": "",
+   "icon": "open-book",
+   "when": 196.0,
+   "row": 6,
+   "role": "Franciscan theologian",
+   "summary": "Speaks in the second circle, and in return praises Saint Dominic, as Aquinas had praised Francis. Each faults his own order.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Bonaventure",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "francis",
+   "name": "Saint Francis",
+   "greek": "",
+   "icon": "sunbeams",
+   "when": 194.4,
+   "row": 0,
+   "role": "Poor man of Assisi",
+   "summary": "Aquinas tells his life: he married Lady Poverty, and was given the stigmata, as the sun of Assisi that lights the world.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Francis_of_Assisi",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "dominic",
+   "name": "Saint Dominic",
+   "greek": "",
+   "icon": "sunbeams",
+   "when": 195.2,
+   "row": 3,
+   "role": "Founder of the Dominicans",
+   "summary": "Bonaventure calls him a farmer of Christ’s garden, sent to fight heresy and care for the vineyard.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Saint_Dominic",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "charlemagne",
+   "name": "Charlemagne",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 202.2,
+   "row": 1,
+   "role": "Fighter for the faith",
+   "summary": "In the cross of Mars, with Roland and Godfrey of Bouillon, Joshua and Judas Maccabeus. All of them fought for the faith.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Charlemagne",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "roland",
+   "name": "Roland",
+   "greek": "",
+   "icon": "broadsword",
+   "when": 201.4,
+   "row": 5,
+   "role": "Paladin of Charlemagne",
+   "summary": "Cacciaguida shows him among the lights of the cross of Mars, with Charlemagne.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Roland",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "eagle",
+   "name": "The Eagle of Justice",
+   "greek": "",
+   "icon": "eagle-emblem",
+   "when": 203.4,
+   "row": 4,
+   "role": "Speaks with one voice",
+   "summary": "Made of the many just rulers’ souls, it speaks as ‘I’ and says that no one without faith in Christ can be saved, but the justice of God is deeper than people can see.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Paradiso_(Dante)",
+   "tags": [
+    "historical"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "david",
+   "name": "King David",
+   "greek": "",
+   "icon": "harp",
+   "when": 205.4,
+   "row": 3,
+   "role": "Singer, in the eye of the eagle",
+   "summary": "He is the pupil of the eagle’s eye. Next to him are Trajan, Hezekiah, Constantine, William II of Sicily and Ripheus.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/David",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "ripheus",
+   "name": "Ripheus",
+   "greek": "",
+   "icon": "sunbeams",
+   "when": 204.2,
+   "row": 0,
+   "role": "Trojan saved by his justice",
+   "summary": "Virgil calls him the most just of the Trojans. Dante is amazed to find a pagan in the eagle’s eye, saved by love of justice.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Rhipeus",
+   "tags": [
+    "hero",
+    "mortal"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "peter-damian",
+   "name": "Peter Damian",
+   "greek": "",
+   "icon": "sunbeams",
+   "when": 206.2,
+   "row": 6,
+   "role": "Hermit in Saturn",
+   "summary": "On the golden ladder of Saturn, he tells how he lived in a small monastery on olive oil and fasts, and then criticizes the rich prelates of the Church.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Peter_Damian",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "benedict",
+   "name": "Saint Benedict",
+   "greek": "",
+   "icon": "sunbeams",
+   "when": 207.4,
+   "row": 2,
+   "role": "Founder of Western monasticism",
+   "summary": "He tells how he founded Monte Cassino and laments how his order has become lazy and rich.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Benedict_of_Nursia",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "peter-ap",
+   "name": "Saint Peter",
+   "greek": "",
+   "icon": "sunbeams",
+   "when": 209.4,
+   "row": 1,
+   "role": "Examiner of faith",
+   "summary": "He asks Dante what faith is, then circles him three times in blessing. Later, his anger at the worldly popes turns him red.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Saint_Peter",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "james",
+   "name": "Saint James",
+   "greek": "",
+   "icon": "sunbeams",
+   "when": 210.2,
+   "row": 4,
+   "role": "Examiner of hope",
+   "summary": "He asks Dante what hope is, and where it comes from. Dante’s answers please him.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/James,_son_of_Zebedee",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "john-ap",
+   "name": "Saint John",
+   "greek": "",
+   "icon": "sunbeams",
+   "when": 211.4,
+   "row": 0,
+   "role": "Examiner of love",
+   "summary": "Dante is blinded by his light, and John then examines him on love. He also denies the story that his body was taken up.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/John_the_Apostle",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "adam",
+   "name": "Adam",
+   "greek": "",
+   "icon": "sunbeams",
+   "when": 212.2,
+   "row": 3,
+   "role": "The first father",
+   "summary": "He answers four questions before Dante asks them, including what the original sin was and what language he spoke. It was not the apple, but crossing the limit.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Adam",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "gabriel",
+   "name": "The angel Gabriel",
+   "greek": "",
+   "icon": "winged-scepter",
+   "when": 208.2,
+   "row": 5,
+   "role": "Crowns Mary with a circle",
+   "summary": "In the form of a torch, he circles Mary and sings, and the other blessed spirits answer ‘Regina caeli’.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Gabriel",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "bernard-hold",
+   "name": "Saint Anne and Saint John the Baptist",
+   "greek": "",
+   "icon": "sunbeams",
+   "when": 215.4,
+   "row": 2,
+   "role": "Near the Rose",
+   "summary": "Bernard points out Anne opposite Peter and John the Baptist opposite Adam, in the great white rose of the Empyrean.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Saint_Anne",
+   "tags": [
+    "saint"
+   ],
+   "thread": "dante"
+  },
+  {
+   "id": "god",
+   "name": "The Light of God",
+   "greek": "",
+   "icon": "sun",
+   "when": 216.2,
+   "row": 5,
+   "role": "The last vision",
+   "summary": "In the last canto Dante sees three circles of one substance, and the turning of the human image in them, until his desire is moved by the love that moves the sun and the other stars.",
+   "ancient": "Dante, Divine Comedy",
+   "wikipedia": "https://en.wikipedia.org/wiki/Paradiso_(Dante)",
+   "tags": [
+    "deity"
+   ],
+   "thread": "dante"
+  }
+ ],
+ "nodes": {
+  "muses": [
+   9.0,
+   5
+  ],
+  "calliope": [
+   135.0,
+   6
+  ],
+  "apollo": [
+   180.0,
+   5
+  ],
+  "orpheus": [
+   24.8,
+   4
+  ],
+  "aeneas": [
+   35.0,
+   6
+  ],
+  "helen": [
+   47.6,
+   0
+  ],
+  "achilles": [
+   44.0,
+   5
+  ],
+  "minos": [
+   48.4,
+   2
+  ],
+  "furies": [
+   57.6,
+   1
+  ],
+  "medusa": [
+   59.2,
+   5
+  ],
+  "minotaur": [
+   65.4,
+   0
+  ],
+  "theseus": [
+   69.0,
+   4
+  ],
+  "tiresias": [
+   93.0,
+   3
+  ],
+  "odysseus": [
+   103.8,
+   2
+  ],
+  "diomedes": [
+   106.6,
+   5
+  ],
+  "jason": [
+   83.6,
+   6
+  ],
+  "medea": [
+   85.6,
+   5
+  ],
+  "heracles": [
+   100.6,
+   5
+  ],
+  "hecuba": [
+   114.8,
+   6
+  ],
+  "cadmus": [
+   99.8,
+   2
+  ],
+  "electra": [
+   30.2,
+   3
+  ],
+  "penthesilea": [
+   35.8,
+   4
+  ],
+  "circe": [
+   105.8,
+   3
+  ],
+  "polynices": [
+   101.8,
+   1
+  ],
+  "eteocles": [
+   104.6,
+   0
+  ],
+  "cronus": [
+   76.0,
+   1
+  ],
+  "rhea": [
+   74.0,
+   2
+  ],
+  "phaethon": [
+   81.0,
+   3
+  ],
+  "niobe": [
+   153.0,
+   6
+  ],
+  "arachne": [
+   154.2,
+   2
+  ],
+  "ganymede": [
+   148.2,
+   5
+  ],
+  "tithonus": [
+   146.2,
+   6
+  ],
+  "midas": [
+   161.0,
+   2
+  ],
+  "antigone": [
+   163.0,
+   1
+  ],
+  "meleager": [
+   166.6,
+   6
+  ],
+  "pasiphae": [
+   169.8,
+   1
+  ],
+  "marsyas": [
+   176.6,
+   5
+  ],
+  "glaucus": [
+   177.4,
+   1
+  ],
+  "hector": [
+   31.0,
+   6
+  ]
+ },
+ "connections": [
+  {
+   "from": "virgil",
+   "to": "dante",
+   "type": "help",
+   "label": "guides",
+   "text": "Virgil leads Dante through Hell and most of Purgatory."
+  },
+  {
+   "from": "beatrice",
+   "to": "virgil",
+   "type": "help",
+   "label": "sends",
+   "text": "From Heaven, Beatrice asks Virgil to rescue the lost Dante."
+  },
+  {
+   "from": "dante",
+   "to": "beatrice",
+   "type": "love",
+   "label": "loves",
+   "text": "Dante's love for Beatrice drives the whole poem."
+  },
+  {
+   "from": "dido",
+   "to": "aeneas",
+   "type": "love",
+   "label": "loves",
+   "text": "Dido loved Aeneas and killed herself when he left Carthage."
+  },
+  {
+   "from": "phlegyas",
+   "to": "apollo",
+   "type": "conflict",
+   "label": "burned the temple of",
+   "text": "In Greek myth, Phlegyas burned Apollo's temple at Delphi."
+  },
+  {
+   "from": "theseus",
+   "to": "minotaur",
+   "type": "conflict",
+   "label": "killed",
+   "text": "In Greek myth, Theseus killed the Minotaur in the labyrinth of Crete."
+  },
+  {
+   "from": "cacciaguida",
+   "to": "dante",
+   "type": "kin",
+   "label": "ancestor of",
+   "text": "Cacciaguida foretells Dante's exile and urges him to speak the truth."
+  },
+  {
+   "from": "paolo",
+   "to": "francesca",
+   "type": "love",
+   "label": "lovers",
+   "text": "Paolo and Francesca died together, and they stay together in the storm of the lustful."
+  },
+  {
+   "from": "lucia",
+   "to": "beatrice",
+   "type": "help",
+   "label": "sends",
+   "text": "Lucy goes to Beatrice with Mary’s message, and Beatrice goes to Virgil."
+  },
+  {
+   "from": "mary",
+   "to": "lucia",
+   "type": "help",
+   "label": "asks",
+   "text": "Mary sees Dante lost and asks Lucy to help him."
+  },
+  {
+   "from": "cato",
+   "to": "marcia",
+   "type": "love",
+   "label": "husband of",
+   "text": "Cato says Marcia asked him to take her back, and he would have wished to say yes while he lived."
+  },
+  {
+   "from": "manto",
+   "to": "tiresias",
+   "type": "parent",
+   "label": "daughter of",
+   "text": "Manto is the daughter of the seer Tiresias, and she is now placed in the ditch of diviners."
+  },
+  {
+   "from": "ugolino",
+   "to": "ruggieri",
+   "type": "conflict",
+   "label": "gnaws",
+   "text": "Ugolino gnaws the skull of the archbishop who locked him and his sons in the tower to die."
+  },
+  {
+   "from": "ugolino",
+   "to": "ugolino-sons",
+   "type": "parent",
+   "label": "father of",
+   "text": "Ugolino watched his sons die of hunger one after another."
+  },
+  {
+   "from": "cacus",
+   "to": "heracles",
+   "type": "conflict",
+   "label": "killed by",
+   "text": "Heracles killed Cacus for stealing his cattle."
+  },
+  {
+   "from": "nessus",
+   "to": "heracles",
+   "type": "conflict",
+   "label": "killed by",
+   "text": "Heracles killed Nessus with an arrow after he tried to carry off Deianira."
+  },
+  {
+   "from": "jason",
+   "to": "medea",
+   "type": "love",
+   "label": "abandoned",
+   "text": "Jason left Medea after winning the Golden Fleece."
+  },
+  {
+   "from": "piccarda",
+   "to": "forese",
+   "type": "kin",
+   "label": "brother",
+   "text": "Forese says that Piccarda, his sister, is already crowned in Heaven."
+  },
+  {
+   "from": "eteocles",
+   "to": "polynices",
+   "type": "conflict",
+   "label": "brother",
+   "text": "Eteocles and Polynices killed each other at Thebes."
+  },
+  {
+   "from": "rhea",
+   "to": "cronus",
+   "type": "kin",
+   "label": "spouse",
+   "text": "Rhea is the wife of Cronus (Saturn)."
+  },
+  {
+   "from": "marsyas",
+   "to": "apollo",
+   "type": "conflict",
+   "label": "flayed by",
+   "text": "Apollo flayed Marsyas after the music contest."
+  }
+ ],
+ "hub": "dante",
+ "scale": 1.3,
+ "palette": {
+  "light": {
+   "ground": "#ece8ee",
+   "panel": "#f8f5f9",
+   "ink": "#1b1520",
+   "soft": "#5d5363",
+   "line": "#cfc5d3",
+   "clay": "#8f1d2c",
+   "sea": "#3d5a8a",
+   "land": "#6b2a35",
+   "seabg": "#1a1220"
+  },
+  "dark": {
+   "ground": "#120d14",
+   "panel": "#1c1520",
+   "ink": "#efe6ee",
+   "soft": "#b09fb3",
+   "line": "#3a2d40",
+   "clay": "#e0566b",
+   "sea": "#7fa0d6",
+   "land": "#8a3a48",
+   "seabg": "#120d14"
+  }
+ },
+ "atlas": "atlas-dante",
+ "story": "divine-comedy",
+ "notes": {
+  "minos": {
+   "role": "Judge of the damned",
+   "text": "At the entrance to the second circle Minos stands as a snarling judge. Each sinner confesses, and he coils his tail around himself as many times as the circle he assigns. Dante keeps the name of the just king of Crete but turns him into a monster."
+  },
+  "furies": {
+   "role": "Guardians of the city of Dis",
+   "text": "Three Furies stand on the tower above the walls of Dis, stained with blood and crowned with snakes. They call for Medusa to turn Dante to stone, and an angel has to open the gate."
+  },
+  "medusa": {
+   "role": "The threat of stone",
+   "text": "The Furies call on Medusa to petrify Dante. Virgil makes him turn away and covers his eyes. Dante tells the reader that a hidden meaning lies behind this strange verse."
+  },
+  "minotaur": {
+   "role": "Guardian of the violent",
+   "text": "At the edge of the seventh circle the Minotaur bites himself in rage. Virgil taunts him by naming Theseus, who killed him, and the beast thrashes so that the poets can slip past."
+  },
+  "theseus": {
+   "role": "Named by Virgil",
+   "text": "Theseus never appears. Virgil names him to the Minotaur as the duke of Athens who killed it."
+  },
+  "tiresias": {
+   "role": "Fortune-teller with a twisted neck",
+   "text": "Among the diviners in the eighth circle, Tiresias walks with his head turned backwards, because he tried to see too far ahead. Dante recalls how he once struck two snakes and changed sex."
+  },
+  "odysseus": {
+   "role": "Counsellor of fraud, voyager beyond the pillars",
+   "text": "Odysseus (Ulysses) burns with Diomedes in one flame in the eighth circle. He tells his own end, which Homer does not: he sailed west past Gibraltar, urging his old crew toward knowledge, and was drowned within sight of the mountain of Purgatory."
+  },
+  "diomedes": {
+   "role": "Shares Ulysses’s flame",
+   "text": "Diomedes burns in the same flame as Ulysses, punished together for the trick of the Trojan Horse, the theft of the Palladium and the plot that drew Achilles to Troy."
+  },
+  "achilles": {
+   "role": "Among the lustful",
+   "text": "Achilles is glimpsed in the second circle, swept along by the wind with other lovers, remembered as the hero who in the end fought because of love."
+  },
+  "helen": {
+   "role": "Among the lustful",
+   "text": "Helen is named in the second circle with Paris, Dido and Cleopatra, blown by the storm that stands for the passions that carried them off."
+  },
+  "aeneas": {
+   "role": "Virgil’s hero, and Rome’s forefather",
+   "text": "Dante quotes Aeneas’s journey to the underworld as the reason he may go too, since Aeneas was chosen to be the father of Rome and so of the Empire and the Church. Dante is no Aeneas or Paul, he says, and fears to go."
+  },
+  "orpheus": {
+   "role": "Poet in Limbo",
+   "text": "Orpheus is named among the virtuous pagans in Limbo, in the company of Linus and Cicero, who lived without baptism and without punishment, only without hope."
+  },
+  "apollo": {
+   "role": "Invoked at the start of Paradise",
+   "text": "Before the last canticle Dante calls on Apollo for the strength to finish, asking to be made a vessel of his power, and hoping to be crowned with laurel."
+  },
+  "calliope": {
+   "role": "Invoked at the start of Purgatory",
+   "text": "As he leaves Hell, Dante asks Calliope to lift the poem from the dead, and recalls how she once silenced the Pierides, who dared to rival the Muses."
+  },
+  "muses": {
+   "role": "Invoked in the first canticle",
+   "text": "Dante calls on the Muses, on high genius and on memory at the beginning of the Inferno, to help him tell what he saw."
+  },
+  "jason": {
+   "role": "Seducer in the second ditch",
+   "text": "In Hell he walks with the seducers, having left Hypsipyle and Medea. In Paradise Dante compares his own wonder to the Argonauts’ at seeing Jason plough."
+  },
+  "medea": {
+   "role": "Wronged by Jason",
+   "text": "Dante says that Jason’s deed against her is also punished in the ditch of the seducers."
+  },
+  "heracles": {
+   "role": "Killer of Cacus and Nessus",
+   "text": "In Hell he is named as the one who beat Cacus with his club, and who killed the centaur Nessus."
+  },
+  "hecuba": {
+   "role": "Mad queen of Troy",
+   "text": "Dante compares the rage of the falsifiers to her madness, when she saw her daughter and son dead and barked like a dog."
+  },
+  "cadmus": {
+   "role": "Changes to a snake",
+   "text": "In the ditch of the thieves, Dante says that Ovid told of Cadmus becoming a snake, but his own scene of changing shapes is even stranger."
+  },
+  "electra": {
+   "role": "Mother of Dardanus in the castle",
+   "text": "Dante sees her in the castle of Limbo, among many companions, with Hector and Aeneas."
+  },
+  "penthesilea": {
+   "role": "Amazon queen in Limbo",
+   "text": "She stands with Camilla in the noble castle, seen by Dante on the other side of the green meadow."
+  },
+  "circe": {
+   "role": "Enchantress who held Ulysses",
+   "text": "In Ulysses’ story, he says that he stayed with Circe more than a year before he set out again."
+  },
+  "polynices": {
+   "role": "Brother whose pyre split",
+   "text": "Dante compares the double flame of Ulysses and Diomedes to the pyre of Eteocles and Polynices, which split in two."
+  },
+  "eteocles": {
+   "role": "Brother whose pyre split",
+   "text": "In the story, the flames of the two brothers who killed each other refused to burn together."
+  },
+  "cronus": {
+   "role": "King under whom the world was pure",
+   "text": "The Old Man of Crete stands under Mount Ida, where Rhea once chose a cradle for her son, in the time of Saturn’s golden age."
+  },
+  "rhea": {
+   "role": "Mother who hid her son",
+   "text": "Virgil says that the old man is a statue under Mount Ida, where she hid her child from his father."
+  },
+  "phaethon": {
+   "role": "Boy who lost the sun’s chariot",
+   "text": "When Geryon drops them into the abyss, Dante is more afraid than Phaethon was when he lost the reins of the Sun."
+  },
+  "niobe": {
+   "role": "Example of pride",
+   "text": "Among the carved examples of pride on the pavement of the first terrace, she is shown with her children dead around her."
+  },
+  "arachne": {
+   "role": "Example of pride",
+   "text": "The carving shows her half-turned into a spider, sad over the work she lost to Athena."
+  },
+  "ganymede": {
+   "role": "Taken by the eagle",
+   "text": "Before the dream of the eagle, Dante remembers Ganymede carried to the gods, and thinks he is similarly taken up to the gate."
+  },
+  "tithonus": {
+   "role": "Aurora’s old lover",
+   "text": "The canto begins with the dawn of Tithonus’s lover, bright and white on the eastern horizon, before Dante falls asleep."
+  },
+  "midas": {
+   "role": "Greed’s example",
+   "text": "On the terrace of avarice, a soul recalls the greed of Midas, whose request brought him only misery and laughter."
+  },
+  "antigone": {
+   "role": "Named by Statius",
+   "text": "Virgil lists Antigone with Ismene and others among the women in Limbo, as Statius’s people."
+  },
+  "meleager": {
+   "role": "His life tied to a log",
+   "text": "Virgil explains how the body wastes by using Meleager, who died as the log in the fire burned up."
+  },
+  "pasiphae": {
+   "role": "The cow of Crete",
+   "text": "The lustful on the last terrace shout the names of Sodom and of Pasiphaë, who hid in the wooden cow."
+  },
+  "marsyas": {
+   "role": "Flayed by Apollo",
+   "text": "At the start of Paradise, Dante asks Apollo to enter his breast as he did when he drew Marsyas from his skin."
+  },
+  "glaucus": {
+   "role": "Fisherman who became a god",
+   "text": "Looking at Beatrice looking at the sun, Dante feels changed beyond human words, like Glaucus when he tasted the herb."
+  },
+  "hector": {
+   "role": "Trojan prince in the castle",
+   "text": "Dante sees him with Electra and Aeneas among the great spirits of Troy and Rome in the noble castle."
+  }
+ }
+}

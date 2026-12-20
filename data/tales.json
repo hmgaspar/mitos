@@ -1,0 +1,343 @@
+[
+ {
+  "title": "The birth of the gods",
+  "who": [
+   "chaos",
+   "gaia",
+   "uranus",
+   "cronus",
+   "rhea"
+  ]
+ },
+ {
+  "title": "The fall of Uranus",
+  "who": [
+   "uranus",
+   "gaia",
+   "cronus",
+   "aphrodite"
+  ]
+ },
+ {
+  "title": "The swallowed children",
+  "who": [
+   "cronus",
+   "rhea",
+   "zeus",
+   "hera",
+   "poseidon",
+   "hades",
+   "demeter"
+  ]
+ },
+ {
+  "title": "The war with the Titans",
+  "who": [
+   "zeus",
+   "cronus",
+   "poseidon",
+   "hades"
+  ]
+ },
+ {
+  "title": "The birth of Athena",
+  "who": [
+   "zeus",
+   "athena"
+  ]
+ },
+ {
+  "title": "Prometheus steals fire",
+  "who": [
+   "prometheus",
+   "zeus"
+  ]
+ },
+ {
+  "title": "Europa and the bull",
+  "who": [
+   "europa",
+   "zeus"
+  ]
+ },
+ {
+  "title": "The founding of Thebes",
+  "who": [
+   "cadmus",
+   "europa"
+  ]
+ },
+ {
+  "title": "Semele and the birth of Dionysus",
+  "who": [
+   "semele",
+   "zeus",
+   "dionysus",
+   "hera",
+   "cadmus"
+  ]
+ },
+ {
+  "title": "Apollo wins Delphi",
+  "who": [
+   "apollo"
+  ]
+ },
+ {
+  "title": "Hermes steals Apollo's cattle",
+  "who": [
+   "hermes",
+   "apollo"
+  ]
+ },
+ {
+  "title": "Artemis and Actaeon",
+  "who": [
+   "artemis"
+  ]
+ },
+ {
+  "title": "The birth of the Minotaur",
+  "who": [
+   "poseidon",
+   "pasiphae",
+   "minos",
+   "daedalus",
+   "minotaur"
+  ]
+ },
+ {
+  "title": "Ariadne on Naxos",
+  "who": [
+   "ariadne",
+   "dionysus",
+   "theseus"
+  ]
+ },
+ {
+  "title": "Heracles frees Prometheus",
+  "who": [
+   "heracles",
+   "prometheus"
+  ]
+ },
+ {
+  "title": "Oedipus and the Sphinx",
+  "who": [
+   "oedipus"
+  ]
+ },
+ {
+  "title": "Antigone buries her brother",
+  "who": [
+   "antigone",
+   "oedipus"
+  ]
+ },
+ {
+  "title": "Leda and the swan",
+  "who": [
+   "leda",
+   "zeus",
+   "helen"
+  ]
+ },
+ {
+  "title": "The judgement of Paris",
+  "who": [
+   "eris",
+   "paris",
+   "aphrodite",
+   "hera",
+   "athena",
+   "zeus"
+  ]
+ },
+ {
+  "title": "The sacrifice at Aulis",
+  "who": [
+   "agamemnon",
+   "iphigenia",
+   "artemis",
+   "clytemnestra"
+  ]
+ },
+ {
+  "title": "The armour of Achilles",
+  "who": [
+   "hephaestus",
+   "thetis",
+   "achilles"
+  ]
+ },
+ {
+  "title": "The ransom of Hector",
+  "who": [
+   "priam",
+   "achilles",
+   "hector",
+   "hermes"
+  ]
+ },
+ {
+  "title": "The wooden horse",
+  "who": [
+   "odysseus",
+   "priam",
+   "cassandra"
+  ]
+ },
+ {
+  "title": "The murder of Agamemnon",
+  "who": [
+   "agamemnon",
+   "clytemnestra",
+   "cassandra"
+  ]
+ },
+ {
+  "title": "The trial of Orestes",
+  "who": [
+   "orestes",
+   "athena",
+   "apollo",
+   "clytemnestra"
+  ]
+ },
+ {
+  "title": "The blinding of the Cyclops",
+  "who": [
+   "odysseus",
+   "polyphemus",
+   "poseidon"
+  ]
+ },
+ {
+  "title": "Circe's island",
+  "who": [
+   "circe",
+   "odysseus",
+   "hermes"
+  ]
+ },
+ {
+  "title": "The song of the Sirens",
+  "who": [
+   "sirens",
+   "odysseus"
+  ]
+ },
+ {
+  "title": "Penelope's weaving",
+  "who": [
+   "penelope",
+   "antinous",
+   "odysseus"
+  ]
+ },
+ {
+  "title": "The death of Hyacinthus",
+  "who": [
+   "hyacinthus",
+   "apollo",
+   "zephyrus",
+   "clio"
+  ]
+ },
+ {
+  "title": "Zeus and Ganymede",
+  "who": [
+   "ganymede",
+   "zeus"
+  ]
+ },
+ {
+  "title": "Selene and Endymion",
+  "who": [
+   "selene",
+   "endymion"
+  ]
+ },
+ {
+  "title": "Aphrodite and Adonis",
+  "who": [
+   "adonis",
+   "aphrodite",
+   "persephone"
+  ]
+ },
+ {
+  "title": "Eos and Tithonus",
+  "who": [
+   "eos",
+   "tithonus",
+   "helios"
+  ]
+ },
+ {
+  "title": "Pan and Syrinx",
+  "who": [
+   "pan",
+   "syrinx",
+   "artemis"
+  ]
+ },
+ {
+  "title": "Marsyas and Apollo",
+  "who": [
+   "marsyas",
+   "apollo",
+   "athena"
+  ]
+ },
+ {
+  "title": "Midas and Silenus",
+  "who": [
+   "silenus",
+   "midas",
+   "dionysus"
+  ]
+ },
+ {
+  "title": "The Calydonian boar hunt",
+  "who": [
+   "meleager",
+   "atalanta",
+   "artemis"
+  ]
+ },
+ {
+  "title": "Bellerophon and the Chimera",
+  "who": [
+   "bellerophon",
+   "chimera",
+   "pegasus"
+  ]
+ },
+ {
+  "title": "The voyage of the Argo",
+  "who": [
+   "argonauts",
+   "jason",
+   "heracles",
+   "orpheus",
+   "peleus"
+  ]
+ },
+ {
+  "title": "The belt of Hippolyta",
+  "who": [
+   "hippolyta",
+   "amazons",
+   "heracles"
+  ]
+ },
+ {
+  "title": "The Seven Against Thebes",
+  "who": [
+   "seven",
+   "polynices",
+   "eteocles"
+  ]
+ }
+]

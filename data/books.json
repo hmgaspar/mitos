@@ -1,0 +1,353 @@
+[
+ {
+  "id": "iliad",
+  "title": "Iliad",
+  "author": "Homer",
+  "date": "about 750 BC",
+  "icon": "bloody-sword",
+  "color": "#8a3b2c",
+  "kind": "epic",
+  "edition": "Samuel Butler's English prose translation",
+  "url": "https://classics.mit.edu/Homer/iliad.html",
+  "uses": [
+   "iliad",
+   "troy"
+  ],
+  "pt": [
+   [
+    "Odorico Mendes, 1874 (Wikisource)",
+    "https://pt.wikisource.org/wiki/Il%C3%ADada_(Odorico_Mendes)/I"
+   ]
+  ]
+ },
+ {
+  "id": "odyssey",
+  "title": "Odyssey",
+  "author": "Homer",
+  "date": "about 700 BC",
+  "icon": "sailboat",
+  "color": "#2f5d7c",
+  "kind": "epic",
+  "edition": "Samuel Butler's English prose translation",
+  "url": "https://classics.mit.edu/Homer/odyssey.html",
+  "uses": [
+   "odyssey"
+  ],
+  "pt": [
+   [
+    "Odorico Mendes, 1928 (Wikisource)",
+    "https://pt.wikisource.org/wiki/Odyss%C3%A9a_de_Homero"
+   ]
+  ]
+ },
+ {
+  "id": "theogony",
+  "title": "Theogony",
+  "author": "Hesiod",
+  "date": "about 700 BC",
+  "icon": "sun",
+  "color": "#6b5a2a",
+  "kind": "poem",
+  "edition": "Hugh Evelyn-White, 1914",
+  "url": "https://www.theoi.com/Text/HesiodTheogony.html",
+  "uses": [
+   "pandora",
+   "prometheus"
+  ]
+ },
+ {
+  "id": "works",
+  "title": "Works and Days, and the Homeric Hymns",
+  "author": "Hesiod and others",
+  "date": "700 to 500 BC",
+  "icon": "wheat",
+  "color": "#55703a",
+  "kind": "poem",
+  "edition": "Hugh Evelyn-White, 1914 (Gutenberg)",
+  "url": "https://www.gutenberg.org/ebooks/348",
+  "uses": [
+   "persephone",
+   "pandora"
+  ]
+ },
+ {
+  "id": "apollodorus",
+  "title": "Library and Epitome",
+  "author": "Apollodorus",
+  "date": "1st or 2nd century AD",
+  "icon": "scroll-unfurled",
+  "color": "#7a4a6b",
+  "kind": "handbook",
+  "edition": "Sir James Frazer, 1921",
+  "url": "https://www.theoi.com/Text/Apollodorus1.html",
+  "uses": [
+   "heracles",
+   "theseus",
+   "jason"
+  ]
+ },
+ {
+  "id": "argonautica",
+  "title": "Argonautica",
+  "author": "Apollonius of Rhodes",
+  "date": "3rd century BC",
+  "icon": "galley",
+  "color": "#2f6b6b",
+  "kind": "epic",
+  "edition": "R. C. Seaton, 1912 (Gutenberg)",
+  "url": "https://www.gutenberg.org/ebooks/830",
+  "uses": [
+   "jason"
+  ]
+ },
+ {
+  "id": "metamorphoses",
+  "title": "Metamorphoses",
+  "author": "Ovid",
+  "date": "AD 8",
+  "icon": "yarn",
+  "color": "#9a5a2a",
+  "kind": "epic",
+  "edition": "Garth, Dryden and others, 1717",
+  "url": "https://classics.mit.edu/Ovid/metam.1.first.html",
+  "uses": [
+   "echo-narcissus",
+   "apollo-daphne",
+   "arachne",
+   "midas",
+   "pygmalion",
+   "orpheus",
+   "perseus",
+   "pyramus-thisbe",
+   "phaethon",
+   "actaeon",
+   "niobe",
+   "philemon-baucis",
+   "deucalion-pyrrha"
+  ]
+ },
+ {
+  "id": "lusiadas",
+  "title": "Os Lusíadas",
+  "author": "Luís de Camões",
+  "date": "1572",
+  "icon": "galley",
+  "color": "#2a6a8a",
+  "kind": "epic",
+  "edition": "Original text in Portuguese",
+  "url": "https://www.gutenberg.org/ebooks/3333",
+  "pt": [
+   [
+    "Project Gutenberg",
+    "https://www.gutenberg.org/ebooks/3333"
+   ],
+   [
+    "Wikisource",
+    "https://pt.wikisource.org/wiki/Os_Lus%C3%ADadas"
+   ]
+  ],
+  "uses": [
+   "lusiadas"
+  ],
+  "chars": [
+   "zeus",
+   "dionysus",
+   "aphrodite",
+   "ares",
+   "poseidon",
+   "thetis",
+   "adamastor",
+   "luso",
+   "vasco",
+   "camoes",
+   "ines",
+   "restelo"
+  ],
+  "note": "In Camões' epic about the Portuguese voyage to India, the Greek gods appear under their Roman names. In Canto I they meet in council: Jupiter (Zeus) presides, Bacchus (Dionysus) opposes the Portuguese, and Venus (Aphrodite) and Mars (Ares) defend them. Bacchus later seeks help from Neptune (Poseidon) under the sea. In Canto V the giant Adamastor, who loved the sea nymph Thetis, appears as a storm at the Cape. In Canto IX Venus rewards the sailors with an island of love, where Thetis herself welcomes Vasco da Gama.",
+  "thread": "lusiadas"
+ },
+ {
+  "id": "aeneid",
+  "title": "Aeneid",
+  "author": "Virgil",
+  "date": "19 BC",
+  "icon": "galley",
+  "color": "#4a4a7a",
+  "kind": "epic",
+  "edition": "John Dryden, 1697",
+  "url": "https://classics.mit.edu/Virgil/aeneid.html",
+  "uses": [
+   "troy"
+  ]
+ },
+ {
+  "id": "oresteia",
+  "title": "Oresteia",
+  "author": "Aeschylus",
+  "date": "458 BC",
+  "icon": "hooded-figure",
+  "color": "#7a2f3a",
+  "kind": "play",
+  "edition": "E. D. A. Morshead",
+  "url": "https://classics.mit.edu/Aeschylus/agamemnon.html",
+  "uses": [
+   "oresteia"
+  ]
+ },
+ {
+  "id": "prometheus-bound",
+  "title": "Prometheus Bound",
+  "author": "Aeschylus",
+  "date": "5th century BC",
+  "icon": "anvil",
+  "color": "#3a5a7a",
+  "kind": "play",
+  "edition": "G. M. Cookson",
+  "url": "https://classics.mit.edu/Aeschylus/prometheus.html",
+  "uses": [
+   "prometheus-bound"
+  ]
+ },
+ {
+  "id": "theban",
+  "title": "The Theban plays",
+  "author": "Sophocles",
+  "date": "about 441 to 401 BC",
+  "icon": "crown",
+  "color": "#6a5a3a",
+  "kind": "play",
+  "edition": "F. Storr",
+  "url": "https://classics.mit.edu/Sophocles/oedipus.html",
+  "uses": [
+   "oedipus-king",
+   "oedipus-colonus",
+   "antigone"
+  ]
+ },
+ {
+  "id": "euripides",
+  "title": "Medea, Hippolytus, Bacchae, Trojan Women",
+  "author": "Euripides",
+  "date": "431 to 405 BC",
+  "icon": "greek-temple",
+  "color": "#5a3a6a",
+  "kind": "play",
+  "edition": "E. P. Coleridge and others",
+  "url": "https://classics.mit.edu/Euripides/medea.html",
+  "uses": [
+   "medea",
+   "hippolytus",
+   "bacchae",
+   "trojan-women"
+  ]
+ },
+ {
+  "id": "plutarch",
+  "title": "Life of Theseus",
+  "author": "Plutarch",
+  "date": "about AD 100",
+  "icon": "maze",
+  "color": "#6a4a2a",
+  "kind": "life",
+  "edition": "John Dryden's version",
+  "url": "https://classics.mit.edu/Plutarch/theseus.html",
+  "uses": [
+   "theseus"
+  ]
+ },
+ {
+  "id": "apuleius",
+  "title": "The Golden Ass",
+  "author": "Apuleius",
+  "date": "about AD 170",
+  "icon": "dove",
+  "color": "#3a6a4a",
+  "kind": "novel",
+  "edition": "William Adlington, 1566 (Gutenberg)",
+  "url": "https://www.gutenberg.org/ebooks/1666",
+  "uses": [
+   "eros-psyche"
+  ]
+ },
+ {
+  "id": "divine-comedy",
+  "title": "Divine Comedy",
+  "author": "Dante Alighieri",
+  "date": "c. 1320",
+  "icon": "open-book",
+  "color": "#7a2f2f",
+  "kind": "epic",
+  "edition": "Henry Wadsworth Longfellow, 1867",
+  "url": "https://www.gutenberg.org/ebooks/1004",
+  "pt": [
+   [
+    "Wikisource (Xavier Pinheiro, 1907)",
+    "https://pt.wikisource.org/wiki/A_Divina_Com%C3%A9dia"
+   ]
+  ],
+  "uses": [],
+  "thread": "dante",
+  "chars": [
+   "dante",
+   "virgil",
+   "beatrice",
+   "charon",
+   "minos",
+   "odysseus",
+   "homer",
+   "statius"
+  ],
+  "note": "Dante's journey through Hell, Purgatory and Heaven, guided first by the Roman poet Virgil and then by Beatrice. The poem is full of Greek and Roman figures: Charon, Minos and Cerberus guard the way into Hell, centaurs and giants keep watch lower down, and Odysseus tells the story of his last voyage. Its own cast of Italian figures has a separate timeline here, ordered by canto."
+ },
+ {
+  "id": "radivilias",
+  "title": "Radivilias",
+  "author": "Jonas Radvanas",
+  "date": "1592",
+  "icon": "crested-helmet",
+  "color": "#2f6b3a",
+  "kind": "epic",
+  "thread": "radivilias",
+  "edition": "Lithuanian translation by Sigitas Narbutas, 1997 (not public domain)",
+  "url": "https://archive.org/search?query=Radviliada+Narbutas",
+  "uses": [],
+  "chars": [
+   "radvanas",
+   "radvila",
+   "ivan",
+   "vytautas",
+   "gediminas",
+   "palemon",
+   "musaeus",
+   "aeneas"
+  ],
+  "note": "A Latin epic in four parts and about 3,300 lines, printed in Vilnius in 1592. It follows the life and victories of Mikalojus Radvila the Red against Muscovy and copies Virgil's Aeneid: a hero with a destiny, a prophecy, a vision of an ancestor, and a legend that gives the Lithuanian rulers a Roman origin. I found no free online text of the Latin original, so the link is a search for the modern Lithuanian translation, which is still in copyright."
+ },
+ {
+  "id": "percy-jackson",
+  "title": "Percy Jackson & the Olympians",
+  "author": "Rick Riordan",
+  "date": "2005–2009",
+  "icon": "lightning-arc",
+  "color": "#1f5f8b",
+  "kind": "modern retelling",
+  "edition": "In English, still in copyright",
+  "url": "https://en.wikipedia.org/wiki/Percy_Jackson_%26_the_Olympians",
+  "uses": [],
+  "chars": [
+   "medusa",
+   "minotaur",
+   "hades",
+   "persephone",
+   "polyphemus",
+   "circe",
+   "sirens",
+   "calypso",
+   "atlas",
+   "poseidon",
+   "athena",
+   "hermes"
+  ],
+  "note": "Modern novels that set the Greek gods in present-day America and make their children the heroes. Each book borrows its monsters and places from the old myths: Medusa in the first, Polyphemus, Circe and the Sirens in the second, Atlas in the fourth. This site does not retell the books, because they are in copyright. Instead, use them as a door: when a book meets a monster or a god, find the original story here."
+ }
+]

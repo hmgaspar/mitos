@@ -1,0 +1,2059 @@
+{
+ "id": "radivilias",
+ "title": "Radivilias",
+ "author": "Jonas Radvanas",
+ "date": "1592",
+ "icon": "crested-helmet",
+ "blurb": "A Latin epic from Vilnius that copies Virgil's Aeneid to praise a Lithuanian hetman. Roman legend, Greek prophecy and Lithuanian history sit together, ordered by the poem's story.",
+ "eras": [
+  {
+   "id": "rr",
+   "title": "Roman roots",
+   "from": 0.0,
+   "to": 5.4
+  },
+  {
+   "id": "rf",
+   "title": "Lithuania's rulers",
+   "from": 5.4,
+   "to": 36.4
+  },
+  {
+   "id": "rw",
+   "title": "The war with Muscovy",
+   "from": 36.4,
+   "to": 102.2
+  },
+  {
+   "id": "rp",
+   "title": "The poet",
+   "from": 102.2,
+   "to": 107.6
+  }
+ ],
+ "characters": [
+  {
+   "id": "palemon",
+   "name": "Palemon",
+   "greek": "",
+   "icon": "ship-bow",
+   "when": 0.8,
+   "row": 3,
+   "role": "Legendary Roman ancestor of the Lithuanian rulers",
+   "summary": "A Roman noble who, in a 16th-century legend, fled Rome and settled in Lithuania. The legend was meant to give the Lithuanian rulers an origin as old as Rome. Radvanas traces the dukes of Lithuania back to him.",
+   "ancient": "Radvanas, Radivilias; Lithuanian Chronicles",
+   "wikipedia": "https://en.wikipedia.org/wiki/Palemonids",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "gediminas",
+   "name": "Gediminas",
+   "greek": "",
+   "icon": "wolf-head",
+   "when": 20.4,
+   "row": 4,
+   "role": "Grand Duke and founder of Vilnius",
+   "summary": "Grand Duke of Lithuania in the 14th century. In the legend he dreams of an iron wolf howling on a hill and builds Vilnius where he dreamed it. Radvanas retells the legend.",
+   "ancient": "Radvanas, Radivilias",
+   "wikipedia": "https://en.wikipedia.org/wiki/Gediminas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "vytautas",
+   "name": "Vytautas",
+   "greek": "",
+   "icon": "crown",
+   "when": 32.6,
+   "row": 1,
+   "role": "Grand Duke Vytautas the Great",
+   "summary": "Ruler of Lithuania from 1392 to 1430 and the victor of Grunwald in 1410. In the poem his figure appears to Radvila before the battle of Ula and urges him on.",
+   "ancient": "Radvanas, Radivilias",
+   "wikipedia": "https://en.wikipedia.org/wiki/Vytautas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "musaeus",
+   "name": "Musaeus",
+   "greek": "Μουσαῖος",
+   "icon": "scroll-quill",
+   "when": 40.4,
+   "row": 5,
+   "role": "Poet and teacher of the young Radvila",
+   "summary": "A semi-legendary poet of Athens, linked to Orpheus. In Book 1 he teaches the young Radvila about God, virtue and glory; the reader climbs holy Helicon and goes down to the underworld with him.",
+   "ancient": "Radvanas, Radivilias",
+   "wikipedia": "https://en.wikipedia.org/wiki/Musaeus_of_Athens",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "radvila",
+   "name": "Radvila the Red",
+   "greek": "",
+   "icon": "crested-helmet",
+   "when": 37.6,
+   "row": 3,
+   "role": "Grand Hetman of Lithuania, the hero of the poem",
+   "summary": "Mikalojus Radvila the Red (1512–1584), Voivode of Vilnius and Grand Hetman of Lithuania. The poem follows his life and his victories against Muscovy in the Livonian War, and makes him a hero in the line of Aeneas.",
+   "ancient": "Radvanas, Radivilias",
+   "wikipedia": "https://en.wikipedia.org/wiki/Miko%C5%82aj_%22the_Red%22_Radziwi%C5%82%C5%82",
+   "tags": [
+    "historical",
+    "hero"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "ivan",
+   "name": "Ivan the Terrible",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 52.0,
+   "row": 1,
+   "role": "Tsar of Muscovy, the great enemy",
+   "summary": "Ivan IV, ruler of Muscovy. Radvanas paints him as Lithuania's greatest enemy, a cruel tyrant, and borrows his picture of him from a contemporary biography.",
+   "ancient": "Radvanas, Radivilias",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ivan_the_Terrible",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "radvanas",
+   "name": "Jonas Radvanas",
+   "greek": "",
+   "icon": "feather",
+   "when": 104.8,
+   "row": 3,
+   "role": "The poet",
+   "summary": "A Renaissance poet of Vilnius who wrote only in Latin. Very little is known about his life. His Radivilias was printed in Vilnius in 1592, and he disappears from the records that year.",
+   "intro": "He copies Virgil's habits on purpose: he asks the Muses for help and gives his hero a prophecy, as Aeneas gets one.",
+   "ancient": "Radvanas, Radivilias",
+   "wikipedia": "https://en.wikipedia.org/wiki/Jonas_Radvanas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "mindaugas",
+   "name": "Mindaugas",
+   "greek": "",
+   "icon": "crown",
+   "when": 15.0,
+   "role": "The only crowned king of Lithuania",
+   "summary": "Mindaugas was crowned king of Lithuania in 1253. In the poem he is one of the rulers shown on Radvila's shield, as part of the long line of Lithuanian rulers.",
+   "ancient": "Radvanas, Radivilias (the shield)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Mindaugas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias",
+   "row": 3
+  },
+  {
+   "id": "lizdeika",
+   "name": "Lizdeika",
+   "greek": "",
+   "icon": "all-seeing-eye",
+   "when": 24.6,
+   "role": "Seer who explains the dream of Gediminas",
+   "summary": "The pagan priest of the legend, who explains Gediminas's dream of the iron wolf. He tells the duke that a great city will rise on the hill, and Vilnius does.",
+   "ancient": "Radvanas, Radivilias (the shield)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Lizdeika",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias",
+   "row": 2
+  },
+  {
+   "id": "olga",
+   "name": "Olga",
+   "greek": "",
+   "icon": "queen-crown",
+   "when": 10.2,
+   "role": "Grand Duchess of Rus’",
+   "summary": "A ruler of Kyivan Rus’ in the 10th century. Her story belongs to the Rus’ history pictured among the scenes of Radvila's shield.",
+   "ancient": "Radvanas, Radivilias (the shield)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Olga_of_Kiev",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias",
+   "row": 3
+  },
+  {
+   "id": "grigalius",
+   "name": "Grigalius Chodkevičius",
+   "greek": "",
+   "icon": "spartan-helmet",
+   "when": 61.2,
+   "role": "Lithuanian commander at Ula",
+   "summary": "A great noble of the Grand Duchy and a field commander. The third book opens its list of Lithuanian warriors at Ula with the Chodkevičius family.",
+   "ancient": "Radvanas, Radivilias, book 3",
+   "wikipedia": "https://en.wikipedia.org/wiki/Hrehory_Chodkiewicz",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias",
+   "row": 3
+  },
+  {
+   "id": "jonas-chod",
+   "name": "Jonas Chodkevičius",
+   "greek": "",
+   "icon": "crested-helmet",
+   "when": 64.6,
+   "role": "Lithuanian commander at Ula",
+   "summary": "Named together with Grigalius among the Lithuanian leaders at Ula. His family later produced one of the Grand Duchy's greatest hetmans.",
+   "ancient": "Radvanas, Radivilias, book 3",
+   "wikipedia": "https://en.wikipedia.org/wiki/Jan_Hieronimowicz_Chodkiewicz",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias",
+   "row": 3
+  },
+  {
+   "id": "zenovicius",
+   "name": "Jurgis Zenovičius",
+   "greek": "",
+   "icon": "ancient-sword",
+   "when": 68.0,
+   "role": "Lithuanian noble at Ula",
+   "summary": "A nobleman of the Grand Duchy, listed among the Lithuanian leaders at the battle of Ula.",
+   "ancient": "Radvanas, Radivilias, book 3",
+   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ula",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias",
+   "row": 3
+  },
+  {
+   "id": "kmita",
+   "name": "Pilypas Kmita",
+   "greek": "",
+   "icon": "bordered-shield",
+   "when": 68.8,
+   "role": "Lithuanian noble at Ula",
+   "summary": "Filon Kmita, a noble from the east of the Grand Duchy, listed among the Lithuanian leaders at Ula.",
+   "ancient": "Radvanas, Radivilias, book 3",
+   "wikipedia": "https://en.wikipedia.org/wiki/Filon_Kmita",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias",
+   "row": 0
+  },
+  {
+   "id": "korsakas",
+   "name": "Barkulabas Korsakas",
+   "greek": "",
+   "icon": "spears",
+   "when": 72.2,
+   "role": "Lithuanian noble at Ula",
+   "summary": "A nobleman from Vitebsk lands, listed among the Lithuanian leaders at Ula.",
+   "ancient": "Radvanas, Radivilias, book 3",
+   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ula",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias",
+   "row": 1
+  },
+  {
+   "id": "suiskis",
+   "name": "Petras Šuiskis",
+   "greek": "",
+   "icon": "dripping-sword",
+   "when": 86.2,
+   "role": "Muscovite commander at Ula",
+   "summary": "In history, the commander of the Muscovite army at Ula, who died in the battle. The poem presents the most distinguished warriors on both sides.",
+   "ancient": "Radvanas, Radivilias, book 3",
+   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ula",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias",
+   "row": 5
+  },
+  {
+   "id": "libonus",
+   "name": "Publius Libo",
+   "greek": "",
+   "icon": "centurion-helmet",
+   "when": 4.2,
+   "row": 3,
+   "role": "Roman noble behind the name Palemon",
+   "summary": "A Roman who, in 16th-century writers, fled from Caesar. Radvanas and Stryjkowski treat him as the same man as Palemon.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Palemonids",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "kunas",
+   "name": "Kunas",
+   "greek": "",
+   "icon": "stone-tower",
+   "when": 5.0,
+   "row": 1,
+   "role": "Son of Palemon, founder of Kaunas",
+   "summary": "The middle son of the legendary Palemon, who in the legend founds Kaunas. He is the father of Kernius and Živibundas.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Kaunas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "romantas",
+   "name": "Romantas",
+   "greek": "",
+   "icon": "ancient-sword",
+   "when": 5.8,
+   "row": 5,
+   "role": "Legendary Lithuanian prince",
+   "summary": "A legendary prince, father of Narimantas, Daumantas and other lords. In the legend he rules from Navahrudak.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Lithuanian_mythology",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "narimantas",
+   "name": "Narimantas",
+   "greek": "",
+   "icon": "wolf-head",
+   "when": 7.0,
+   "row": 2,
+   "role": "Legendary Grand Duke",
+   "summary": "A legendary Grand Duke who moves the capital from Navahrudak to Kernavė. Stryjkowski gives him the Vytis, the mounted knight, as his arms.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Vytis",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "mingaila",
+   "name": "Mingaila",
+   "greek": "",
+   "icon": "medieval-gate",
+   "when": 7.8,
+   "row": 4,
+   "role": "Legendary prince of Navahrudak",
+   "summary": "A legendary prince of Navahrudak, the first Lithuanian ruler to take Polotsk. He is the father of Skirmantas.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Navahrudak",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "skirmantas",
+   "name": "Skirmantas",
+   "greek": "",
+   "icon": "crossed-swords",
+   "when": 8.6,
+   "row": 0,
+   "role": "Legendary prince, victor over the Tatars",
+   "summary": "Son of Mingaila. Stryjkowski tells how he and his allies beat the army of the Tatar khan Balaklajus.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Lithuanian_mythology",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "balaklajus",
+   "name": "Balaklajus",
+   "greek": "",
+   "icon": "horse-head",
+   "when": 9.4,
+   "row": 6,
+   "role": "Legendary Tatar khan",
+   "summary": "A khan of the Tatars beyond the Volga, known only from Lithuanian chronicles. In 1221 his army is beaten near Kaidanovo.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Golden_Horde",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "sviatoslavas",
+   "name": "Sviatoslav",
+   "greek": "",
+   "icon": "spears",
+   "when": 11.0,
+   "row": 1,
+   "role": "Grand Prince of Kyiv",
+   "summary": "Son of Olga, who spends his life on campaigns. On the way home he is killed in a Pecheneg ambush.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Sviatoslav_I_of_Kiev",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "kuretas",
+   "name": "Kuret",
+   "greek": "",
+   "icon": "daggers",
+   "when": 11.8,
+   "row": 5,
+   "role": "Pecheneg chief",
+   "summary": "A Pecheneg leader who, in the legend, kills the prince Sviatoslav as he returns to Kyiv from Byzantium.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Pechenegs",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "monomachas",
+   "name": "Vladimir Monomakh",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 13.0,
+   "row": 2,
+   "role": "Grand Prince of Kyiv",
+   "summary": "Grand Prince of Kyiv (1113–1125) who joined most Eastern Slav lands. A gifted writer as well as a ruler.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Vladimir_II_Monomakh",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "daumantas",
+   "name": "Daumantas",
+   "greek": "",
+   "icon": "dripping-sword",
+   "when": 15.8,
+   "row": 0,
+   "role": "Prince who killed Mindaugas",
+   "summary": "Prince of Nalšia and later of Pskov. With Treniota he kills King Mindaugas in 1263, then flees to Pskov.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Daumantas_of_Pskov",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "vytenis",
+   "name": "Vytenis",
+   "greek": "",
+   "icon": "broadsword",
+   "when": 19.2,
+   "row": 6,
+   "role": "Grand Duke of Lithuania",
+   "summary": "Grand Duke from about 1295 until 1316, brother of Gediminas. He fought the Livonian and Teutonic Orders with mixed luck.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Vytenis",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "traidenis",
+   "name": "Traidenis",
+   "greek": "",
+   "icon": "bordered-shield",
+   "when": 18.4,
+   "row": 3,
+   "role": "Grand Duke of Lithuania",
+   "summary": "Grand Duke from 1269 or 1270 to 1282, who defended Lithuania against the Livonian Order and beat it at Karuse.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Traidenis",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "aldona",
+   "name": "Aldona",
+   "greek": "",
+   "icon": "laurel-crown",
+   "when": 26.6,
+   "row": 1,
+   "role": "Daughter of Gediminas, queen of Poland",
+   "summary": "Daughter of Gediminas. Her marriage to Casimir in 1325 began the military alliance of Lithuania and Poland against the Teutonic Order.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Aldona_of_Lithuania",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "kazimieras",
+   "name": "Casimir the Great",
+   "greek": "",
+   "icon": "eagle-emblem",
+   "when": 27.4,
+   "row": 5,
+   "role": "King of Poland",
+   "summary": "King of Poland from 1333, husband of Aldona. He expanded his kingdom and founded many towns and castles.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Casimir_III_the_Great",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "lesekas",
+   "name": "Leszek the Black",
+   "greek": "",
+   "icon": "spartan-helmet",
+   "when": 21.2,
+   "row": 2,
+   "role": "Duke of Kraków and Sandomierz",
+   "summary": "Duke who held off Lithuanian raids on Sandomierz in 1282 and on Lublin land in 1285.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Leszek_II_the_Black",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "algirdas",
+   "name": "Algirdas",
+   "greek": "",
+   "icon": "wolf-head",
+   "when": 29.4,
+   "row": 4,
+   "role": "Grand Duke of Lithuania",
+   "summary": "Son of Gediminas and Grand Duke from 1345. He twice brought his army to the walls of the Kremlin; a later legend says he drove a spear into the wall of Moscow.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Algirdas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "kestutis",
+   "name": "Kęstutis",
+   "greek": "",
+   "icon": "crossed-swords",
+   "when": 30.2,
+   "row": 0,
+   "role": "Grand Duke of Lithuania",
+   "summary": "Brother of Algirdas and ruler of Trakai, who defended Lithuania against the Teutonic Order. Jogaila had him killed at Kreva in 1382. He was Vytautas's father.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Kęstutis",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "jogaila",
+   "name": "Jogaila",
+   "greek": "",
+   "icon": "queen-crown",
+   "when": 31.0,
+   "row": 6,
+   "role": "Grand Duke of Lithuania and King of Poland",
+   "summary": "Son of Algirdas. He was baptised in 1386, married Queen Jadwiga and became king of Poland. With Vytautas he beat the Teutonic Order at Grunwald.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Jogaila",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "tamerlanas",
+   "name": "Tamerlane",
+   "greek": "",
+   "icon": "horse-head",
+   "when": 31.8,
+   "row": 3,
+   "role": "Central Asian conqueror",
+   "summary": "The conqueror who broke the Golden Horde. His Mongol-Tatar army beat Vytautas at the Vorskla in 1399.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Timur",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "jurgis",
+   "name": "Jurgis Radvila",
+   "greek": "",
+   "icon": "crested-helmet",
+   "when": 36.0,
+   "row": 1,
+   "role": "Radvila's father, Grand Hetman",
+   "summary": "Grand Hetman of Lithuania, father of the hero. He fought at Orsha in 1514 and against Moscow in 1534–1535. In Book 1 he embraces his young son and tells him to wait for the wars to come.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Jerzy_Radziwiłł_(died_1541)",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "barbora-radviliene",
+   "name": "Barbora Radvilienė",
+   "greek": "",
+   "icon": "queen-crown",
+   "when": 36.8,
+   "row": 5,
+   "role": "Radvila's mother",
+   "summary": "Jurgis Radvila's second wife and the mother of Mikalojus Radvila the Red, Ona and Barbora.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Radziwiłł_family",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "zygimantas-senasis",
+   "name": "Sigismund the Old",
+   "greek": "",
+   "icon": "crown",
+   "when": 39.6,
+   "row": 2,
+   "role": "King of Poland and Grand Duke",
+   "summary": "Grand Duke of Lithuania from 1506 and king of Poland, the ruler in the time of Radvila's father.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Sigismund_I_the_Old",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "ostrogiskis",
+   "name": "Konstanty Ostrogski",
+   "greek": "",
+   "icon": "spartan-helmet",
+   "when": 42.4,
+   "row": 4,
+   "role": "Grand Hetman, victor of Orsha",
+   "summary": "Grand Hetman who in 1514 beat a Muscovite army several times larger at Orsha, in the war Jurgis Radvila also fought in.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Konstanty_Ostrogski",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "mikalojus-juodasis",
+   "name": "Mikalojus Radvila the Black",
+   "greek": "",
+   "icon": "scroll-quill",
+   "when": 45.2,
+   "row": 0,
+   "role": "Radvila's cousin, Chancellor",
+   "summary": "Chancellor and Voivode of Vilnius, patron of Protestant printing and of the Brest Bible. After the victories of 1564 he broke off the union talks in Warsaw.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Mikołaj_\"the_Black\"_Radziwiłł",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "lanskis",
+   "name": "Kasper Lanski",
+   "greek": "",
+   "icon": "hooded-figure",
+   "when": 46.4,
+   "row": 6,
+   "role": "Envoy killed in Livonia",
+   "summary": "Envoy of the Grand Duchy to the Archbishop of Riga, killed near Koknese in 1556. Radvanas and Stryjkowski treat the killing as the pretext for war.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Livonian_War",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "vilhelmas",
+   "name": "Archbishop Wilhelm",
+   "greek": "",
+   "icon": "prayer",
+   "when": 47.2,
+   "row": 3,
+   "role": "Archbishop of Riga",
+   "summary": "Archbishop of Riga from 1539, brother of the last Grand Master Albrecht. His quarrel with the Livonian Order helped start the war.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Wilhelm_of_Brandenburg",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "albrechtas",
+   "name": "Albrecht of Brandenburg",
+   "greek": "",
+   "icon": "broken-shield",
+   "when": 48.0,
+   "row": 1,
+   "role": "First Duke of Prussia",
+   "summary": "The last Grand Master of the Teutonic Order and the first Duke of Prussia, from 1525. He was a nephew of Sigismund the Old.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Albert,_Duke_of_Prussia",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "furstenbergas",
+   "name": "Wilhelm von Fürstenberg",
+   "greek": "",
+   "icon": "broadsword",
+   "when": 48.8,
+   "row": 5,
+   "role": "Master of the Livonian Order",
+   "summary": "Master of the Livonian Order from 1557. He made the alliance with Sigismund Augustus, led the failed defence of Livonia, and died a prisoner in Moscow.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Wilhelm_von_Fürstenberg",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "ketleris",
+   "name": "Gotthard Kettler",
+   "greek": "",
+   "icon": "bordered-shield",
+   "when": 50.0,
+   "row": 2,
+   "role": "Last Master of the Livonian Order",
+   "summary": "The last Master of the Livonian Order. In 1561 he agreed that Livonia would be joined to the Grand Duchy, and became the first Duke of Courland.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Gotthard_Kettler",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "kurbskis",
+   "name": "Andrey Kurbsky",
+   "greek": "",
+   "icon": "camping-tent",
+   "when": 52.8,
+   "row": 4,
+   "role": "Ivan's general who fled to Lithuania",
+   "summary": "A Muscovite commander who laid waste the Lithuanian border in 1562. In 1564, afraid of Ivan, he fled to Lithuania and wrote a history of the Grand Prince.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Andrey_Kurbsky",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "magnus",
+   "name": "Magnus of Livonia",
+   "greek": "",
+   "icon": "crown",
+   "when": 54.0,
+   "row": 0,
+   "role": "Danish prince, king of Livonia",
+   "summary": "Danish prince who first sided with Ivan and was crowned King of Livonia in 1570. In 1578 he went over to Stephen Báthory.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Magnus_of_Livonia",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "modzevskis",
+   "name": "Modrzewski",
+   "greek": "",
+   "icon": "thrown-spear",
+   "when": 54.8,
+   "row": 6,
+   "role": "Captain killed at Tarvastu",
+   "summary": "A captain in Radvila's army, killed during the siege of Tarvastu in 1561.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Livonian_War",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "kliukovskis",
+   "name": "Klukowski",
+   "greek": "",
+   "icon": "bloody-sword",
+   "when": 55.6,
+   "row": 3,
+   "role": "Captain wounded at Tarvastu",
+   "summary": "A captain in Radvila's army, wounded during the siege of Tarvastu in 1561.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Livonian_War",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "davaina",
+   "name": "Stanisław Dowoyna",
+   "greek": "",
+   "icon": "stone-tower",
+   "when": 56.4,
+   "row": 1,
+   "role": "Voivode of Polotsk",
+   "summary": "Voivode of Polotsk who defended the city in 1563. After it fell he spent four years in Moscow captivity.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Polotsk_(1563)",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "glebavicius",
+   "name": "Jan Hlebowicz",
+   "greek": "",
+   "icon": "camping-tent",
+   "when": 57.2,
+   "row": 5,
+   "role": "Defender of Polotsk",
+   "summary": "An officer who defended Polotsk in 1563 and was taken to Moscow. He was exchanged in 1569 and later became Voivode of Trakai.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Polotsk_(1563)",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "golubickis",
+   "name": "Hryhory Hałubicki",
+   "greek": "",
+   "icon": "spears",
+   "when": 58.4,
+   "row": 2,
+   "role": "Defender of Polotsk",
+   "summary": "An officer of the Korsak clan who distinguished himself in the defence of Polotsk in 1563.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Polotsk_(1563)",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "vezchleiskis",
+   "name": "Wierzchlejski",
+   "greek": "",
+   "icon": "dripping-sword",
+   "when": 59.2,
+   "row": 4,
+   "role": "Defender of Polotsk",
+   "summary": "A captain famed for his courage at Polotsk, who after the surrender was rewarded by Ivan and set free.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Polotsk_(1563)",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "dorohostaiskis",
+   "name": "Piotr Dorohostajski",
+   "greek": "",
+   "icon": "medieval-gate",
+   "when": 60.0,
+   "row": 0,
+   "role": "Defender of Polotsk",
+   "summary": "A defender of Polotsk in 1563, later Castellan of Minsk and Voivode of Smolensk.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Siege_of_Polotsk_(1563)",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "astikas",
+   "name": "Jurgis Astikas",
+   "greek": "",
+   "icon": "spartan-helmet",
+   "when": 65.4,
+   "row": 6,
+   "role": "Lithuanian noble at Ula",
+   "summary": "Governor of Braclav and later Voivode of Smolensk. After Ula he and Kmita scouted the Muscovite camp at Orsha with 500 men.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ula",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "bakai",
+   "name": "The Bakas brothers",
+   "greek": "",
+   "icon": "crossed-swords",
+   "when": 71.4,
+   "row": 3,
+   "role": "Captains in Radvila's army",
+   "summary": "Two brothers of a noble family from Moscow lands, captains in Radvila's army at Ula.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ula",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "koreckis",
+   "name": "Bohusz Korecki",
+   "greek": "",
+   "icon": "spears",
+   "when": 75.6,
+   "row": 1,
+   "role": "Lithuanian noble at Ula",
+   "summary": "Governor of Zhytomyr, Braclav and Lutsk, later Voivode of Volhynia. Famed for fighting the Crimean Tatars.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ula",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "oborskis",
+   "name": "Albert Oborski",
+   "greek": "",
+   "icon": "bordered-shield",
+   "when": 77.2,
+   "row": 5,
+   "role": "Lithuanian noble at Ula",
+   "summary": "A fighter at Ula who later stood out at the battle of Cēsis and the sieges of Polotsk and Sokół.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ula",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "poneckis",
+   "name": "Ponecki",
+   "greek": "",
+   "icon": "thrown-spear",
+   "when": 81.4,
+   "row": 2,
+   "role": "Lithuanian noble at Ula",
+   "summary": "A fighter in the Livonian War, named among the Lithuanians at Ula.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ula",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "sanguska",
+   "name": "Roman Sanguszko",
+   "greek": "",
+   "icon": "horse-head",
+   "when": 82.6,
+   "row": 4,
+   "role": "Court Hetman, victor over Moscow",
+   "summary": "Court Hetman who in 1567 beat 8,000 Muscovites with 2,000 men, and in 1568 took the fortress of Ula by surprise.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Roman_Sanguszko",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "sapiega-mikalojus",
+   "name": "Mikołaj Sapieha",
+   "greek": "",
+   "icon": "bordered-shield",
+   "when": 83.4,
+   "row": 0,
+   "role": "Lithuanian noble at Ula",
+   "summary": "Marshal of the king, later Voivode of Minsk, Brest and Vitebsk, who took part in the battle of Ula.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Sapieha_family",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "sapiega-andrius",
+   "name": "Andrzej Sapieha",
+   "greek": "",
+   "icon": "spears",
+   "when": 84.2,
+   "row": 6,
+   "role": "Victor of Cēsis",
+   "summary": "Cupbearer and later Voivode of Polotsk and Smolensk. He won the battle of Cēsis on 21 October 1578.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Sapieha_family",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "sokolinskis",
+   "name": "Druck-Sokoliński",
+   "greek": "",
+   "icon": "daggers",
+   "when": 85.0,
+   "row": 3,
+   "role": "Livonian War soldier",
+   "summary": "A member of the Druck-Sokoliński family fighting in the Livonian War; historians cannot tell which one the poet means.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Livonian_War",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "solomereckis",
+   "name": "Bohdan Sulimierecki",
+   "greek": "",
+   "icon": "crossed-swords",
+   "when": 87.0,
+   "row": 1,
+   "role": "Lithuanian noble at Ula",
+   "summary": "Governor of Rahachow in the early 1560s, named among the leaders at Ula.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ula",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "stabrovskis",
+   "name": "Albert Stabrowski",
+   "greek": "",
+   "icon": "bordered-shield",
+   "when": 89.6,
+   "row": 5,
+   "role": "Lithuanian noble at Ula",
+   "summary": "A fighter at Ula, later a clerk of the Grand Duchy in 1573.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ula",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "sveikovskis",
+   "name": "The Szwejkowski brothers",
+   "greek": "",
+   "icon": "dripping-sword",
+   "when": 90.4,
+   "row": 2,
+   "role": "Three brothers at Ula",
+   "summary": "Three brothers, Jan, Kasper and Daniel, fought at Ula; one of them is said to have killed Šuiskis.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ula",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "tiskevicius",
+   "name": "Jerzy Tyszkiewicz",
+   "greek": "",
+   "icon": "medieval-gate",
+   "when": 91.6,
+   "row": 4,
+   "role": "Lithuanian noble at Ula",
+   "summary": "Governor of Vawkavysk, later Marshal and Voivode of Brest, who also went as envoy to Moscow.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ula",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "valminskis",
+   "name": "Jan Wołmiński",
+   "greek": "",
+   "icon": "spartan-helmet",
+   "when": 92.4,
+   "row": 0,
+   "role": "Lithuanian noble at Ula",
+   "summary": "Later Castellan of Polotsk and Voivode of Smolensk, known among contemporaries for great courage.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ula",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "radvila-perkunas",
+   "name": "Kristupas Radvila the Thunderer",
+   "greek": "",
+   "icon": "lightning-arc",
+   "when": 93.2,
+   "row": 6,
+   "role": "Radvila's son",
+   "summary": "Son of the hero, who fought at Ula and later became Grand Hetman. He raided deep into Muscovy in 1581 and was a pillar of the Reformed Church.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Mikołaj_Krzysztof_\"the_Thunderbolt\"_Radziwiłł",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "radvila-mikalojus",
+   "name": "Mikalojus Radvila, the hero’s son",
+   "greek": "",
+   "icon": "crested-helmet",
+   "when": 94.0,
+   "row": 3,
+   "role": "Radvila's son, Voivode of Navahrudak",
+   "summary": "Voivode of Navahrudak who led his own hussars in the 1560s and 1580s. His death in 1589 is among the latest events the poem mentions.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Radziwiłł_family",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "serebrianas",
+   "name": "The Serebryany princes",
+   "greek": "",
+   "icon": "camping-tent",
+   "when": 94.8,
+   "row": 1,
+   "role": "Muscovite commanders",
+   "summary": "The commanders of the second Muscovite army, waiting at Orsha. After Ula, Radvila drove it off in a ruse and it fled to Smolensk.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ula",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "muratas",
+   "name": "Murat",
+   "greek": "",
+   "icon": "horse-head",
+   "when": 95.6,
+   "row": 5,
+   "role": "Tatar noble of Kazan",
+   "summary": "A Tatar noble who led the Kazan troops sent to help the Muscovite army in the winter of 1564.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ula",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "uloje-zuve",
+   "name": "Muscovites killed at Ula",
+   "greek": "",
+   "icon": "tombstone",
+   "when": 96.8,
+   "row": 2,
+   "role": "Šuiskis's commanders",
+   "summary": "Among the Muscovite nobles who fell: Šeremetev, Yakovlev, Fyodor, Timofey, Porozovsky, Bykov, Skuntorov, Odoyevsky, two Paletsky princes, the Kuntorovich princes and others.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Battle_of_Ula",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "zygimantas-augustas",
+   "name": "Sigismund II Augustus",
+   "greek": "",
+   "icon": "crown",
+   "when": 97.6,
+   "row": 4,
+   "role": "King of Poland and Grand Duke",
+   "summary": "Ruler of Lithuania and Poland who took Livonia under his protection in 1561 and signed the Union of Lublin in 1569. He died in 1572.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Sigismund_II_Augustus",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "batoras",
+   "name": "Stephen Báthory",
+   "greek": "",
+   "icon": "crown",
+   "when": 98.4,
+   "row": 0,
+   "role": "King of Poland and Grand Duke",
+   "summary": "Elected king in 1575, he finished the Livonian War with victories at Polotsk, Velikiye Luki and Pskov. Radvila helped plan the campaigns.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Báthory",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "zamoiskis",
+   "name": "Jan Zamoyski",
+   "greek": "",
+   "icon": "scroll-quill",
+   "when": 99.2,
+   "row": 6,
+   "role": "Chancellor and Hetman of Poland",
+   "summary": "Báthory's close ally, Chancellor and from 1581 Grand Hetman of Poland, who joined the campaigns against Moscow in 1580–1581.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Jan_Zamoyski",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "bekesai",
+   "name": "The Bekes brothers",
+   "greek": "",
+   "icon": "daggers",
+   "when": 100.0,
+   "row": 3,
+   "role": "Transylvanian nobles",
+   "summary": "Kaspar and Gabriel Békés, Transylvanian nobles who first fought Báthory, then made peace and served in the sieges of Polotsk and Pskov.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Stephen_Báthory",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "ovcina",
+   "name": "Ivan Ovchina",
+   "greek": "",
+   "icon": "daggers",
+   "when": 100.8,
+   "row": 1,
+   "role": "Muscovite prince, defender of Starodub",
+   "summary": "Prince who defended Starodub in 1535 against the army of Jurgis Radvila and his son, and died in prison in 1539.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Starodub",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "visnioveckis",
+   "name": "Ivan Wiśniowiecki",
+   "greek": "",
+   "icon": "medieval-gate",
+   "when": 101.6,
+   "row": 5,
+   "role": "Noble of the Wiśniowiecki family",
+   "summary": "A noble whose family defended Volhynia and Podolia against the Tatars; he was taken prisoner by them in 1549.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Wiśniowiecki_family",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  },
+  {
+   "id": "abramavicius",
+   "name": "Jan Abramowicz",
+   "greek": "",
+   "icon": "open-book",
+   "when": 102.8,
+   "row": 2,
+   "role": "Patron of the poem",
+   "summary": "A close companion of Radvila who took part in Ula and asked Radvanas to write the poem. Later Voivode of Smolensk.",
+   "ancient": "Radvanas, Radivilias; Narbutas, Asmenų žodynėlis (1997)",
+   "wikipedia": "https://en.wikipedia.org/wiki/Radivilias",
+   "tags": [
+    "historical"
+   ],
+   "thread": "radivilias"
+  }
+ ],
+ "nodes": {
+  "aeneas": [
+   0.0,
+   1
+  ],
+  "muses": [
+   105.6,
+   5
+  ],
+  "ares": [
+   76.4,
+   3
+  ],
+  "furies": [
+   80.6,
+   5
+  ],
+  "heracles": [
+   44.4,
+   5
+  ]
+ },
+ "connections": [
+  {
+   "from": "palemon",
+   "to": "gediminas",
+   "type": "parent",
+   "label": "ancestor of",
+   "text": "The legend traces the Lithuanian dukes back to Palemon."
+  },
+  {
+   "from": "aeneas",
+   "to": "palemon",
+   "type": "then",
+   "label": "model for",
+   "text": "Like Aeneas, Palemon leaves Rome behind and founds a new home abroad."
+  },
+  {
+   "from": "gediminas",
+   "to": "vytautas",
+   "type": "kin",
+   "label": "grandfather of",
+   "text": "Gediminas was the grandfather of Vytautas."
+  },
+  {
+   "from": "vytautas",
+   "to": "radvila",
+   "type": "help",
+   "label": "inspires",
+   "text": "At Ula, Vytautas appears to Radvila in a vision."
+  },
+  {
+   "from": "musaeus",
+   "to": "radvila",
+   "type": "help",
+   "label": "foretells for",
+   "text": "Musaeus gives Radvila a prophetic instruction."
+  },
+  {
+   "from": "aeneas",
+   "to": "radvila",
+   "type": "then",
+   "label": "model for",
+   "text": "Radvanas shapes Radvila as a hero in the line of Aeneas."
+  },
+  {
+   "from": "ivan",
+   "to": "radvila",
+   "type": "conflict",
+   "label": "fights",
+   "text": "Radvila defends Lithuania against Muscovy in the Livonian War."
+  },
+  {
+   "from": "radvanas",
+   "to": "radvila",
+   "type": "help",
+   "label": "praises",
+   "text": "The whole poem is written in his honour."
+  },
+  {
+   "from": "muses",
+   "to": "radvanas",
+   "type": "help",
+   "label": "inspire",
+   "text": "Radvanas asks the Muses for help, as the ancient poets did."
+  },
+  {
+   "from": "mindaugas",
+   "to": "gediminas",
+   "type": "then",
+   "label": "earlier ruler",
+   "text": "Mindaugas comes long before Gediminas in the line of rulers."
+  },
+  {
+   "from": "lizdeika",
+   "to": "gediminas",
+   "type": "help",
+   "label": "explains his dream",
+   "text": "Lizdeika tells Gediminas that the iron wolf means a great city."
+  },
+  {
+   "from": "olga",
+   "to": "radvila",
+   "type": "then",
+   "label": "pictured on his shield",
+   "text": "Olga's story is one of the scenes on Radvila's shield."
+  },
+  {
+   "from": "mindaugas",
+   "to": "radvila",
+   "type": "then",
+   "label": "pictured on his shield",
+   "text": "Mindaugas is among the rulers on Radvila's shield."
+  },
+  {
+   "from": "grigalius",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Grigalius fights under Radvila at Ula."
+  },
+  {
+   "from": "jonas-chod",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Jonas Chodkevičius fights in the Lithuanian army at Ula."
+  },
+  {
+   "from": "zenovicius",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Zenovičius is one of the Lithuanian leaders at Ula."
+  },
+  {
+   "from": "kmita",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Kmita is one of the Lithuanian leaders at Ula."
+  },
+  {
+   "from": "korsakas",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Korsakas is one of the Lithuanian leaders at Ula."
+  },
+  {
+   "from": "ivan",
+   "to": "suiskis",
+   "type": "help",
+   "label": "sends",
+   "text": "Ivan sends Šuiskis with an army against Lithuania."
+  },
+  {
+   "from": "suiskis",
+   "to": "radvila",
+   "type": "conflict",
+   "label": "is defeated by",
+   "text": "Radvila defeats the Muscovite army at Ula."
+  },
+  {
+   "from": "astikas",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Jurgis Astikas fights under Radvila at Ula."
+  },
+  {
+   "from": "bakai",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "The Bakas brothers fights under Radvila at Ula."
+  },
+  {
+   "from": "koreckis",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Bohusz Korecki fights under Radvila at Ula."
+  },
+  {
+   "from": "oborskis",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Albert Oborski fights under Radvila at Ula."
+  },
+  {
+   "from": "poneckis",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Ponecki fights under Radvila at Ula."
+  },
+  {
+   "from": "sanguska",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Roman Sanguszko fights under Radvila at Ula."
+  },
+  {
+   "from": "sapiega-mikalojus",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Mikołaj Sapieha fights under Radvila at Ula."
+  },
+  {
+   "from": "solomereckis",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Bohdan Sulimierecki fights under Radvila at Ula."
+  },
+  {
+   "from": "stabrovskis",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Albert Stabrowski fights under Radvila at Ula."
+  },
+  {
+   "from": "sveikovskis",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "The Szwejkowski brothers fights under Radvila at Ula."
+  },
+  {
+   "from": "tiskevicius",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Jerzy Tyszkiewicz fights under Radvila at Ula."
+  },
+  {
+   "from": "valminskis",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Jan Wołmiński fights under Radvila at Ula."
+  },
+  {
+   "from": "radvila-perkunas",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Kristupas Radvila the Thunderer fights under Radvila at Ula."
+  },
+  {
+   "from": "sapiega-andrius",
+   "to": "radvanas",
+   "type": "then",
+   "label": "praised in the poem",
+   "text": "Radvanas praises Andrzej Sapieha's later victory at Cēsis."
+  },
+  {
+   "from": "sokolinskis",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights beside",
+   "text": "A Sokoliński Druck fights in Radvila's war."
+  },
+  {
+   "from": "serebrianas",
+   "to": "radvila",
+   "type": "conflict",
+   "label": "is driven off by",
+   "text": "Radvila drives the second Muscovite army back from Orsha."
+  },
+  {
+   "from": "uloje-zuve",
+   "to": "radvila",
+   "type": "conflict",
+   "label": "are defeated by",
+   "text": "The Muscovite commanders fall or are taken at Ula."
+  },
+  {
+   "from": "suiskis",
+   "to": "uloje-zuve",
+   "type": "help",
+   "label": "commands",
+   "text": "Šuiskis leads the army in which these men fall."
+  },
+  {
+   "from": "muratas",
+   "to": "ivan",
+   "type": "help",
+   "label": "sent to help",
+   "text": "Murat leads Kazan troops to help Ivan's army."
+  },
+  {
+   "from": "kurbskis",
+   "to": "ivan",
+   "type": "help",
+   "label": "general of",
+   "text": "Kurbsky commands Ivan's army, then flees from him in 1564."
+  },
+  {
+   "from": "ovcina",
+   "to": "jurgis",
+   "type": "conflict",
+   "label": "defends Starodub against",
+   "text": "Ovchina holds Starodub against the Radvilas in 1535."
+  },
+  {
+   "from": "davaina",
+   "to": "ivan",
+   "type": "conflict",
+   "label": "defends Polotsk against",
+   "text": "Stanisław Dowoyna stands against Ivan's siege of Polotsk in 1563."
+  },
+  {
+   "from": "glebavicius",
+   "to": "ivan",
+   "type": "conflict",
+   "label": "defends Polotsk against",
+   "text": "Jan Hlebowicz stands against Ivan's siege of Polotsk in 1563."
+  },
+  {
+   "from": "golubickis",
+   "to": "ivan",
+   "type": "conflict",
+   "label": "defends Polotsk against",
+   "text": "Hryhory Hałubicki stands against Ivan's siege of Polotsk in 1563."
+  },
+  {
+   "from": "vezchleiskis",
+   "to": "ivan",
+   "type": "conflict",
+   "label": "defends Polotsk against",
+   "text": "Wierzchlejski stands against Ivan's siege of Polotsk in 1563."
+  },
+  {
+   "from": "dorohostaiskis",
+   "to": "ivan",
+   "type": "conflict",
+   "label": "defends Polotsk against",
+   "text": "Piotr Dorohostajski stands against Ivan's siege of Polotsk in 1563."
+  },
+  {
+   "from": "modzevskis",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights under",
+   "text": "Modrzewski serves in Radvila's army at Tarvastu."
+  },
+  {
+   "from": "kliukovskis",
+   "to": "radvila",
+   "type": "help",
+   "label": "fights under",
+   "text": "Klukowski serves in Radvila's army at Tarvastu."
+  },
+  {
+   "from": "libonus",
+   "to": "palemon",
+   "type": "then",
+   "label": "same man as",
+   "text": "Radvanas and Stryjkowski identify Publius Libo with Palemon."
+  },
+  {
+   "from": "palemon",
+   "to": "kunas",
+   "type": "parent",
+   "label": "father of",
+   "text": "In the legend Kunas is a son of Palemon."
+  },
+  {
+   "from": "romantas",
+   "to": "narimantas",
+   "type": "parent",
+   "label": "father of",
+   "text": "Narimantas is a son of Romantas in the legend."
+  },
+  {
+   "from": "mingaila",
+   "to": "skirmantas",
+   "type": "parent",
+   "label": "father of",
+   "text": "Skirmantas is the son of Mingaila."
+  },
+  {
+   "from": "skirmantas",
+   "to": "balaklajus",
+   "type": "conflict",
+   "label": "defeats",
+   "text": "Skirmantas and his allies drive off the khan Balaklajus."
+  },
+  {
+   "from": "olga",
+   "to": "sviatoslavas",
+   "type": "parent",
+   "label": "mother of",
+   "text": "Sviatoslav is the son of Olga."
+  },
+  {
+   "from": "kuretas",
+   "to": "sviatoslavas",
+   "type": "conflict",
+   "label": "kills",
+   "text": "Kuret kills Sviatoslav on his way home."
+  },
+  {
+   "from": "monomachas",
+   "to": "olga",
+   "type": "then",
+   "label": "later ruler of Kyiv",
+   "text": "Vladimir Monomakh rules Kyiv long after Olga."
+  },
+  {
+   "from": "daumantas",
+   "to": "mindaugas",
+   "type": "conflict",
+   "label": "kills",
+   "text": "Daumantas and Treniota kill King Mindaugas."
+  },
+  {
+   "from": "mindaugas",
+   "to": "traidenis",
+   "type": "then",
+   "label": "earlier ruler",
+   "text": "Traidenis rules after Mindaugas."
+  },
+  {
+   "from": "lesekas",
+   "to": "traidenis",
+   "type": "conflict",
+   "label": "holds back",
+   "text": "Leszek the Black repels Lithuanian raids from Sandomierz and Lublin land."
+  },
+  {
+   "from": "vytenis",
+   "to": "gediminas",
+   "type": "kin",
+   "label": "brother of",
+   "text": "Vytenis is the elder brother of Gediminas."
+  },
+  {
+   "from": "gediminas",
+   "to": "aldona",
+   "type": "parent",
+   "label": "father of",
+   "text": "Aldona is the daughter of Gediminas."
+  },
+  {
+   "from": "aldona",
+   "to": "kazimieras",
+   "type": "love",
+   "label": "marries",
+   "text": "Aldona marries Casimir in 1325."
+  },
+  {
+   "from": "gediminas",
+   "to": "algirdas",
+   "type": "parent",
+   "label": "father of",
+   "text": "Algirdas is a son of Gediminas."
+  },
+  {
+   "from": "kestutis",
+   "to": "algirdas",
+   "type": "kin",
+   "label": "brother of",
+   "text": "Kęstutis rules with his brother Algirdas."
+  },
+  {
+   "from": "kestutis",
+   "to": "vytautas",
+   "type": "parent",
+   "label": "father of",
+   "text": "Vytautas is the most famous son of Kęstutis."
+  },
+  {
+   "from": "algirdas",
+   "to": "jogaila",
+   "type": "parent",
+   "label": "father of",
+   "text": "Jogaila is the son of Algirdas."
+  },
+  {
+   "from": "jogaila",
+   "to": "kestutis",
+   "type": "conflict",
+   "label": "has him killed",
+   "text": "Jogaila arrests his uncle in 1382 and has him killed at Kreva."
+  },
+  {
+   "from": "jogaila",
+   "to": "vytautas",
+   "type": "kin",
+   "label": "cousin of",
+   "text": "With his cousin Vytautas, Jogaila beats the Teutonic Order at Grunwald."
+  },
+  {
+   "from": "tamerlanas",
+   "to": "vytautas",
+   "type": "conflict",
+   "label": "defeats",
+   "text": "Tamerlane's army beats Vytautas at the Vorskla in 1399."
+  },
+  {
+   "from": "jurgis",
+   "to": "radvila",
+   "type": "parent",
+   "label": "father of",
+   "text": "In Book 1 the hetman Jurgis embraces his young son."
+  },
+  {
+   "from": "barbora-radviliene",
+   "to": "radvila",
+   "type": "parent",
+   "label": "mother of",
+   "text": "Barbora is the mother of the hero."
+  },
+  {
+   "from": "ostrogiskis",
+   "to": "jurgis",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Ostrogski and Jurgis Radvila beat the Tatars at Olshanitsa in 1527."
+  },
+  {
+   "from": "mikalojus-juodasis",
+   "to": "radvila",
+   "type": "kin",
+   "label": "cousin of",
+   "text": "Radvila the Black is a cousin of the hero."
+  },
+  {
+   "from": "radvila",
+   "to": "radvila-perkunas",
+   "type": "parent",
+   "label": "father of",
+   "text": "Kristupas Perkūnas is a son of the hero."
+  },
+  {
+   "from": "radvila",
+   "to": "radvila-mikalojus",
+   "type": "parent",
+   "label": "father of",
+   "text": "Mikalojus, Voivode of Navahrudak, is a son of the hero."
+  },
+  {
+   "from": "zygimantas-senasis",
+   "to": "zygimantas-augustas",
+   "type": "parent",
+   "label": "father of",
+   "text": "Sigismund Augustus is the son of Sigismund the Old."
+  },
+  {
+   "from": "zygimantas-senasis",
+   "to": "albrechtas",
+   "type": "kin",
+   "label": "uncle of",
+   "text": "Albrecht's mother was a sister of Sigismund the Old."
+  },
+  {
+   "from": "albrechtas",
+   "to": "vilhelmas",
+   "type": "kin",
+   "label": "brother of",
+   "text": "The archbishop Wilhelm was Albrecht's younger brother."
+  },
+  {
+   "from": "lanskis",
+   "to": "zygimantas-augustas",
+   "type": "help",
+   "label": "envoy of",
+   "text": "Lanski goes to Riga for the Grand Duchy and is killed."
+  },
+  {
+   "from": "vilhelmas",
+   "to": "furstenbergas",
+   "type": "conflict",
+   "label": "quarrels with",
+   "text": "The Archbishop and the Livonian Order quarrel, and Sigismund Augustus steps in."
+  },
+  {
+   "from": "furstenbergas",
+   "to": "zygimantas-augustas",
+   "type": "help",
+   "label": "allies with",
+   "text": "In 1557 the Master and Sigismund Augustus sign an alliance against Moscow."
+  },
+  {
+   "from": "ketleris",
+   "to": "zygimantas-augustas",
+   "type": "help",
+   "label": "submits to",
+   "text": "In 1561 Kettler agrees that Livonia becomes part of the Grand Duchy."
+  },
+  {
+   "from": "magnus",
+   "to": "ivan",
+   "type": "help",
+   "label": "first served",
+   "text": "Ivan crowns Magnus king of Livonia in 1570."
+  },
+  {
+   "from": "magnus",
+   "to": "batoras",
+   "type": "help",
+   "label": "goes over to",
+   "text": "In 1578 Magnus changes sides to Báthory, with Radvila as go-between."
+  },
+  {
+   "from": "batoras",
+   "to": "radvila",
+   "type": "help",
+   "label": "plans campaigns with",
+   "text": "Báthory discusses the eastern campaigns with Radvila and names him Grand Hetman."
+  },
+  {
+   "from": "zamoiskis",
+   "to": "batoras",
+   "type": "help",
+   "label": "ally of",
+   "text": "Zamoyski joins Báthory's campaigns against Moscow."
+  },
+  {
+   "from": "bekesai",
+   "to": "batoras",
+   "type": "conflict",
+   "label": "fight, then submit to",
+   "text": "The Békés brothers fought Báthory, then served him."
+  },
+  {
+   "from": "abramavicius",
+   "to": "radvanas",
+   "type": "help",
+   "label": "asks for the poem",
+   "text": "Abramowicz urges Radvanas to write the poem."
+  },
+  {
+   "from": "abramavicius",
+   "to": "radvila",
+   "type": "help",
+   "label": "companion of",
+   "text": "Abramowicz is a close companion of Radvila."
+  },
+  {
+   "from": "ares",
+   "to": "radvila",
+   "type": "help",
+   "label": "war god of the poem",
+   "text": "Radvanas calls the god of war Mars and lets him share in the battles."
+  },
+  {
+   "from": "ares",
+   "to": "furies",
+   "type": "then",
+   "label": "escorted by",
+   "text": "In the poem the Furies march beside Mars into battle."
+  },
+  {
+   "from": "heracles",
+   "to": "radvila",
+   "type": "then",
+   "label": "model for",
+   "text": "Musaeus holds up Hercules as a hero who freed the earth from monsters."
+  },
+  {
+   "from": "visnioveckis",
+   "to": "radvila",
+   "type": "conflict",
+   "label": "Tatar captive",
+   "text": "Wiśniowiecki is taken by the Tatars in 1549."
+  }
+ ],
+ "hub": "radvila",
+ "scale": 1.3,
+ "palette": {
+  "light": {
+   "ground": "#e9eee8",
+   "panel": "#f6faf5",
+   "ink": "#141a14",
+   "soft": "#556055",
+   "line": "#c3cfc1",
+   "clay": "#2f6b3a",
+   "sea": "#1c6389",
+   "land": "#d6a94e",
+   "seabg": "#16251a"
+  },
+  "dark": {
+   "ground": "#0f1510",
+   "panel": "#161f17",
+   "ink": "#e9f0e7",
+   "soft": "#a3b3a1",
+   "line": "#2c3d2d",
+   "clay": "#6fbf7a",
+   "sea": "#62aed3",
+   "land": "#c99a3e",
+   "seabg": "#101a12"
+  }
+ },
+ "atlas": "atlas-radivilias",
+ "story": "radivilias",
+ "notes": {
+  "aeneas": {
+   "role": "The poem’s model",
+   "text": "Radvanas builds the Radivilias on Virgil’s Aeneid. Like Aeneas, the legendary Palemon flees a ruined home and founds a people in a new land, and the hero is led through the underworld by a guide."
+  },
+  "muses": {
+   "role": "Invoked at the start",
+   "text": "Following classical custom, the Latin poem opens by calling on the Muses of Helicon, which Radvanas turns to a Christian purpose."
+  },
+  "ares": {
+   "role": "Mars, god of the battles",
+   "text": "Radvanas calls the god of war by his Roman name Mars and lets him take part in the battles against Muscovy, as Virgil would."
+  },
+  "furies": {
+   "role": "Marching with Mars",
+   "text": "In the poem the Furies take the field with Mars, adding horror to the war with Muscovy."
+  },
+  "heracles": {
+   "role": "The model of a hero",
+   "text": "The poet Musaeus holds up Hercules as a hero who cleared the earth of monsters, a pattern for the young Radvila."
+  }
+ }
+}

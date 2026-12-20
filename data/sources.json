@@ -1,0 +1,378 @@
+{
+ "stories": {
+  "theseus": [
+   [
+    "Plutarch, Life of Theseus",
+    "https://classics.mit.edu/Plutarch/theseus.html"
+   ],
+   [
+    "Apollodorus, Library 3",
+    "https://www.theoi.com/Text/Apollodorus3.html"
+   ],
+   [
+    "Apollodorus, Epitome",
+    "https://www.theoi.com/Text/ApollodorusE.html"
+   ]
+  ],
+  "icarus": [
+   [
+    "Ovid, Metamorphoses 8",
+    "https://classics.mit.edu/Ovid/metam.8.eighth.html"
+   ],
+   [
+    "Apollodorus, Library 3",
+    "https://www.theoi.com/Text/Apollodorus3.html"
+   ],
+   [
+    "Apollodorus, Epitome",
+    "https://www.theoi.com/Text/ApollodorusE.html"
+   ],
+   [
+    "Virgil, Aeneid 6",
+    "https://classics.mit.edu/Virgil/aeneid.6.vi.html"
+   ]
+  ],
+  "troy": [
+   [
+    "Apollodorus, Epitome",
+    "https://www.theoi.com/Text/ApollodorusE.html"
+   ],
+   [
+    "Virgil, Aeneid 2",
+    "https://classics.mit.edu/Virgil/aeneid.2.ii.html"
+   ]
+  ],
+  "iliad": [
+   [
+    "Homer, Iliad",
+    "https://classics.mit.edu/Homer/iliad.html"
+   ]
+  ],
+  "odyssey": [
+   [
+    "Homer, Odyssey",
+    "https://classics.mit.edu/Homer/odyssey.html"
+   ]
+  ],
+  "prometheus-bound": [
+   [
+    "Aeschylus, Prometheus Bound",
+    "https://classics.mit.edu/Aeschylus/prometheus.html"
+   ]
+  ],
+  "oedipus-king": [
+   [
+    "Sophocles, Oedipus the King",
+    "https://classics.mit.edu/Sophocles/oedipus.html"
+   ]
+  ],
+  "oedipus-colonus": [
+   [
+    "Sophocles, Oedipus at Colonus",
+    "https://classics.mit.edu/Sophocles/colonus.html"
+   ]
+  ],
+  "antigone": [
+   [
+    "Sophocles, Antigone",
+    "https://classics.mit.edu/Sophocles/antigone.html"
+   ]
+  ],
+  "oresteia": [
+   [
+    "Aeschylus, Agamemnon",
+    "https://classics.mit.edu/Aeschylus/agamemnon.html"
+   ],
+   [
+    "Aeschylus, The Libation Bearers",
+    "https://classics.mit.edu/Aeschylus/choephori.html"
+   ],
+   [
+    "Aeschylus, The Eumenides",
+    "https://classics.mit.edu/Aeschylus/eumendides.html"
+   ]
+  ],
+  "medea": [
+   [
+    "Euripides, Medea",
+    "https://classics.mit.edu/Euripides/medea.html"
+   ]
+  ],
+  "hippolytus": [
+   [
+    "Euripides, Hippolytus",
+    "https://classics.mit.edu/Euripides/hippolytus.html"
+   ]
+  ],
+  "bacchae": [
+   [
+    "Euripides, The Bacchae",
+    "https://classics.mit.edu/Euripides/bacchan.html"
+   ]
+  ],
+  "trojan-women": [
+   [
+    "Euripides, The Trojan Women",
+    "https://classics.mit.edu/Euripides/troj_women.html"
+   ]
+  ],
+  "echo-narcissus": [
+   [
+    "Ovid, Metamorphoses 3",
+    "https://classics.mit.edu/Ovid/metam.3.third.html"
+   ]
+  ],
+  "apollo-daphne": [
+   [
+    "Ovid, Metamorphoses 1",
+    "https://classics.mit.edu/Ovid/metam.1.first.html"
+   ]
+  ],
+  "arachne": [
+   [
+    "Ovid, Metamorphoses 6",
+    "https://classics.mit.edu/Ovid/metam.6.sixth.html"
+   ]
+  ],
+  "midas": [
+   [
+    "Ovid, Metamorphoses 11",
+    "https://classics.mit.edu/Ovid/metam.11.eleventh.html"
+   ]
+  ],
+  "pygmalion": [
+   [
+    "Ovid, Metamorphoses 10",
+    "https://classics.mit.edu/Ovid/metam.10.tenth.html"
+   ]
+  ],
+  "eros-psyche": [
+   [
+    "Apuleius, The Golden Ass",
+    "https://gutenberg.org/ebooks/1666"
+   ]
+  ],
+  "orpheus": [
+   [
+    "Ovid, Metamorphoses 10",
+    "https://classics.mit.edu/Ovid/metam.10.tenth.html"
+   ],
+   [
+    "Ovid, Metamorphoses 11",
+    "https://classics.mit.edu/Ovid/metam.11.eleventh.html"
+   ]
+  ],
+  "persephone": [
+   [
+    "Homeric Hymn to Demeter",
+    "https://www.theoi.com/Text/HomericHymns1.html"
+   ]
+  ],
+  "pandora": [
+   [
+    "Hesiod, Works and Days",
+    "https://gutenberg.org/cache/epub/348/pg348-images.html"
+   ]
+  ],
+  "perseus": [
+   [
+    "Apollodorus, Library 2",
+    "https://www.theoi.com/Text/Apollodorus2.html"
+   ],
+   [
+    "Ovid, Metamorphoses 4",
+    "https://classics.mit.edu/Ovid/metam.4.fourth.html"
+   ]
+  ],
+  "heracles": [
+   [
+    "Apollodorus, Library 2",
+    "https://www.theoi.com/Text/Apollodorus2.html"
+   ]
+  ],
+  "jason": [
+   [
+    "Apollodorus, Library 1",
+    "https://www.theoi.com/Text/Apollodorus1.html"
+   ],
+   [
+    "Euripides, Medea",
+    "https://classics.mit.edu/Euripides/medea.html"
+   ]
+  ],
+  "pyramus-thisbe": [
+   [
+    "Ovid, Metamorphoses 4",
+    "https://classics.mit.edu/Ovid/metam.4.fourth.html"
+   ]
+  ],
+  "phaethon": [
+   [
+    "Ovid, Metamorphoses 1",
+    "https://classics.mit.edu/Ovid/metam.1.first.html"
+   ],
+   [
+    "Ovid, Metamorphoses 2",
+    "https://classics.mit.edu/Ovid/metam.2.second.html"
+   ]
+  ],
+  "actaeon": [
+   [
+    "Ovid, Metamorphoses 3",
+    "https://classics.mit.edu/Ovid/metam.3.third.html"
+   ]
+  ],
+  "niobe": [
+   [
+    "Ovid, Metamorphoses 6",
+    "https://classics.mit.edu/Ovid/metam.6.sixth.html"
+   ]
+  ],
+  "philemon-baucis": [
+   [
+    "Ovid, Metamorphoses 8",
+    "https://classics.mit.edu/Ovid/metam.8.eighth.html"
+   ]
+  ],
+  "deucalion-pyrrha": [
+   [
+    "Ovid, Metamorphoses 1",
+    "https://classics.mit.edu/Ovid/metam.1.first.html"
+   ],
+   [
+    "Apollodorus, Library 1",
+    "https://www.theoi.com/Text/Apollodorus1.html"
+   ]
+  ],
+  "lusiadas": [
+   [
+    "Os Lusíadas (Portuguese)",
+    "https://www.gutenberg.org/ebooks/3333"
+   ]
+  ]
+ },
+ "cites": [
+  [
+   "Metamorphoses 2(?!\\d)",
+   "https://classics.mit.edu/Ovid/metam.2.second.html"
+  ],
+  [
+   "Metamorphoses 4",
+   "https://classics.mit.edu/Ovid/metam.4.fourth.html"
+  ],
+  [
+   "Metamorphoses 1(?!\\d)",
+   "https://classics.mit.edu/Ovid/metam.1.first.html"
+  ],
+  [
+   "Metamorphoses 3",
+   "https://classics.mit.edu/Ovid/metam.3.third.html"
+  ],
+  [
+   "Metamorphoses 6",
+   "https://classics.mit.edu/Ovid/metam.6.sixth.html"
+  ],
+  [
+   "Metamorphoses 11",
+   "https://classics.mit.edu/Ovid/metam.11.eleventh.html"
+  ],
+  [
+   "Golden Ass",
+   "https://gutenberg.org/ebooks/1666"
+  ],
+  [
+   "Homeric Hymn to Demeter",
+   "https://www.theoi.com/Text/HomericHymns1.html"
+  ],
+  [
+   "Works and Days",
+   "https://gutenberg.org/cache/epub/348/pg348-images.html"
+  ],
+  [
+   "Iliad (\\d+)",
+   "https://classics.mit.edu/Homer/iliad.{n}.{r}.html"
+  ],
+  [
+   "Iliad",
+   "https://classics.mit.edu/Homer/iliad.html"
+  ],
+  [
+   "Odyssey (\\d+)",
+   "https://classics.mit.edu/Homer/odyssey.{n}.{r}.html"
+  ],
+  [
+   "Odyssey",
+   "https://classics.mit.edu/Homer/odyssey.html"
+  ],
+  [
+   "Theogony",
+   "https://www.theoi.com/Text/HesiodTheogony.html"
+  ],
+  [
+   "Apollodorus, Library (\\d)",
+   "https://www.theoi.com/Text/Apollodorus{n}.html"
+  ],
+  [
+   "Apollodorus, Epitome",
+   "https://www.theoi.com/Text/ApollodorusE.html"
+  ],
+  [
+   "Metamorphoses 8",
+   "https://classics.mit.edu/Ovid/metam.8.eighth.html"
+  ],
+  [
+   "Metamorphoses 10",
+   "https://classics.mit.edu/Ovid/metam.10.tenth.html"
+  ],
+  [
+   "Aeneid 2",
+   "https://classics.mit.edu/Virgil/aeneid.2.ii.html"
+  ],
+  [
+   "Plutarch, Theseus",
+   "https://classics.mit.edu/Plutarch/theseus.html"
+  ],
+  [
+   "Aeschylus, Agamemnon",
+   "https://classics.mit.edu/Aeschylus/agamemnon.html"
+  ],
+  [
+   "Libation Bearers",
+   "https://classics.mit.edu/Aeschylus/choephori.html"
+  ],
+  [
+   "Euripides, Bacchae",
+   "https://classics.mit.edu/Euripides/bacchan.html"
+  ],
+  [
+   "Euripides, Helen",
+   "https://classics.mit.edu/Euripides/helen.html"
+  ],
+  [
+   "Iphigenia at Aulis",
+   "https://classics.mit.edu/Euripides/iphi_aul.html"
+  ],
+  [
+   "Euripides, Medea",
+   "https://classics.mit.edu/Euripides/medea.html"
+  ],
+  [
+   "Sophocles, Antigone",
+   "https://classics.mit.edu/Sophocles/antigone.html"
+  ],
+  [
+   "Oedipus the King",
+   "https://classics.mit.edu/Sophocles/oedipus.html"
+  ]
+ ],
+ "ovid": {
+  "1": "https://classics.mit.edu/Ovid/metam.1.first.html",
+  "2": "https://classics.mit.edu/Ovid/metam.2.second.html",
+  "3": "https://classics.mit.edu/Ovid/metam.3.third.html",
+  "4": "https://classics.mit.edu/Ovid/metam.4.fourth.html",
+  "6": "https://classics.mit.edu/Ovid/metam.6.sixth.html",
+  "8": "https://classics.mit.edu/Ovid/metam.8.eighth.html",
+  "10": "https://classics.mit.edu/Ovid/metam.10.tenth.html",
+  "11": "https://classics.mit.edu/Ovid/metam.11.eleventh.html"
+ }
+}

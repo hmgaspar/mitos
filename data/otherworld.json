@@ -1,0 +1,413 @@
+{
+ "width": 2000,
+ "height": 1500,
+ "places": [
+  {
+   "id": "m-olympus",
+   "name": "Olympus",
+   "x": 1000,
+   "y": 120,
+   "kind": "known",
+   "rank": 1,
+   "icon": "lightning-branches",
+   "source": "Homer",
+   "characters": [
+    "zeus",
+    "hera",
+    "athena",
+    "apollo",
+    "artemis",
+    "aphrodite",
+    "hephaestus",
+    "hermes",
+    "ares"
+   ],
+   "note": "The home of the gods, above the clouds. Homer says no wind shakes it and no snow falls there."
+  },
+  {
+   "id": "m-sky",
+   "name": "The starry sky",
+   "x": 420,
+   "y": 150,
+   "kind": "known",
+   "rank": 2,
+   "icon": "stars-stack",
+   "source": "Hesiod",
+   "characters": [
+    "uranus",
+    "gaia",
+    "zeus"
+   ],
+   "note": "Uranus, the sky, was born from Gaia to cover her on every side."
+  },
+  {
+   "id": "m-delphi",
+   "name": "Delphi, navel of the earth",
+   "x": 1000,
+   "y": 520,
+   "kind": "known",
+   "rank": 2,
+   "icon": "greek-temple",
+   "source": "Pindar and others",
+   "characters": [
+    "apollo",
+    "gaia"
+   ],
+   "note": "The Greeks marked the centre of the world with a stone at Delphi."
+  },
+  {
+   "id": "m-nysa",
+   "name": "Meadow of Nysa",
+   "x": 1330,
+   "y": 520,
+   "kind": "known",
+   "rank": 2,
+   "icon": "daisy",
+   "source": "Homeric Hymn to Demeter",
+   "characters": [
+    "persephone",
+    "demeter",
+    "hades"
+   ],
+   "note": "The flowery plain where the earth opened and Hades carried Persephone away."
+  },
+  {
+   "id": "m-ocean",
+   "name": "River Ocean",
+   "x": 1000,
+   "y": 712,
+   "kind": "known",
+   "rank": 1,
+   "icon": "waves",
+   "source": "Homer, Hesiod",
+   "characters": [
+    "odysseus"
+   ],
+   "note": "A great stream flowing round the edge of the earth, the source of all rivers."
+  },
+  {
+   "id": "m-dead-shore",
+   "name": "Shore of the dead beyond Ocean",
+   "x": 205,
+   "y": 600,
+   "kind": "known",
+   "rank": 2,
+   "icon": "campfire",
+   "source": "Odyssey, book 11",
+   "characters": [
+    "odysseus",
+    "tiresias"
+   ],
+   "note": "Where Odysseus sails to call up the ghosts. Homer reaches the dead by sea, not by going underground.",
+   "chapters": [
+    [
+     "odyssey",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "m-gorgons",
+   "name": "Land of the Gorgons",
+   "x": 215,
+   "y": 405,
+   "kind": "known",
+   "rank": 3,
+   "icon": "medusa-head",
+   "source": "Hesiod",
+   "characters": [
+    "medusa",
+    "perseus"
+   ],
+   "note": "The Gorgons live beyond Ocean, towards the night."
+  },
+  {
+   "id": "m-hesperides",
+   "name": "Garden of the Hesperides",
+   "x": 420,
+   "y": 350,
+   "kind": "known",
+   "rank": 3,
+   "icon": "shiny-apple",
+   "source": "Hesiod",
+   "characters": [
+    "heracles",
+    "hera"
+   ],
+   "note": "Nymphs of the evening guard a tree of golden apples in the far west."
+  },
+  {
+   "id": "m-isles",
+   "name": "Isles of the Blessed",
+   "x": 1830,
+   "y": 500,
+   "kind": "known",
+   "rank": 2,
+   "icon": "island",
+   "source": "Hesiod, Pindar",
+   "characters": [
+    "cronus",
+    "peleus",
+    "achilles",
+    "cadmus"
+   ],
+   "note": "A happy country by deep Ocean for a few favoured heroes."
+  },
+  {
+   "id": "m-way-down",
+   "name": "Way down at Taenarum",
+   "x": 660,
+   "y": 790,
+   "kind": "known",
+   "rank": 1,
+   "icon": "cave-entrance",
+   "source": "Virgil and others",
+   "characters": [
+    "heracles",
+    "orpheus"
+   ],
+   "note": "A cave at the southern tip of Greece, one of several entrances to the underworld."
+  },
+  {
+   "id": "m-styx",
+   "name": "The river Styx and Charon's ferry",
+   "x": 520,
+   "y": 920,
+   "kind": "known",
+   "rank": 1,
+   "icon": "canoe",
+   "source": "Homer, Virgil",
+   "characters": [
+    "hermes",
+    "zeus"
+   ],
+   "note": "The dead pay the ferryman to cross. The gods swear their most solemn oaths by the Styx."
+  },
+  {
+   "id": "m-gate",
+   "name": "The gate of Cerberus",
+   "x": 770,
+   "y": 1000,
+   "kind": "known",
+   "rank": 1,
+   "icon": "wolf-head",
+   "source": "Hesiod",
+   "characters": [
+    "heracles",
+    "orpheus"
+   ],
+   "note": "A many-headed hound lets everyone in and no one out."
+  },
+  {
+   "id": "m-judges",
+   "name": "The judges of the dead",
+   "x": 1010,
+   "y": 880,
+   "kind": "known",
+   "rank": 2,
+   "icon": "scales",
+   "source": "Plato and others",
+   "characters": [
+    "minos"
+   ],
+   "note": "Minos, with his brother Rhadamanthus and Aeacus, judges those who arrive.",
+   "chapters": [
+    [
+     "icarus",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "m-asphodel",
+   "name": "Asphodel Meadows",
+   "x": 1000,
+   "y": 1090,
+   "kind": "known",
+   "rank": 1,
+   "icon": "grass",
+   "source": "Odyssey, books 11 and 24",
+   "characters": [
+    "achilles",
+    "agamemnon",
+    "ajax"
+   ],
+   "note": "The grey fields where most of the dead wander.",
+   "chapters": [
+    [
+     "odyssey",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "m-palace",
+   "name": "House of Hades and Persephone",
+   "x": 1300,
+   "y": 980,
+   "kind": "known",
+   "rank": 1,
+   "icon": "crown",
+   "source": "Homer, Hesiod",
+   "characters": [
+    "hades",
+    "persephone",
+    "eurydice",
+    "orpheus",
+    "furies"
+   ],
+   "note": "The rulers of the dead and their court."
+  },
+  {
+   "id": "m-lethe",
+   "name": "Lethe, the river of forgetting",
+   "x": 1420,
+   "y": 1130,
+   "kind": "known",
+   "rank": 3,
+   "icon": "water-drop",
+   "source": "Plato, Virgil",
+   "characters": [
+    "mnemosyne"
+   ],
+   "note": "Souls drink and forget. Some mystery teachings told the dead to seek the pool of Memory instead."
+  },
+  {
+   "id": "m-elysium",
+   "name": "Elysian Fields",
+   "x": 1740,
+   "y": 950,
+   "kind": "known",
+   "rank": 2,
+   "icon": "sunbeams",
+   "source": "Odyssey, book 4; Virgil",
+   "characters": [
+    "menelaus",
+    "helen"
+   ],
+   "note": "A gentle land without snow or storm. Homer puts it at the ends of the earth; later poets move it below."
+  },
+  {
+   "id": "m-tartarus",
+   "name": "Tartarus",
+   "x": 1000,
+   "y": 1370,
+   "kind": "known",
+   "rank": 1,
+   "icon": "crossed-chains",
+   "source": "Hesiod",
+   "characters": [
+    "cronus",
+    "zeus"
+   ],
+   "note": "The deepest pit, with gates of bronze, where the Titans are shut. Hesiod says an anvil would fall nine days to reach it from the earth."
+  }
+ ],
+ "journeys": [
+  {
+   "id": "persephone",
+   "title": "Persephone and the seasons",
+   "intro": "Taken below, and returned for part of every year.",
+   "stops": [
+    {
+     "place": "m-nysa",
+     "title": "Taken",
+     "text": "Persephone reaches for a narcissus. The earth opens and Hades carries her off."
+    },
+    {
+     "place": "m-palace",
+     "title": "The pomegranate",
+     "text": "Demeter stops the crops until Zeus gives way. Before Persephone leaves, Hades gives her a pomegranate seed to eat.",
+     "via": [
+      [
+       1420,
+       740
+      ]
+     ]
+    },
+    {
+     "place": "m-olympus",
+     "title": "The bargain",
+     "text": "Because she has eaten, Persephone spends part of each year below and the rest with Demeter. When she returns, spring comes.",
+     "via": [
+      [
+       1180,
+       560
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "orpheus",
+   "title": "Orpheus and Eurydice",
+   "intro": "A singer goes down to bring back his wife.",
+   "stops": [
+    {
+     "place": "m-way-down",
+     "title": "Down",
+     "text": "After Eurydice dies of a snake bite, Orpheus goes down to find her."
+    },
+    {
+     "place": "m-styx",
+     "title": "The ferry",
+     "text": "His song persuades Charon to carry a living man."
+    },
+    {
+     "place": "m-gate",
+     "title": "The hound",
+     "text": "Cerberus stands with his mouths open and makes no sound."
+    },
+    {
+     "place": "m-palace",
+     "title": "The plea",
+     "text": "Hades and Persephone agree: she may follow him, if he does not look back."
+    },
+    {
+     "place": "m-way-down",
+     "title": "The look",
+     "text": "Almost in the light, he turns. Eurydice slips back, and he returns alone.",
+     "via": [
+      [
+       1050,
+       800
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "heracles",
+   "title": "Heracles and Cerberus",
+   "intro": "The last and strangest of his labours.",
+   "stops": [
+    {
+     "place": "m-way-down",
+     "title": "Down",
+     "text": "Heracles is sent to bring up the guard dog of the dead. Hermes and Athena help him."
+    },
+    {
+     "place": "m-styx",
+     "title": "The crossing",
+     "text": "He passes the river that the living are not meant to cross."
+    },
+    {
+     "place": "m-gate",
+     "title": "The struggle",
+     "text": "Hades allows it if he uses no weapons. Heracles holds the beast until it gives in."
+    },
+    {
+     "place": "m-way-down",
+     "title": "Up and back",
+     "text": "He shows Cerberus to the king who sent him, who is terrified, and then returns it.",
+     "via": [
+      [
+       640,
+       950
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

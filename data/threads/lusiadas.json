@@ -1,0 +1,2544 @@
+{
+ "id": "lusiadas",
+ "title": "Os Lusíadas",
+ "author": "Luís de Camões",
+ "date": "1572",
+ "icon": "galley",
+ "story": "lusiadas",
+ "blurb": "Camões' epic of Vasco da Gama's voyage to India, in which the Greek gods take sides. Everyone in the poem is here, Greek or not.",
+ "eras": [
+  {
+   "id": "c1",
+   "title": "Cantos I and II: The gods decide",
+   "from": 0.0,
+   "to": 22.8
+  },
+  {
+   "id": "c3",
+   "title": "Cantos III and IV: The story of Portugal",
+   "from": 22.8,
+   "to": 62.4
+  },
+  {
+   "id": "c5",
+   "title": "Cantos V and VI: Giant and storm",
+   "from": 62.4,
+   "to": 94.4
+  },
+  {
+   "id": "c7",
+   "title": "Cantos VII and VIII: India",
+   "from": 94.4,
+   "to": 118.0
+  },
+  {
+   "id": "c9",
+   "title": "Cantos IX and X: The Island of Love",
+   "from": 118.0,
+   "to": 143.2
+  }
+ ],
+ "characters": [
+  {
+   "id": "camoes",
+   "name": "Camões",
+   "greek": "",
+   "icon": "scroll-quill",
+   "when": 3.4,
+   "row": 3,
+   "role": "The poet",
+   "summary": "The Portuguese poet who wrote Os Lusíadas in 1572. He appears in his own poem, asking for help to tell the story.",
+   "intro": "He had been a soldier and sailed to Asia himself. He calls on the muse Calliope and on the nymphs of his own river, the Tagus.",
+   "ancient": "Camões, Os Lusíadas, Canto I",
+   "wikipedia": "https://en.wikipedia.org/wiki/Lu%C3%ADs_de_Cam%C3%B5es",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "tagides",
+   "name": "The Tágides",
+   "greek": "",
+   "icon": "water-drop",
+   "when": 4.2,
+   "row": 5,
+   "role": "Nymphs of the Tagus",
+   "summary": "The river nymphs of the Tagus, whom Camões calls on in place of the Muses. He asks them for a grand style to match his subject.",
+   "intro": "The name comes from the Tagus (Tejo), the river of Lisbon.",
+   "ancient": "Camões, Os Lusíadas, Canto I",
+   "wikipedia": "https://en.wikipedia.org/wiki/Tagus",
+   "tags": [
+    "nymph"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "vasco",
+   "name": "Vasco da Gama",
+   "greek": "",
+   "icon": "galley",
+   "when": 33.2,
+   "row": 6,
+   "role": "Captain of the fleet",
+   "summary": "The Portuguese captain who reached India by sea in 1498. He is the hero of the epic, which turns his real voyage into a story that the gods take part in.",
+   "intro": "A real man, not a myth. Camões gives him the place that Odysseus and Aeneas hold in the older epics.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+   "tags": [
+    "historical",
+    "hero"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "paulo",
+   "name": "Paulo da Gama",
+   "greek": "",
+   "icon": "sail",
+   "when": 98.6,
+   "row": 5,
+   "role": "Vasco's brother",
+   "summary": "Vasco's brother, who commands another ship of the fleet. In Canto VIII he explains to an Indian official the heroes shown on the ship's banners.",
+   "ancient": "Camões, Os Lusíadas, Canto VIII",
+   "wikipedia": "https://en.wikipedia.org/wiki/Paulo_da_Gama",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "melinde",
+   "name": "The King of Melinde",
+   "greek": "",
+   "icon": "crown",
+   "when": 22.2,
+   "row": 3,
+   "role": "Friendly African king",
+   "summary": "The ruler of Melinde (Malindi, in Kenya), who welcomes the fleet and asks Vasco to tell him the history of his people.",
+   "intro": "Vasco's long account of Portugal, in Cantos III to V, is told to him.",
+   "ancient": "Camões, Os Lusíadas, Cantos II to V",
+   "wikipedia": "https://en.wikipedia.org/wiki/Malindi",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "zamorin",
+   "name": "The Zamorin",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 110.2,
+   "row": 1,
+   "role": "Ruler of Calicut",
+   "summary": "The ruler of Calicut, the Indian port where the fleet lands at last. His court is slow to trust the Portuguese.",
+   "intro": "Zamorin was the title of the Hindu rulers of Calicut.",
+   "ancient": "Camões, Os Lusíadas, Cantos VII and VIII",
+   "wikipedia": "https://en.wikipedia.org/wiki/Zamorin_of_Calicut",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "moncaide",
+   "name": "Monçaide",
+   "greek": "",
+   "icon": "hood",
+   "when": 95.8,
+   "row": 3,
+   "role": "A friendly Moor",
+   "summary": "A Moor from North Africa living in Calicut, who speaks Portuguese. He welcomes the sailors and warns Vasco of plots against the fleet.",
+   "ancient": "Camões, Os Lusíadas, Cantos VII and VIII",
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Lusiads",
+   "tags": [
+    "mortal"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "manuel",
+   "name": "Manuel I",
+   "greek": "",
+   "icon": "crenel-crown",
+   "when": 30.4,
+   "row": 3,
+   "role": "King of Portugal",
+   "summary": "The king who sends Vasco to India. In a dream in Canto IV, the river gods of the Indus and the Ganges ask him to come and claim their lands.",
+   "ancient": "Camões, Os Lusíadas, Canto IV",
+   "wikipedia": "https://en.wikipedia.org/wiki/Manuel_I_of_Portugal",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "afonso",
+   "name": "Afonso Henriques",
+   "greek": "",
+   "icon": "broadsword",
+   "when": 29.6,
+   "row": 1,
+   "role": "First king of Portugal",
+   "summary": "The founder of the kingdom. Vasco tells of him fighting the Moors and winning the great battle of Ourique.",
+   "ancient": "Camões, Os Lusíadas, Canto III",
+   "wikipedia": "https://en.wikipedia.org/wiki/Afonso_I_of_Portugal",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "afonso4",
+   "name": "Afonso IV",
+   "greek": "",
+   "icon": "queen-crown",
+   "when": 40.0,
+   "row": 5,
+   "role": "King of Portugal",
+   "summary": "The king who, urged by his advisers, agrees to the death of Inês de Castro, who stands between his son and a royal marriage.",
+   "ancient": "Camões, Os Lusíadas, Canto III",
+   "wikipedia": "https://en.wikipedia.org/wiki/Afonso_IV_of_Portugal",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "ines",
+   "name": "Inês de Castro",
+   "greek": "",
+   "icon": "broken-heart",
+   "when": 41.6,
+   "row": 3,
+   "role": "Murdered lover",
+   "summary": "Pedro's lover, killed on the king's orders in 1355. Camões makes her story the great love tragedy of Canto III.",
+   "intro": "A tradition says Pedro later had her crowned queen after her death.",
+   "ancient": "Camões, Os Lusíadas, Canto III",
+   "wikipedia": "https://en.wikipedia.org/wiki/In%C3%AAs_de_Castro",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "pedro",
+   "name": "Pedro I",
+   "greek": "",
+   "icon": "crowned-heart",
+   "when": 53.2,
+   "row": 3,
+   "role": "Prince, then king",
+   "summary": "Inês's lover, who became king in 1357 and took revenge on those who killed her.",
+   "ancient": "Camões, Os Lusíadas, Canto III",
+   "wikipedia": "https://en.wikipedia.org/wiki/Peter_I_of_Portugal",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "joao",
+   "name": "João I",
+   "greek": "",
+   "icon": "laurels",
+   "when": 49.0,
+   "row": 1,
+   "role": "King, victor of Aljubarrota",
+   "summary": "The king whose victory over Castile at Aljubarrota in 1385 secured Portugal's independence.",
+   "ancient": "Camões, Os Lusíadas, Canto IV",
+   "wikipedia": "https://en.wikipedia.org/wiki/John_I_of_Portugal",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "nuno",
+   "name": "Nuno Álvares Pereira",
+   "greek": "",
+   "icon": "crested-helmet",
+   "when": 58.6,
+   "row": 4,
+   "role": "The Constable",
+   "summary": "João's great general at Aljubarrota. In the poem he is the kind of warrior that the old epics celebrate.",
+   "ancient": "Camões, Os Lusíadas, Canto IV",
+   "wikipedia": "https://en.wikipedia.org/wiki/Nuno_%C3%81lvares_Pereira",
+   "tags": [
+    "historical",
+    "hero"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "restelo",
+   "name": "The Old Man of Restelo",
+   "greek": "",
+   "icon": "hooded-figure",
+   "when": 54.0,
+   "row": 6,
+   "role": "Voice of doubt",
+   "summary": "As the fleet leaves Lisbon, an old man on the shore condemns the voyage as greed and vanity that will cost many lives.",
+   "intro": "Many readers see in him Camões' own doubts about the empire.",
+   "ancient": "Camões, Os Lusíadas, Canto IV",
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Lusiads",
+   "tags": [
+    "mortal"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "nymphs",
+   "name": "Nymphs of the Island of Love",
+   "greek": "",
+   "icon": "woman-elf-face",
+   "when": 122.8,
+   "row": 4,
+   "role": "Sea nymphs",
+   "summary": "Nymphs who fall in love with the sailors, struck by Cupid's arrows, on an island that Venus makes appear.",
+   "ancient": "Camões, Os Lusíadas, Canto IX",
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Lusiads",
+   "tags": [
+    "nymph"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "henrique",
+   "name": "Count Henry",
+   "greek": "",
+   "icon": "crenel-crown",
+   "when": 23.4,
+   "row": 0,
+   "role": "Father of the first king",
+   "summary": "Camões says he was a younger son of a king of Hungary, who came to fight the Moors and was rewarded with Portugal and with Teresa, the Castilian king’s daughter, as his wife. Their son is Afonso, the first king.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Henry,_Count_of_Portugal",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "teresa",
+   "name": "Teresa",
+   "greek": "",
+   "icon": "queen-crown",
+   "when": 25.6,
+   "row": 3,
+   "role": "Mother of Afonso, and his enemy",
+   "summary": "After her husband’s death she keeps the land for herself and her new husband. Afonso beats her at Guimarães and chains her. Camões scolds her more harshly than Procne or Medea.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Theresa,_Countess_of_Portugal",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "egas-moniz",
+   "name": "Egas Moniz",
+   "greek": "",
+   "icon": "kneeling",
+   "when": 28.4,
+   "row": 6,
+   "role": "Loyal tutor who offers his life",
+   "summary": "When Castile besieges young Afonso, Egas promises the king’s homage. Afonso refuses, so Egas walks to the Castilian king in a shirt and a rope, with his wife and children, to pay with his life. Gama points to him again in the Calicut paintings.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Egas_Moniz_the_Tutor",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "rei-castela",
+   "name": "The King of Castile",
+   "greek": "",
+   "icon": "crown",
+   "when": 27.6,
+   "row": 2,
+   "role": "Teresa’s ally against Afonso",
+   "summary": "The Castilian king comes to avenge Teresa and besieges Afonso in Guimarães, and then lifts the siege on Egas Moniz’s promise.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "sancho1",
+   "name": "Sancho I",
+   "greek": "",
+   "icon": "sword-brandish",
+   "when": 35.2,
+   "row": 5,
+   "role": "Afonso’s son and heir",
+   "summary": "Sent by his old father to the Alentejo, he fights the Moors as far as the river of Seville. Later the Miramolim shuts him up in Santarém, but he does not lose it.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Sancho_I_of_Portugal",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "miralmomini",
+   "name": "The Miramolim",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 36.0,
+   "row": 1,
+   "role": "Moorish emperor of Morocco",
+   "summary": "He enters Portugal with thirteen Moorish kings and besieges Sancho at Santarém, but without much success.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Almohad_Caliphate",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "dinis",
+   "name": "Dinis",
+   "greek": "",
+   "icon": "open-book",
+   "when": 37.2,
+   "row": 4,
+   "role": "The peaceful king",
+   "summary": "In his reign the realm flourishes in peace, with laws and customs. He moves the Muses from Helicon to Coimbra and founds a school there.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Denis_of_Portugal",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "fernando1",
+   "name": "Fernando I",
+   "greek": "",
+   "icon": "crown",
+   "when": 40.8,
+   "row": 0,
+   "role": "The weak king",
+   "summary": "Camões blames his idle rule and his passion for Leonor for nearly ruining the realm when Castile invaded. He is the son of the harsh Pedro.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ferdinand_I_of_Portugal",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "lianor",
+   "name": "Leonor Teles",
+   "greek": "",
+   "icon": "queen-crown",
+   "when": 45.0,
+   "row": 3,
+   "role": "The queen who calls in Castile",
+   "summary": "Fernando takes her from her husband and marries her. After the people kill her lover the Count she asks Castile to invade.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Leonor_Teles",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "beatriz",
+   "name": "Beatriz",
+   "greek": "",
+   "icon": "queen-crown",
+   "when": 45.8,
+   "row": 6,
+   "role": "Heiress claimed by Castile",
+   "summary": "Fernando’s daughter is married to the Castilian king, who claims the throne through her. This is the cause of the war that ends at Aljubarrota.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Beatrice_of_Portugal,_Queen_of_Castile",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "almada",
+   "name": "Antão Vasques de Almada",
+   "greek": "",
+   "icon": "spears",
+   "when": 47.0,
+   "row": 2,
+   "role": "Captain of the left wing",
+   "summary": "At Aljubarrota he commands the left wing of João’s army. Camões says he was later made Count of Abrantes.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "duarte",
+   "name": "Duarte",
+   "greek": "",
+   "icon": "crown",
+   "when": 49.8,
+   "row": 5,
+   "role": "The king of the sad reign",
+   "summary": "Camões says his time was not as happy as his father’s. His brother Fernando was taken captive in his reign.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Edward,_King_of_Portugal",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "fernando-santo",
+   "name": "The Holy Prince Fernando",
+   "greek": "",
+   "icon": "kneeling",
+   "when": 52.4,
+   "row": 1,
+   "role": "Prince who stays a captive",
+   "summary": "He gives himself to the Saracens so that the besieged Portuguese can go free, and spends his life as a slave for love of his country. Camões compares him with Codrus and Regulus.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ferdinand,_the_Holy_Prince",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "henrique-nav",
+   "name": "Prince Henry the Navigator",
+   "greek": "",
+   "icon": "galley",
+   "when": 66.8,
+   "row": 4,
+   "role": "Starter of the discoveries",
+   "summary": "Camões says he was the first to open the sea beyond the known coast, and shows him as the first to enter the gates of Ceuta. He is João’s son.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Prince_Henry_the_Navigator",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "infante-pedro",
+   "name": "Infante Pedro",
+   "greek": "",
+   "icon": "galley",
+   "when": 116.6,
+   "row": 0,
+   "role": "Brother of Henry, famed in Germany",
+   "summary": "Painted among the heroes, he is the son of João whose fame is to be left in Germany, in contrast to his brother Henry, who is celebrated on the sea.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "sebastiao",
+   "name": "King Sebastian",
+   "greek": "",
+   "icon": "crown",
+   "when": 0.0,
+   "row": 3,
+   "role": "The young king, dedicatee of the poem",
+   "summary": "Camões opens by dedicating the poem to him, and in the last stanzas gives him advice about honouring his soldiers and taking counsel from the experienced.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Sebastian_of_Portugal",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "fuas",
+   "name": "Dom Fuas Roupinho",
+   "greek": "",
+   "icon": "galley",
+   "when": 104.0,
+   "row": 6,
+   "role": "First sea victory",
+   "summary": "Camões praises him as the winner of the first Portuguese sea battle, burning the Moorish galleys near Cape Spartel, and says he died fighting.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Fuas_Roupinho",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "giraldo",
+   "name": "Giraldo the Fearless",
+   "greek": "",
+   "icon": "daggers",
+   "when": 32.4,
+   "row": 2,
+   "role": "Taker of Évora",
+   "summary": "He takes Évora by night with a trick, killing the watchmen. The city’s coat of arms still shows a knight with two heads.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Geraldo_Geraldes",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "teotonio",
+   "name": "Prior Teotónio",
+   "greek": "",
+   "icon": "sword-brandish",
+   "when": 106.0,
+   "row": 5,
+   "role": "Warrior-priest of Santarém",
+   "summary": "He takes Arronches in revenge for Leiria, and is the first to climb the walls of Santarém and raise the banner.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Theotonius_of_Coimbra",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "mem-moniz",
+   "name": "Mem Moniz",
+   "greek": "",
+   "icon": "sword-brandish",
+   "when": 106.8,
+   "row": 1,
+   "role": "Standard-breaker",
+   "summary": "In Sancho’s battle he kills the Moorish standard-bearer and brings down the banner.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "mateus",
+   "name": "Bishop Mateus",
+   "greek": "",
+   "icon": "laurels",
+   "when": 108.0,
+   "row": 4,
+   "role": "Bishop of Lisbon",
+   "summary": "At Alcácer do Sal the Moorish kings of Córdoba and Seville are broken, and the town surrenders to the bishop of Lisbon, whom Camões crowns with the palm.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "paio-correia",
+   "name": "Paio Correia",
+   "greek": "",
+   "icon": "sword-brandish",
+   "when": 112.2,
+   "row": 0,
+   "role": "Conqueror of the Algarve",
+   "summary": "A master who came down from Castile and takes the Moorish towns of the Algarve, including Silves, with cunning and courage, avenging seven hunters at Tavira.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "landroal",
+   "name": "Pêro Rodrigues of Landroal",
+   "greek": "",
+   "icon": "stone-spear",
+   "when": 113.0,
+   "row": 3,
+   "role": "Captain who frees a friend",
+   "summary": "In the wars of João he beats the Castilian knights and takes back their stolen cattle, and fights again to free a friend imprisoned for his loyalty.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "gil-fernandes",
+   "name": "Gil Fernandes of Elvas",
+   "greek": "",
+   "icon": "stone-spear",
+   "when": 115.8,
+   "row": 6,
+   "role": "Avenger of Xerez",
+   "summary": "He punishes a faithless enemy who broke an oath, plunders the fields of Xerez, and floods them almost with Castilian blood.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "rui-pereira",
+   "name": "Rui Pereira",
+   "greek": "",
+   "icon": "bordered-shield",
+   "when": 115.0,
+   "row": 2,
+   "role": "Shield of the galleys",
+   "summary": "Camões points to him as the man who with his own body makes a shield in front of the galleys.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "viriato",
+   "name": "Viriathus",
+   "greek": "",
+   "icon": "spears",
+   "when": 102.0,
+   "row": 5,
+   "role": "Shepherd who beat Rome",
+   "summary": "A shepherd, better with the lance than the crook, who defeated Roman armies. Gama says Rome could only win by treachery. Camões makes him the earlier model for the Portuguese.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Viriathus",
+   "tags": [
+    "historical",
+    "hero"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "sertorio",
+   "name": "Sertorius",
+   "greek": "",
+   "icon": "deer",
+   "when": 102.8,
+   "row": 1,
+   "role": "Roman rebel with a fawn",
+   "summary": "A Roman exile who rose against his own country with the Lusitanians, and used a prophetic fawn as his sign. Camões places his seat at Évora.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Quintus_Sertorius",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "lancaster",
+   "name": "The Duke of Lancaster",
+   "greek": "",
+   "icon": "crown",
+   "when": 89.0,
+   "row": 4,
+   "role": "Advises the ladies, names the twelve",
+   "summary": "An English lord who once fought beside the Portuguese against Castile. He tells the ladies to ask the Portuguese for help and names twelve of them. In the end he receives the winners with feasts.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/John_of_Gaunt",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "damas-inglesas",
+   "name": "The insulted English ladies",
+   "greek": "",
+   "icon": "queen-crown",
+   "when": 87.8,
+   "row": 0,
+   "role": "Twelve ladies who need champions",
+   "summary": "Slandered at court, the twelve ladies cannot find English defenders. They write to the Portuguese knights.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "magrico",
+   "name": "Magriço",
+   "greek": "",
+   "icon": "sword-brandish",
+   "when": 91.0,
+   "row": 3,
+   "role": "The knight who arrives alone",
+   "summary": "One of the twelve, who wishes to see strange lands, so he goes overland and arrives just before the tournament to join his companions. Later he stays abroad and serves the Countess of Flanders.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical",
+    "hero"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "veloso",
+   "name": "Fernão Veloso",
+   "greek": "",
+   "icon": "walking-boot",
+   "when": 69.0,
+   "row": 6,
+   "role": "Adventurer who tells the Twelve",
+   "summary": "He goes inland near the Cape and has to be rescued from a crowd of angry men, then jokes about the hill. In Canto 6 the sailors ask him to tell a story of war, and he tells of the Twelve of England.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "nicolau-coelho",
+   "name": "Nicolau Coelho",
+   "greek": "",
+   "icon": "sailboat",
+   "when": 57.8,
+   "row": 2,
+   "role": "Captain, Gama’s companion",
+   "summary": "A sailor of long suffering and good counsel, who volunteers with Paulo da Gama. His boat hurries to rescue Veloso on the shore.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Nicolau_Coelho",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "leonardo",
+   "name": "Leonardo",
+   "greek": "",
+   "icon": "heart-wings",
+   "when": 119.4,
+   "row": 5,
+   "role": "Soldier who gets a nymph",
+   "summary": "A cheerful soldier who warns the others that love is not for the sea, but on the Island of Love he tries his luck with the nymph Efire.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "efire",
+   "name": "Efire",
+   "greek": "",
+   "icon": "woman-elf-face",
+   "when": 122.0,
+   "row": 1,
+   "role": "Nymph of the Island of Love",
+   "summary": "One of the sea nymphs who is caught by a Portuguese sailor on the island.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "alvaro-diogo",
+   "name": "Álvaro and Diogo",
+   "greek": "",
+   "icon": "person",
+   "when": 117.4,
+   "row": 4,
+   "role": "Left in Calicut to sell goods",
+   "summary": "Two men left with the Catual to sell the fleet’s goods. The goods are the price of Gama’s freedom.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "regedor-moc",
+   "name": "The Governor of Mozambique",
+   "greek": "",
+   "icon": "crown",
+   "when": 5.0,
+   "row": 0,
+   "role": "Ruler who plays false",
+   "summary": "The ruler of the island first takes the Portuguese for Turks and comes aboard with gifts, then, when he learns they are Christians, plots against them with Bacchus’s help.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "piloto-moc",
+   "name": "The false pilot",
+   "greek": "",
+   "icon": "sailboat",
+   "when": 9.0,
+   "row": 3,
+   "role": "Sent to lead the fleet into a trap",
+   "summary": "The Moorish pilot who promises to guide Gama to India, but plans to lead the fleet to Mombasa, where an ambush waits.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "rei-mombaca",
+   "name": "The King of Mombasa",
+   "greek": "",
+   "icon": "crown",
+   "when": 15.2,
+   "row": 6,
+   "role": "Plots the ambush",
+   "summary": "He welcomes the fleet with words of peace while planning to catch it. Venus’s nymphs push the ships back off the bar, and Mercury’s dream warns Gama.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "catual",
+   "name": "The Catual",
+   "greek": "",
+   "icon": "scales",
+   "when": 97.8,
+   "row": 2,
+   "role": "Calicut official who hosts Gama",
+   "summary": "He leads Gama to the Zamorin, then asks Paulo to explain the figures painted on the ships. Later he holds Gama prisoner until the goods are brought ashore, which shows that greed rules him.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "perimal",
+   "name": "Perimal",
+   "greek": "",
+   "icon": "imperial-crown",
+   "when": 95.0,
+   "row": 5,
+   "role": "Last emperor of Malabar",
+   "summary": "Monçaide tells how Perimal, the last king of all Malabar, became a Muslim and left for the Prophet’s tomb, after dividing the land among his men. He gave Calicut to a favourite youth, the first Zamorin.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "oceano",
+   "name": "Oceanus",
+   "greek": "",
+   "icon": "waves",
+   "when": 76.6,
+   "row": 1,
+   "role": "Father of the sea gods",
+   "summary": "Comes to Neptune’s hall with his children at the council that Bacchus asks for, to decide the fate of the fleet.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Oceanus",
+   "tags": [
+    "deity"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "nereu",
+   "name": "Nereus",
+   "greek": "",
+   "icon": "waves",
+   "when": 11.0,
+   "row": 4,
+   "role": "Father of the nymphs of the sea",
+   "summary": "His daughters, the white nymphs, escort the fleet and, when Venus calls, they hold back Gama’s ship at Mombasa. He comes to Neptune’s council with his wife Doris.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Nereus",
+   "tags": [
+    "deity"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "proteu",
+   "name": "Proteus",
+   "greek": "",
+   "icon": "sea-serpent",
+   "when": 84.4,
+   "row": 0,
+   "role": "Prophet cut off by the uproar",
+   "summary": "The sea prophet wants to speak at Neptune’s council, perhaps to give a prophecy, but the gods are too angry, and Tethys cuts him off.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Proteus",
+   "tags": [
+    "deity",
+    "muse"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "anfitrite",
+   "name": "Amphitrite",
+   "greek": "",
+   "icon": "trident",
+   "when": 77.4,
+   "row": 3,
+   "role": "Wife of Neptune",
+   "summary": "The queen of the sea comes to the council with a dolphin, who once persuaded her to marry Neptune.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Amphitrite",
+   "tags": [
+    "deity"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "tritao",
+   "name": "Triton",
+   "greek": "",
+   "icon": "nautilus-shell",
+   "when": 72.4,
+   "row": 6,
+   "role": "Herald of Neptune",
+   "summary": "Neptune sends him to call the gods of the sea. He blows on his huge twisted shell, and the sound carries over the whole ocean. Earlier he carries Dione on his shoulders to fight the Moors’ ships.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Triton_(mythology)",
+   "tags": [
+    "deity"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "ino",
+   "name": "Ino (Leucothea)",
+   "greek": "",
+   "icon": "baby-face",
+   "when": 79.4,
+   "row": 2,
+   "role": "Sea goddess with her son",
+   "summary": "Camões shows her coming to the council with her young son. She had fled the madness of Athamas and became a sea goddess.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ino_(mythology)",
+   "tags": [
+    "deity"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "boreas",
+   "name": "Boreas",
+   "greek": "",
+   "icon": "whirlwind",
+   "when": 83.6,
+   "row": 5,
+   "role": "North wind",
+   "summary": "One of the winds that Aeolus is told to unleash against the fleet. The nymph Orithyia, whom he loves, calms him in Venus’s plan.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Boreas",
+   "tags": [
+    "deity"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "noto",
+   "name": "Notus",
+   "greek": "",
+   "icon": "whirlwind",
+   "when": 91.8,
+   "row": 1,
+   "role": "South wind",
+   "summary": "Another of the winds in the storm. The nymph Galatea, who has long watched him, quiets him with her love.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Notus",
+   "tags": [
+    "deity"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "oritia",
+   "name": "Orithyia",
+   "greek": "",
+   "icon": "woman-elf-face",
+   "when": 93.0,
+   "row": 4,
+   "role": "Nymph who calms Boreas",
+   "summary": "One of Venus’s nymphs. She tells Boreas she will not believe his love while he is so violent, and he gives in.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Orithyia",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "galateia",
+   "name": "Galatea",
+   "greek": "",
+   "icon": "woman-elf-face",
+   "when": 93.8,
+   "row": 0,
+   "role": "Nymph who calms Notus",
+   "summary": "In the same plan, Galatea tells the south wind Notus that she has long watched him, and he is struck dumb with happiness.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Galatea_(mythology)",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "sirena",
+   "name": "The Siren",
+   "greek": "",
+   "icon": "harp",
+   "when": 124.8,
+   "row": 3,
+   "role": "Singer at Tethys’s banquet",
+   "summary": "An angelic Siren, one of Tethys’s nymphs, sings the future deeds of Portuguese captains in the East. Her song fills the last stanzas of the poem.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Siren_(mythology)",
+   "tags": [
+    "deity",
+    "muse"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "pacheco",
+   "name": "Duarte Pacheco",
+   "greek": "",
+   "icon": "galley",
+   "when": 125.6,
+   "row": 6,
+   "role": "Hero of Cochin",
+   "summary": "The Siren calls him the Lusitanian Achilles, who will sail from Belém.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Duarte_Pacheco_Pereira",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "almeida",
+   "name": "Francisco de Almeida",
+   "greek": "",
+   "icon": "galley",
+   "when": 126.8,
+   "row": 2,
+   "role": "First viceroy of India",
+   "summary": "The first viceroy, angry like a bull. He sacks Dabul and breaks the fleets of Melique Iaz and Mir Hocém at Diu. His end is dark: savage men kill him at the Cape.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Francisco_de_Almeida",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "tristao-cunha",
+   "name": "Tristão da Cunha",
+   "greek": "",
+   "icon": "galley",
+   "when": 127.6,
+   "row": 5,
+   "role": "Captain of the southern seas",
+   "summary": "The Siren sings of the light of his name over the Austral islands and the coast called Saint Lawrence, and the cities of Lamu, Oja and Brava.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Tristão_da_Cunha_(explorer)",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "albuquerque",
+   "name": "Afonso de Albuquerque",
+   "greek": "",
+   "icon": "galley",
+   "when": 128.8,
+   "row": 1,
+   "role": "Conqueror of Hormuz",
+   "summary": "In the prophecy he will tame the Persians of Hormuz, and Gerum, Muscat and Qalhat will fall. Bahrain, rich in pearls, will pay tribute.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Afonso_de_Albuquerque",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "lopo-soares",
+   "name": "Lopo Soares",
+   "greek": "",
+   "icon": "galley",
+   "when": 129.6,
+   "row": 4,
+   "role": "Governor of India",
+   "summary": "The Siren sings that Medina, Mecca and Jeddah will fear his banners, and that Ceylon will pay tribute when he raises the flag at Colombo.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Lopo_Soares_de_Albergaria",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "sequeira",
+   "name": "Diogo Lopes de Sequeira",
+   "greek": "",
+   "icon": "galley",
+   "when": 130.8,
+   "row": 0,
+   "role": "Captain of the Red Sea",
+   "summary": "He will part the Eritrean waves, see Massawa with its cisterns, and discover far islands.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Diogo_Lopes_de_Sequeira",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "meneses",
+   "name": "Meneses",
+   "greek": "",
+   "icon": "galley",
+   "when": 131.6,
+   "row": 3,
+   "role": "Governor who punishes Hormuz",
+   "summary": "He will punish Hormuz and double its tribute. His sword is better known in Africa than in India.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Duarte_de_Meneses",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "henrique-meneses",
+   "name": "Henrique de Meneses",
+   "greek": "",
+   "icon": "galley",
+   "when": 132.4,
+   "row": 6,
+   "role": "Young and wise governor",
+   "summary": "Another Meneses, wise beyond his years, who will defeat the Malabars and destroy Panane and Coulete. The Siren also praises his victory over greed and lust.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Henrique_de_Meneses",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "mascarenhas",
+   "name": "Pedro Mascarenhas",
+   "greek": "",
+   "icon": "galley",
+   "when": 133.6,
+   "row": 2,
+   "role": "Governor who beats Bintan",
+   "summary": "In the kingdom of Bintan he will avenge a thousand years of injuries to Malacca in one day. But the greed of India will cost him unjustly.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Pedro_Mascarenhas",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "sampaio",
+   "name": "Lopo Vaz de Sampaio",
+   "greek": "",
+   "icon": "galley",
+   "when": 134.4,
+   "row": 5,
+   "role": "A thunderbolt at sea",
+   "summary": "A fierce lightning on the sea, who will do cruel work at Bacanor in Malabar.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Lopo_Vaz_de_Sampaio",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "heitor-silveira",
+   "name": "Heitor da Silveira",
+   "greek": "",
+   "icon": "galley",
+   "when": 135.6,
+   "row": 1,
+   "role": "Raider of the Gujarat coast",
+   "summary": "The fleet of Diu is broken by him, and he is said to do as much harm on the Cambay coast as Hector did to the Greeks.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Heitor_da_Silveira",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "nuno-cunha",
+   "name": "Nuno da Cunha",
+   "greek": "",
+   "icon": "galley",
+   "when": 136.4,
+   "row": 4,
+   "role": "Long-serving governor",
+   "summary": "Governor for a long time, he raises the towers of Chale and makes Bassein yield, though not without blood.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Nuno_da_Cunha",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "noronha",
+   "name": "Garcia de Noronha",
+   "greek": "",
+   "icon": "galley",
+   "when": 137.6,
+   "row": 0,
+   "role": "Governor of Diu’s siege",
+   "summary": "Under him the Turks (Rumes) at Diu are driven away. Death takes him while a branch of Gama’s family is being tried in the government.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Garcia_de_Noronha",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "cristovao-gama",
+   "name": "Cristóvão da Gama",
+   "greek": "",
+   "icon": "galley",
+   "when": 140.4,
+   "row": 3,
+   "role": "Gama’s son",
+   "summary": "In the Siren’s last prophecy, Gama’s own son will win fame fighting the Turks in a distant land, but cannot escape his end.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Cristóvão_da_Gama",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  },
+  {
+   "id": "magalhaes",
+   "name": "Fernão de Magalhães",
+   "greek": "",
+   "icon": "galley",
+   "when": 141.2,
+   "row": 6,
+   "role": "Circumnavigator",
+   "summary": "In Tethys’s vision of the New World, he will follow the coast of the great western land, seeking its farthest part. He will be Portuguese in deed, says Camões, but not in loyalty.",
+   "ancient": "Camões, Os Lusíadas",
+   "wikipedia": "https://en.wikipedia.org/wiki/Ferdinand_Magellan",
+   "tags": [
+    "historical"
+   ],
+   "thread": "lusiadas"
+  }
+ ],
+ "nodes": {
+  "zeus": [
+   11.8,
+   0
+  ],
+  "ares": [
+   7.0,
+   2
+  ],
+  "aphrodite": [
+   19.4,
+   2
+  ],
+  "dionysus": [
+   14.4,
+   4
+  ],
+  "luso": [
+   20.2,
+   4
+  ],
+  "hermes": [
+   21.4,
+   1
+  ],
+  "calliope": [
+   1.6,
+   1
+  ],
+  "aeneas": [
+   6.2,
+   6
+  ],
+  "odysseus": [
+   18.6,
+   6
+  ],
+  "adamastor": [
+   69.8,
+   2
+  ],
+  "poseidon": [
+   73.2,
+   1
+  ],
+  "aeolus": [
+   85.6,
+   4
+  ],
+  "eros": [
+   118.6,
+   1
+  ],
+  "thetis": [
+   138.4,
+   2
+  ],
+  "hephaestus": [
+   0.8,
+   5
+  ],
+  "athena": [
+   99.4,
+   0
+  ],
+  "apollo": [
+   38.0,
+   6
+  ],
+  "heracles": [
+   55.8,
+   1
+  ],
+  "prometheus": [
+   62.0,
+   4
+  ],
+  "phaethon": [
+   62.8,
+   2
+  ],
+  "daedalus": [
+   65.6,
+   6
+  ],
+  "icarus": [
+   64.8,
+   3
+  ],
+  "glaucus": [
+   80.2,
+   5
+  ]
+ },
+ "connections": [
+  {
+   "from": "zeus",
+   "to": "vasco",
+   "type": "help",
+   "label": "protects",
+   "text": "Jupiter decrees that the Portuguese will win glory in the East."
+  },
+  {
+   "from": "aphrodite",
+   "to": "vasco",
+   "type": "help",
+   "label": "protects",
+   "text": "Venus loves the Portuguese, who remind her of the Romans, and defends them."
+  },
+  {
+   "from": "ares",
+   "to": "aphrodite",
+   "type": "help",
+   "label": "supports",
+   "text": "Mars backs Venus in the council of the gods."
+  },
+  {
+   "from": "dionysus",
+   "to": "vasco",
+   "type": "conflict",
+   "label": "opposes",
+   "text": "Bacchus fears that the Portuguese will take the glory he won in India."
+  },
+  {
+   "from": "dionysus",
+   "to": "aphrodite",
+   "type": "conflict",
+   "label": "opposes",
+   "text": "In Os Lusíadas, Bacchus and Venus take opposite sides."
+  },
+  {
+   "from": "dionysus",
+   "to": "luso",
+   "type": "help",
+   "label": "is companion of",
+   "text": "Camões makes Luso a companion of Bacchus."
+  },
+  {
+   "from": "luso",
+   "to": "vasco",
+   "type": "kin",
+   "label": "ancestor of",
+   "text": "Luso is the legendary father of the Lusitanians, the Portuguese."
+  },
+  {
+   "from": "dionysus",
+   "to": "poseidon",
+   "type": "help",
+   "label": "asks for a storm from",
+   "text": "Bacchus asks Neptune to wreck the fleet."
+  },
+  {
+   "from": "poseidon",
+   "to": "aeolus",
+   "type": "help",
+   "label": "commands",
+   "text": "Neptune's council lets the winds loose on the fleet."
+  },
+  {
+   "from": "poseidon",
+   "to": "vasco",
+   "type": "conflict",
+   "label": "sends a storm against",
+   "text": "The sea gods are persuaded to wreck the fleet."
+  },
+  {
+   "from": "aphrodite",
+   "to": "eros",
+   "type": "parent",
+   "label": "mother of",
+   "text": "Venus sends Cupid to wound the nymphs with love."
+  },
+  {
+   "from": "aphrodite",
+   "to": "zeus",
+   "type": "help",
+   "label": "pleads with",
+   "text": "In Canto II Venus begs Jupiter to keep his promise to the Portuguese."
+  },
+  {
+   "from": "zeus",
+   "to": "hermes",
+   "type": "help",
+   "label": "sends",
+   "text": "Jupiter sends Mercury to guide the fleet to a friendly port."
+  },
+  {
+   "from": "hermes",
+   "to": "vasco",
+   "type": "help",
+   "label": "guides",
+   "text": "Mercury warns Vasco in a dream and leads him to Melinde."
+  },
+  {
+   "from": "melinde",
+   "to": "vasco",
+   "type": "help",
+   "label": "welcomes",
+   "text": "The king of Melinde welcomes the fleet and asks to hear its story."
+  },
+  {
+   "from": "manuel",
+   "to": "vasco",
+   "type": "help",
+   "label": "sends out",
+   "text": "King Manuel chooses Vasco to lead the voyage to India."
+  },
+  {
+   "from": "afonso",
+   "to": "joao",
+   "type": "kin",
+   "label": "ancestor of",
+   "text": "Afonso Henriques founded the kingdom that João later saves at Aljubarrota."
+  },
+  {
+   "from": "pedro",
+   "to": "ines",
+   "type": "love",
+   "label": "loves",
+   "text": "Pedro's love for Inês is the great love story of Canto III."
+  },
+  {
+   "from": "afonso4",
+   "to": "ines",
+   "type": "conflict",
+   "label": "has her killed",
+   "text": "The old king, urged by his advisers, has Inês put to death."
+  },
+  {
+   "from": "afonso4",
+   "to": "pedro",
+   "type": "parent",
+   "label": "father of",
+   "text": "Afonso IV is the father of Prince Pedro."
+  },
+  {
+   "from": "pedro",
+   "to": "joao",
+   "type": "parent",
+   "label": "father of",
+   "text": "Pedro was the father of João, the future king of Aljubarrota."
+  },
+  {
+   "from": "nuno",
+   "to": "joao",
+   "type": "help",
+   "label": "serves",
+   "text": "Nuno Álvares is João's commander in the war against Castile."
+  },
+  {
+   "from": "restelo",
+   "to": "vasco",
+   "type": "conflict",
+   "label": "condemns the voyage of",
+   "text": "On the shore at Lisbon, an old man curses the greed that sends men to die far away."
+  },
+  {
+   "from": "adamastor",
+   "to": "vasco",
+   "type": "conflict",
+   "label": "threatens",
+   "text": "At the Cape the giant warns that the Portuguese will pay for sailing past him."
+  },
+  {
+   "from": "adamastor",
+   "to": "thetis",
+   "type": "love",
+   "label": "loves",
+   "text": "In Camões, the giant loves Thetis and is tricked."
+  },
+  {
+   "from": "zeus",
+   "to": "adamastor",
+   "type": "conflict",
+   "label": "punished",
+   "text": "Adamastor was one of the giants who made war on heaven."
+  },
+  {
+   "from": "thetis",
+   "to": "vasco",
+   "type": "help",
+   "label": "welcomes",
+   "text": "Thetis welcomes Vasco on the island and shows him the universe."
+  },
+  {
+   "from": "thetis",
+   "to": "nymphs",
+   "type": "help",
+   "label": "leads",
+   "text": "Thetis leads the nymphs who welcome the sailors."
+  },
+  {
+   "from": "eros",
+   "to": "nymphs",
+   "type": "help",
+   "label": "wounds with love",
+   "text": "Cupid's arrows make the nymphs fall in love with the sailors."
+  },
+  {
+   "from": "aphrodite",
+   "to": "nymphs",
+   "type": "help",
+   "label": "makes an island for",
+   "text": "Venus raises the Island of Love as a reward for the sailors."
+  },
+  {
+   "from": "camoes",
+   "to": "vasco",
+   "type": "help",
+   "label": "sings of",
+   "text": "Camões tells of Vasco's voyage instead of the old tales of Troy."
+  },
+  {
+   "from": "calliope",
+   "to": "camoes",
+   "type": "help",
+   "label": "inspires",
+   "text": "Camões calls on Calliope, the muse of epic poetry, for help."
+  },
+  {
+   "from": "tagides",
+   "to": "camoes",
+   "type": "help",
+   "label": "inspire",
+   "text": "Camões asks the nymphs of his own river for a grand style."
+  },
+  {
+   "from": "vasco",
+   "to": "odysseus",
+   "type": "then",
+   "label": "outdoes",
+   "text": "The poem boasts that the Portuguese voyage outshines the voyages of Odysseus."
+  },
+  {
+   "from": "vasco",
+   "to": "aeneas",
+   "type": "then",
+   "label": "outdoes",
+   "text": "It claims the same over Aeneas and his wanderings."
+  },
+  {
+   "from": "dionysus",
+   "to": "zamorin",
+   "type": "help",
+   "label": "sways",
+   "text": "In Calicut, Bacchus turns Moorish priests and officials against the Portuguese."
+  },
+  {
+   "from": "zamorin",
+   "to": "vasco",
+   "type": "conflict",
+   "label": "holds back",
+   "text": "The Zamorin's court delays Vasco and doubts his goodwill."
+  },
+  {
+   "from": "moncaide",
+   "to": "vasco",
+   "type": "help",
+   "label": "warns",
+   "text": "Monçaide warns Vasco of the plots against him."
+  },
+  {
+   "from": "paulo",
+   "to": "vasco",
+   "type": "kin",
+   "label": "brother of",
+   "text": "Paulo commands a ship of the fleet beside his brother."
+  },
+  {
+   "from": "henrique",
+   "to": "teresa",
+   "type": "love",
+   "label": "husband of",
+   "text": "Count Henry is married to Teresa, the daughter of the Castilian king."
+  },
+  {
+   "from": "henrique",
+   "to": "afonso",
+   "type": "parent",
+   "label": "father of",
+   "text": "Their son Afonso is the first king of Portugal."
+  },
+  {
+   "from": "teresa",
+   "to": "afonso",
+   "type": "conflict",
+   "label": "fights her son",
+   "text": "Teresa keeps the land from her son, and is beaten by him at Guimarães."
+  },
+  {
+   "from": "egas-moniz",
+   "to": "afonso",
+   "type": "help",
+   "label": "tutor of",
+   "text": "Egas saves the young Afonso from the siege at Guimarães by giving his own word."
+  },
+  {
+   "from": "egas-moniz",
+   "to": "rei-castela",
+   "type": "help",
+   "label": "offers his life to",
+   "text": "Egas offers the Castilian king his own life and family when Afonso will not submit."
+  },
+  {
+   "from": "rei-castela",
+   "to": "afonso",
+   "type": "conflict",
+   "label": "besieges",
+   "text": "The Castilian king besieges Afonso in Guimarães."
+  },
+  {
+   "from": "rei-castela",
+   "to": "teresa",
+   "type": "help",
+   "label": "avenges",
+   "text": "He comes to avenge the injury done to Teresa."
+  },
+  {
+   "from": "afonso",
+   "to": "sancho1",
+   "type": "parent",
+   "label": "father of",
+   "text": "The old Afonso sends his son Sancho to fight in the Alentejo."
+  },
+  {
+   "from": "sancho1",
+   "to": "miralmomini",
+   "type": "conflict",
+   "label": "holds off",
+   "text": "Sancho holds Santarém against the Miramolim."
+  },
+  {
+   "from": "sancho1",
+   "to": "dinis",
+   "type": "then",
+   "label": "grandfather line",
+   "text": "The line of Afonso continues through to Dinis."
+  },
+  {
+   "from": "afonso4",
+   "to": "dinis",
+   "type": "parent",
+   "label": "son of",
+   "text": "Afonso IV is the son of Dinis."
+  },
+  {
+   "from": "pedro",
+   "to": "fernando1",
+   "type": "parent",
+   "label": "father of",
+   "text": "The brave Pedro’s son is the weak Fernando."
+  },
+  {
+   "from": "fernando1",
+   "to": "lianor",
+   "type": "love",
+   "label": "takes",
+   "text": "Fernando takes Leonor from her husband and marries her."
+  },
+  {
+   "from": "lianor",
+   "to": "rei-castela",
+   "type": "help",
+   "label": "calls in",
+   "text": "After the Count’s death Leonor calls Castile to invade."
+  },
+  {
+   "from": "beatriz",
+   "to": "fernando1",
+   "type": "parent",
+   "label": "daughter of",
+   "text": "Beatriz is Fernando’s daughter, married to the Castilian king."
+  },
+  {
+   "from": "beatriz",
+   "to": "joao",
+   "type": "conflict",
+   "label": "claim against",
+   "text": "Castile claims the throne through Beatriz against João."
+  },
+  {
+   "from": "nuno",
+   "to": "almada",
+   "type": "help",
+   "label": "fights beside",
+   "text": "At Aljubarrota Nuno leads the right wing and Almada the left."
+  },
+  {
+   "from": "joao",
+   "to": "henrique-nav",
+   "type": "parent",
+   "label": "father of",
+   "text": "Henry is one of João’s sons."
+  },
+  {
+   "from": "joao",
+   "to": "infante-pedro",
+   "type": "parent",
+   "label": "father of",
+   "text": "Pedro is another of João’s sons."
+  },
+  {
+   "from": "joao",
+   "to": "duarte",
+   "type": "parent",
+   "label": "father of",
+   "text": "King Duarte succeeds his father João."
+  },
+  {
+   "from": "duarte",
+   "to": "fernando-santo",
+   "type": "kin",
+   "label": "brother of",
+   "text": "Fernando is captured in Duarte’s reign."
+  },
+  {
+   "from": "henrique-nav",
+   "to": "manuel",
+   "type": "then",
+   "label": "began what Manuel finished",
+   "text": "Henry’s discoveries lead to Manuel’s voyage to India."
+  },
+  {
+   "from": "sebastiao",
+   "to": "camoes",
+   "type": "help",
+   "label": "dedicatee of",
+   "text": "Camões dedicates his poem to the young King Sebastian."
+  },
+  {
+   "from": "sebastiao",
+   "to": "manuel",
+   "type": "then",
+   "label": "later king",
+   "text": "Sebastian rules after Manuel and the heroes of the East."
+  },
+  {
+   "from": "fuas",
+   "to": "afonso",
+   "type": "help",
+   "label": "serves",
+   "text": "Fuas wins the first sea battle in the king’s service."
+  },
+  {
+   "from": "giraldo",
+   "to": "afonso",
+   "type": "help",
+   "label": "takes Évora for",
+   "text": "Giraldo takes Évora by trick and gives it to Afonso."
+  },
+  {
+   "from": "teotonio",
+   "to": "afonso",
+   "type": "help",
+   "label": "fights for",
+   "text": "Prior Teotónio is first on the wall of Santarém."
+  },
+  {
+   "from": "mem-moniz",
+   "to": "sancho1",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Mem Moniz kills the standard-bearer in Sancho’s battle."
+  },
+  {
+   "from": "mateus",
+   "to": "afonso",
+   "type": "help",
+   "label": "bishop under",
+   "text": "Bishop Mateus takes Alcácer do Sal in Afonso’s wars."
+  },
+  {
+   "from": "paio-correia",
+   "to": "afonso",
+   "type": "then",
+   "label": "later conqueror of",
+   "text": "Paio Correia completes the conquest in the south that Afonso began."
+  },
+  {
+   "from": "landroal",
+   "to": "nuno",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Pêro Rodrigues fights in the same war as Nuno."
+  },
+  {
+   "from": "gil-fernandes",
+   "to": "nuno",
+   "type": "help",
+   "label": "fights beside",
+   "text": "Gil Fernandes fights in the same war as Nuno."
+  },
+  {
+   "from": "rui-pereira",
+   "to": "joao",
+   "type": "help",
+   "label": "serves",
+   "text": "Rui Pereira protects the galleys of João’s fleet."
+  },
+  {
+   "from": "viriato",
+   "to": "afonso",
+   "type": "then",
+   "label": "earlier hero",
+   "text": "Gama shows Viriathus first, then Afonso, as heroes of the same land."
+  },
+  {
+   "from": "sertorio",
+   "to": "viriato",
+   "type": "help",
+   "label": "joins",
+   "text": "Sertorius joins the Lusitanians against Rome."
+  },
+  {
+   "from": "lancaster",
+   "to": "joao",
+   "type": "help",
+   "label": "old ally of",
+   "text": "The Duke of Lancaster once fought beside the Portuguese against Castile."
+  },
+  {
+   "from": "damas-inglesas",
+   "to": "lancaster",
+   "type": "help",
+   "label": "ask help of",
+   "text": "The ladies ask Lancaster to find them champions."
+  },
+  {
+   "from": "magrico",
+   "to": "lancaster",
+   "type": "help",
+   "label": "chosen by",
+   "text": "Lancaster names Magriço among the twelve."
+  },
+  {
+   "from": "veloso",
+   "to": "vasco",
+   "type": "help",
+   "label": "sailor of",
+   "text": "Veloso goes ashore for Gama and has to be rescued."
+  },
+  {
+   "from": "veloso",
+   "to": "magrico",
+   "type": "then",
+   "label": "tells the story of",
+   "text": "Veloso tells the ship about the Twelve of England."
+  },
+  {
+   "from": "nicolau-coelho",
+   "to": "vasco",
+   "type": "help",
+   "label": "captain under",
+   "text": "Coelho joins Gama’s fleet and commands one of the ships."
+  },
+  {
+   "from": "leonardo",
+   "to": "efire",
+   "type": "love",
+   "label": "pursues",
+   "text": "On the island Leonardo tries his luck with Efire."
+  },
+  {
+   "from": "efire",
+   "to": "nymphs",
+   "type": "kin",
+   "label": "one of",
+   "text": "Efire is one of the nymphs of the island."
+  },
+  {
+   "from": "alvaro-diogo",
+   "to": "catual",
+   "type": "conflict",
+   "label": "left with",
+   "text": "Álvaro and Diogo stay with the Catual as the price for Gama’s freedom."
+  },
+  {
+   "from": "regedor-moc",
+   "to": "vasco",
+   "type": "conflict",
+   "label": "plots against",
+   "text": "The Mozambique ruler plots to seize Gama’s men."
+  },
+  {
+   "from": "regedor-moc",
+   "to": "dionysus",
+   "type": "help",
+   "label": "helped by",
+   "text": "Bacchus, disguised, urges the ruler on."
+  },
+  {
+   "from": "piloto-moc",
+   "to": "regedor-moc",
+   "type": "help",
+   "label": "sent by",
+   "text": "The ruler sends a false pilot to Gama."
+  },
+  {
+   "from": "piloto-moc",
+   "to": "vasco",
+   "type": "conflict",
+   "label": "tries to mislead",
+   "text": "The pilot offers to guide Gama but means to lead him into a trap."
+  },
+  {
+   "from": "rei-mombaca",
+   "to": "vasco",
+   "type": "conflict",
+   "label": "plots against",
+   "text": "The Mombasa king plans to seize Gama’s ships."
+  },
+  {
+   "from": "rei-mombaca",
+   "to": "hermes",
+   "type": "conflict",
+   "label": "exposed by",
+   "text": "Mercury’s dream warns Gama of the king’s ambush."
+  },
+  {
+   "from": "catual",
+   "to": "zamorin",
+   "type": "help",
+   "label": "official of",
+   "text": "The Catual serves the Zamorin."
+  },
+  {
+   "from": "catual",
+   "to": "vasco",
+   "type": "conflict",
+   "label": "holds",
+   "text": "The Catual keeps Gama on shore until the goods come."
+  },
+  {
+   "from": "catual",
+   "to": "paulo",
+   "type": "help",
+   "label": "hosts",
+   "text": "The Catual visits the ships and asks Paulo to explain the figures painted on the flags."
+  },
+  {
+   "from": "perimal",
+   "to": "zamorin",
+   "type": "parent",
+   "label": "first of the line",
+   "text": "Perimal gave Calicut to the first Zamorin."
+  },
+  {
+   "from": "perimal",
+   "to": "moncaide",
+   "type": "then",
+   "label": "told by",
+   "text": "Monçaide tells Gama the story of Perimal."
+  },
+  {
+   "from": "oceano",
+   "to": "poseidon",
+   "type": "help",
+   "label": "sea council with",
+   "text": "Oceanus sits at the council in Neptune’s hall."
+  },
+  {
+   "from": "nereu",
+   "to": "poseidon",
+   "type": "help",
+   "label": "sea council with",
+   "text": "Nereus is one of the sea gods in Neptune’s council."
+  },
+  {
+   "from": "nereu",
+   "to": "nymphs",
+   "type": "parent",
+   "label": "father of",
+   "text": "His daughters are the nymphs."
+  },
+  {
+   "from": "proteu",
+   "to": "thetis",
+   "type": "conflict",
+   "label": "silenced by",
+   "text": "Tethys stops Proteus from speaking."
+  },
+  {
+   "from": "anfitrite",
+   "to": "poseidon",
+   "type": "love",
+   "label": "wife of",
+   "text": "Amphitrite is Neptune’s queen."
+  },
+  {
+   "from": "tritao",
+   "to": "poseidon",
+   "type": "help",
+   "label": "herald of",
+   "text": "Neptune sends Triton to call the sea gods."
+  },
+  {
+   "from": "ino",
+   "to": "poseidon",
+   "type": "help",
+   "label": "guest of",
+   "text": "Ino and her son join the council in Neptune’s hall."
+  },
+  {
+   "from": "glaucus",
+   "to": "poseidon",
+   "type": "help",
+   "label": "guest of",
+   "text": "Glaucus comes to Neptune’s council."
+  },
+  {
+   "from": "boreas",
+   "to": "aeolus",
+   "type": "help",
+   "label": "released by",
+   "text": "Aeolus is told to loose Boreas and the winds on the fleet."
+  },
+  {
+   "from": "noto",
+   "to": "aeolus",
+   "type": "help",
+   "label": "released by",
+   "text": "Notus is one of the winds Aeolus is to unleash."
+  },
+  {
+   "from": "oritia",
+   "to": "boreas",
+   "type": "love",
+   "label": "calms",
+   "text": "Orithyia speaks softly to Boreas and he yields."
+  },
+  {
+   "from": "oritia",
+   "to": "aphrodite",
+   "type": "help",
+   "label": "nymph of",
+   "text": "Venus sends her nymphs to calm the winds."
+  },
+  {
+   "from": "galateia",
+   "to": "noto",
+   "type": "love",
+   "label": "calms",
+   "text": "Galatea speaks to Notus and he falls silent."
+  },
+  {
+   "from": "galateia",
+   "to": "aphrodite",
+   "type": "help",
+   "label": "nymph of",
+   "text": "Galatea acts on Venus’s plan."
+  },
+  {
+   "from": "sirena",
+   "to": "thetis",
+   "type": "help",
+   "label": "nymph of",
+   "text": "The Siren sings at the banquet of Tethys."
+  },
+  {
+   "from": "sirena",
+   "to": "calliope",
+   "type": "then",
+   "label": "sings in her place",
+   "text": "The Siren’s song replaces the Muse as narrator of the future."
+  },
+  {
+   "from": "pacheco",
+   "to": "sirena",
+   "type": "then",
+   "label": "sung by",
+   "text": "The Siren sings of his future deeds."
+  },
+  {
+   "from": "almeida",
+   "to": "sirena",
+   "type": "then",
+   "label": "sung by",
+   "text": "The Siren sings of his future deeds."
+  },
+  {
+   "from": "tristao-cunha",
+   "to": "sirena",
+   "type": "then",
+   "label": "sung by",
+   "text": "The Siren sings of his future deeds."
+  },
+  {
+   "from": "albuquerque",
+   "to": "sirena",
+   "type": "then",
+   "label": "sung by",
+   "text": "The Siren sings of his future deeds."
+  },
+  {
+   "from": "lopo-soares",
+   "to": "sirena",
+   "type": "then",
+   "label": "sung by",
+   "text": "The Siren sings of his future deeds."
+  },
+  {
+   "from": "sequeira",
+   "to": "sirena",
+   "type": "then",
+   "label": "sung by",
+   "text": "The Siren sings of his future deeds."
+  },
+  {
+   "from": "meneses",
+   "to": "sirena",
+   "type": "then",
+   "label": "sung by",
+   "text": "The Siren sings of his future deeds."
+  },
+  {
+   "from": "henrique-meneses",
+   "to": "sirena",
+   "type": "then",
+   "label": "sung by",
+   "text": "The Siren sings of his future deeds."
+  },
+  {
+   "from": "mascarenhas",
+   "to": "sirena",
+   "type": "then",
+   "label": "sung by",
+   "text": "The Siren sings of his future deeds."
+  },
+  {
+   "from": "sampaio",
+   "to": "sirena",
+   "type": "then",
+   "label": "sung by",
+   "text": "The Siren sings of his future deeds."
+  },
+  {
+   "from": "heitor-silveira",
+   "to": "sirena",
+   "type": "then",
+   "label": "sung by",
+   "text": "The Siren sings of his future deeds."
+  },
+  {
+   "from": "nuno-cunha",
+   "to": "sirena",
+   "type": "then",
+   "label": "sung by",
+   "text": "The Siren sings of his future deeds."
+  },
+  {
+   "from": "noronha",
+   "to": "sirena",
+   "type": "then",
+   "label": "sung by",
+   "text": "The Siren sings of his future deeds."
+  },
+  {
+   "from": "cristovao-gama",
+   "to": "sirena",
+   "type": "then",
+   "label": "sung by",
+   "text": "The Siren sings of his future deeds."
+  },
+  {
+   "from": "magalhaes",
+   "to": "sirena",
+   "type": "then",
+   "label": "sung by",
+   "text": "The Siren sings of his future deeds."
+  },
+  {
+   "from": "cristovao-gama",
+   "to": "vasco",
+   "type": "parent",
+   "label": "son of",
+   "text": "Cristóvão is Vasco da Gama’s son."
+  },
+  {
+   "from": "almeida",
+   "to": "manuel",
+   "type": "help",
+   "label": "viceroy for",
+   "text": "Almeida goes east as Manuel’s first viceroy."
+  },
+  {
+   "from": "albuquerque",
+   "to": "almeida",
+   "type": "then",
+   "label": "after",
+   "text": "Albuquerque follows Almeida in the Indian government."
+  },
+  {
+   "from": "magalhaes",
+   "to": "thetis",
+   "type": "then",
+   "label": "shown by",
+   "text": "Tethys includes Magellan in her vision of the New World."
+  },
+  {
+   "from": "hephaestus",
+   "to": "zeus",
+   "type": "help",
+   "label": "forges the bolts of",
+   "text": "Vulcan makes Jupiter’s thunderbolts."
+  },
+  {
+   "from": "athena",
+   "to": "odysseus",
+   "type": "help",
+   "label": "patron of",
+   "text": "The goddess gives Ulysses his speech and a temple at Lisbon."
+  },
+  {
+   "from": "apollo",
+   "to": "calliope",
+   "type": "kin",
+   "label": "with the Muses at",
+   "text": "At Coimbra Apollo and the Muses guard the new school."
+  },
+  {
+   "from": "heracles",
+   "to": "vasco",
+   "type": "then",
+   "label": "labours compared with",
+   "text": "Gama’s task is compared to the labours of Hercules."
+  },
+  {
+   "from": "prometheus",
+   "to": "restelo",
+   "type": "then",
+   "label": "named by",
+   "text": "The Old Man blames Prometheus’s fire."
+  },
+  {
+   "from": "phaethon",
+   "to": "restelo",
+   "type": "then",
+   "label": "named by",
+   "text": "The Old Man names the youth who tried his father’s chariot."
+  },
+  {
+   "from": "daedalus",
+   "to": "restelo",
+   "type": "then",
+   "label": "named by",
+   "text": "The Old Man names the great Architect."
+  },
+  {
+   "from": "icarus",
+   "to": "daedalus",
+   "type": "parent",
+   "label": "son of",
+   "text": "Icarus flies with his father, the Architect."
+  }
+ ],
+ "hub": "vasco",
+ "scale": 1.3,
+ "palette": {
+  "light": {
+   "ground": "#e8eff1",
+   "panel": "#f6fafb",
+   "ink": "#12191c",
+   "soft": "#4f5f66",
+   "line": "#bfd0d6",
+   "clay": "#0b6f85",
+   "sea": "#6b4ba3",
+   "land": "#d8b673",
+   "seabg": "#0e2a3a"
+  },
+  "dark": {
+   "ground": "#0d1519",
+   "panel": "#142026",
+   "ink": "#e8f1f3",
+   "soft": "#9db6bd",
+   "line": "#274049",
+   "clay": "#3fb8cc",
+   "sea": "#a98be0",
+   "land": "#c9a45e",
+   "seabg": "#0a1d29"
+  }
+ },
+ "atlas": "atlas-lusiadas",
+ "notes": {
+  "zeus": {
+   "role": "Jupiter, ruler of the gods",
+   "text": "In the council of the gods at the start, Jupiter takes the Portuguese side and promises them an empire in the East. His speech decides the quarrel between Bacchus and Venus."
+  },
+  "ares": {
+   "role": "Mars, friend of the Portuguese",
+   "text": "Mars sides with Venus in the council, for he remembers the warlike Portuguese, and supports her plea to Jupiter."
+  },
+  "aphrodite": {
+   "role": "Venus, protector of the voyage",
+   "text": "Venus loves the Portuguese because they resemble the Romans, and she protects Vasco da Gama’s fleet. At the end she prepares the Island of Love as their reward."
+  },
+  "dionysus": {
+   "role": "Bacchus, enemy of the voyage",
+   "text": "Bacchus fears that the Portuguese will outshine his own fame in India, so he schemes against them in Mozambique, Mombasa and the great storm."
+  },
+  "luso": {
+   "role": "Companion of Bacchus, namer of Lusitania",
+   "text": "Camões makes Luso the one who gave Lusitania its name and Portugal its people, the Lusiads, ‘sons of Luso’, so the title of the poem itself points back to him."
+  },
+  "hermes": {
+   "role": "Mercury, messenger of Jupiter",
+   "text": "Jupiter sends Mercury to the fleet. He appears to Gama in a dream and warns him off Mombasa, then points the way to friendly Melinde."
+  },
+  "calliope": {
+   "role": "The muse of the poem",
+   "text": "Camões asks Calliope for a loud, high style fit for a heroic song, and calls on her again late in the poem, when he is tired and the world has little patience for him."
+  },
+  "aeneas": {
+   "role": "Model and rival",
+   "text": "Camões opens by saying that the voyage of the Portuguese outdoes the journeys of Aeneas and Ulysses, so the Roman hero is both a model and a rival."
+  },
+  "odysseus": {
+   "role": "Founder of Lisbon, in legend",
+   "text": "Ulysses is said to have founded Lisbon, called Olisipo from his name. Camões also places him among the voyagers surpassed by Gama."
+  },
+  "adamastor": {
+   "role": "Giant of the Cape",
+   "text": "Adamastor is Camões’s own giant of the Cape of Storms. He rises from the sea to warn the fleet, and tells how he was turned to stone for loving the sea nymph Thetis."
+  },
+  "poseidon": {
+   "role": "Neptune, who calls the sea gods",
+   "text": "Bacchus goes under the sea to Neptune’s hall and rouses the sea gods against Gama’s fleet. Neptune sends word to Aeolus to loose the winds."
+  },
+  "aeolus": {
+   "role": "Lord of the winds",
+   "text": "In the sea gods’ council in Canto 6, word is sent to Aeolus to unleash the winds against the fleet. Venus’s nymphs end the storm by winning the winds over with love."
+  },
+  "eros": {
+   "role": "Cupid, helper of the Island of Love",
+   "text": "Venus has Cupid shoot the sea nymphs with arrows of love, so that they turn to the sailors on the island."
+  },
+  "thetis": {
+   "role": "Tethys, queen of the Island of Love",
+   "text": "Camões’s Tethys is a sea goddess who welcomes Gama on the Island of Love, and shows him the whole world in a vision. Adamastor, the giant, is a rejected lover of hers."
+  },
+  "hephaestus": {
+   "role": "Vulcan, maker of thunderbolts",
+   "text": "Camões names Vulcan as the one who forges the thunderbolts Jupiter holds on his crystal throne. He also uses ‘Vulcan’ for gunfire, as when the fleet salutes Melinde with cannon."
+  },
+  "athena": {
+   "role": "Pallas, patron of Ulysses at Lisbon",
+   "text": "Gama says Ulysses built Pallas’s temple at Lisbon, for the goddess had given him persuasive speech."
+  },
+  "apollo": {
+   "role": "Apollo at Coimbra",
+   "text": "When Dinis founds the university, the Muses move from Helicon to the Mondego, and proud Apollo keeps there all that Athens could offer."
+  },
+  "heracles": {
+   "role": "Alcides, the labourer",
+   "text": "Gama tells the king that Manuel’s task would match the labours that Eurystheus gave Hercules, the lion, the Harpies, the boar and the Hydra, and the descent to the shades."
+  },
+  "prometheus": {
+   "role": "Named by the Old Man of Restelo",
+   "text": "The Old Man curses the first sailor, and recalls Prometheus, whose fire from heaven lit the world in arms, and wishes his statue had never had that fire of high desire."
+  },
+  "phaethon": {
+   "role": "Named by the Old Man of Restelo",
+   "text": "In the same speech, ‘the pitiful youth who tried his father’s high chariot’ stands as another warning against reckless ambition."
+  },
+  "daedalus": {
+   "role": "Named by the Old Man of Restelo",
+   "text": "‘The great Architect’, who tried to fly with his son, appears in the same list of people whose ambition went beyond human limits."
+  },
+  "icarus": {
+   "role": "Named by the Old Man of Restelo",
+   "text": "The architect’s son, who gave his name to the sea, is named with his father. The old man says the human race tries every deed that fire, iron, water, heat and cold allow."
+  },
+  "glaucus": {
+   "role": "Sea god, at Neptune’s council",
+   "text": "Once a man who became a god by eating a herb, he still weeps over Scylla, whom Circe turned into a monster, as he joins the council."
+  }
+ }
+}

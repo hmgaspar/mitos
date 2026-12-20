@@ -1,0 +1,2260 @@
+[
+ {
+  "from": "chaos",
+  "to": "gaia",
+  "type": "then",
+  "label": "comes before",
+  "text": "First there is Chaos, and after it Gaia, the earth."
+ },
+ {
+  "from": "gaia",
+  "to": "uranus",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Gaia gives birth to Uranus, the sky, to cover her on every side."
+ },
+ {
+  "from": "gaia",
+  "to": "cronus",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Gaia and Uranus have the Titans, and Cronus is the youngest."
+ },
+ {
+  "from": "uranus",
+  "to": "cronus",
+  "type": "parent",
+  "label": "father of",
+  "text": "Uranus hates his children and keeps them hidden inside the earth."
+ },
+ {
+  "from": "cronus",
+  "to": "uranus",
+  "type": "conflict",
+  "label": "overthrows",
+  "text": "Cronus wounds Uranus with a sickle from Gaia and takes his throne."
+ },
+ {
+  "from": "uranus",
+  "to": "aphrodite",
+  "type": "parent",
+  "label": "gives rise to",
+  "text": "Where the severed flesh of Uranus meets the sea, Aphrodite is born from the foam."
+ },
+ {
+  "from": "cronus",
+  "to": "zeus",
+  "type": "parent",
+  "label": "father of",
+  "text": "Cronus swallows each child at birth, until Rhea tricks him with a stone."
+ },
+ {
+  "from": "rhea",
+  "to": "zeus",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Rhea hides the baby Zeus on Crete."
+ },
+ {
+  "from": "cronus",
+  "to": "rhea",
+  "type": "love",
+  "label": "married to",
+  "text": "The Titans Cronus and Rhea rule together."
+ },
+ {
+  "from": "cronus",
+  "to": "hera",
+  "type": "parent",
+  "label": "father of",
+  "text": "Hera is swallowed by Cronus and later freed."
+ },
+ {
+  "from": "cronus",
+  "to": "poseidon",
+  "type": "parent",
+  "label": "father of",
+  "text": "Poseidon is swallowed by Cronus and later freed."
+ },
+ {
+  "from": "cronus",
+  "to": "hades",
+  "type": "parent",
+  "label": "father of",
+  "text": "Hades is swallowed by Cronus and later freed."
+ },
+ {
+  "from": "cronus",
+  "to": "demeter",
+  "type": "parent",
+  "label": "father of",
+  "text": "Demeter is swallowed by Cronus and later freed."
+ },
+ {
+  "from": "zeus",
+  "to": "cronus",
+  "type": "conflict",
+  "label": "defeats",
+  "text": "Zeus makes Cronus give up his children and wins the war against the Titans."
+ },
+ {
+  "from": "zeus",
+  "to": "hera",
+  "type": "love",
+  "label": "marries",
+  "text": "Zeus takes his sister Hera as his queen."
+ },
+ {
+  "from": "zeus",
+  "to": "athena",
+  "type": "parent",
+  "label": "father of",
+  "text": "Zeus swallows Metis, and Athena later springs from his head."
+ },
+ {
+  "from": "zeus",
+  "to": "apollo",
+  "type": "parent",
+  "label": "father of",
+  "text": "Leto bears Zeus the twins Apollo and Artemis."
+ },
+ {
+  "from": "zeus",
+  "to": "artemis",
+  "type": "parent",
+  "label": "father of",
+  "text": "Leto bears Zeus the twins Apollo and Artemis."
+ },
+ {
+  "from": "zeus",
+  "to": "hermes",
+  "type": "parent",
+  "label": "father of",
+  "text": "Maia, a daughter of Atlas, bears Hermes."
+ },
+ {
+  "from": "hera",
+  "to": "hephaestus",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Hera bears Hephaestus, the smith of the gods."
+ },
+ {
+  "from": "zeus",
+  "to": "persephone",
+  "type": "parent",
+  "label": "father of",
+  "text": "Persephone is the daughter of Zeus and Demeter."
+ },
+ {
+  "from": "demeter",
+  "to": "persephone",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Demeter searches the whole earth for her lost daughter."
+ },
+ {
+  "from": "hades",
+  "to": "persephone",
+  "type": "love",
+  "label": "abducts",
+  "text": "Hades carries Persephone down to be his queen. She eats pomegranate seeds and must return each year."
+ },
+ {
+  "from": "hermes",
+  "to": "persephone",
+  "type": "help",
+  "label": "brings back",
+  "text": "Zeus sends Hermes to lead Persephone back to her mother."
+ },
+ {
+  "from": "zeus",
+  "to": "prometheus",
+  "type": "conflict",
+  "label": "chains",
+  "text": "Zeus has Prometheus chained to a rock, where an eagle eats his liver."
+ },
+ {
+  "from": "prometheus",
+  "to": "epimetheus",
+  "type": "kin",
+  "label": "brother of",
+  "text": "Prometheus warns his brother never to accept a gift from Zeus."
+ },
+ {
+  "from": "hephaestus",
+  "to": "pandora",
+  "type": "parent",
+  "label": "shapes",
+  "text": "On the order of Zeus, Hephaestus shapes Pandora from earth."
+ },
+ {
+  "from": "epimetheus",
+  "to": "pandora",
+  "type": "love",
+  "label": "marries",
+  "text": "Epimetheus forgets the warning and welcomes Pandora."
+ },
+ {
+  "from": "zeus",
+  "to": "europa",
+  "type": "love",
+  "label": "carries off",
+  "text": "Zeus becomes a gentle bull and swims to Crete with Europa on his back."
+ },
+ {
+  "from": "europa",
+  "to": "cadmus",
+  "type": "kin",
+  "label": "sister of",
+  "text": "When Europa vanishes, her brother Cadmus is sent to find her."
+ },
+ {
+  "from": "europa",
+  "to": "minos",
+  "type": "parent",
+  "label": "mother of",
+  "text": "On Crete, Europa has a son called Minos."
+ },
+ {
+  "from": "zeus",
+  "to": "minos",
+  "type": "parent",
+  "label": "father of",
+  "text": "Minos is the son of Zeus and Europa."
+ },
+ {
+  "from": "cadmus",
+  "to": "semele",
+  "type": "parent",
+  "label": "father of",
+  "text": "Cadmus founds Thebes, and Semele is his daughter."
+ },
+ {
+  "from": "zeus",
+  "to": "semele",
+  "type": "love",
+  "label": "loves",
+  "text": "Semele asks Zeus to appear in all his power, and the lightning kills her."
+ },
+ {
+  "from": "semele",
+  "to": "dionysus",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Zeus rescues the unborn Dionysus from the flames."
+ },
+ {
+  "from": "zeus",
+  "to": "dionysus",
+  "type": "parent",
+  "label": "father of",
+  "text": "Zeus sews Dionysus into his thigh until he is ready to be born."
+ },
+ {
+  "from": "zeus",
+  "to": "danae",
+  "type": "love",
+  "label": "visits",
+  "text": "Zeus reaches Danaë in her locked room as a shower of gold."
+ },
+ {
+  "from": "danae",
+  "to": "perseus",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Danaë and her baby are set adrift in a chest and survive."
+ },
+ {
+  "from": "zeus",
+  "to": "perseus",
+  "type": "parent",
+  "label": "father of",
+  "text": "Perseus is the son of Zeus."
+ },
+ {
+  "from": "athena",
+  "to": "perseus",
+  "type": "help",
+  "label": "guides",
+  "text": "Athena guides the hand of Perseus as he faces the Gorgon."
+ },
+ {
+  "from": "hermes",
+  "to": "perseus",
+  "type": "help",
+  "label": "arms",
+  "text": "Hermes gives Perseus a curved blade."
+ },
+ {
+  "from": "perseus",
+  "to": "medusa",
+  "type": "conflict",
+  "label": "beheads",
+  "text": "Perseus looks only at a reflection and cuts off Medusa's head."
+ },
+ {
+  "from": "poseidon",
+  "to": "medusa",
+  "type": "love",
+  "label": "lies with",
+  "text": "Poseidon is the father of the children born as Medusa dies."
+ },
+ {
+  "from": "perseus",
+  "to": "andromeda",
+  "type": "love",
+  "label": "rescues and marries",
+  "text": "Perseus saves Andromeda from a sea monster and marries her."
+ },
+ {
+  "from": "minos",
+  "to": "pasiphae",
+  "type": "love",
+  "label": "married to",
+  "text": "Minos and Pasiphaë rule Crete."
+ },
+ {
+  "from": "poseidon",
+  "to": "pasiphae",
+  "type": "conflict",
+  "label": "curses",
+  "text": "Minos keeps a bull he promised to sacrifice, so Poseidon makes Pasiphaë fall in love with it."
+ },
+ {
+  "from": "daedalus",
+  "to": "pasiphae",
+  "type": "help",
+  "label": "builds for",
+  "text": "Daedalus makes a hollow wooden cow for Pasiphaë."
+ },
+ {
+  "from": "pasiphae",
+  "to": "minotaur",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Pasiphaë gives birth to the Minotaur."
+ },
+ {
+  "from": "minos",
+  "to": "daedalus",
+  "type": "conflict",
+  "label": "imprisons",
+  "text": "Minos shuts Daedalus up on Crete for helping his enemies."
+ },
+ {
+  "from": "daedalus",
+  "to": "minotaur",
+  "type": "conflict",
+  "label": "traps",
+  "text": "Daedalus builds the Labyrinth to hold the Minotaur."
+ },
+ {
+  "from": "daedalus",
+  "to": "icarus",
+  "type": "parent",
+  "label": "father of",
+  "text": "Daedalus makes wings for them both, but Icarus flies too close to the sun."
+ },
+ {
+  "from": "cocalus",
+  "to": "daedalus",
+  "type": "help",
+  "label": "shelters",
+  "text": "Cocalus hides Daedalus at his court in Sicily after the flight."
+ },
+ {
+  "from": "cocalus",
+  "to": "minos",
+  "type": "conflict",
+  "label": "plots against",
+  "text": "Minos comes to take Daedalus and is killed in the house of Cocalus."
+ },
+ {
+  "from": "minos",
+  "to": "ariadne",
+  "type": "parent",
+  "label": "father of",
+  "text": "Ariadne is the daughter of Minos and Pasiphaë."
+ },
+ {
+  "from": "ariadne",
+  "to": "theseus",
+  "type": "help",
+  "label": "gives thread to",
+  "text": "Ariadne gives Theseus a ball of thread to find his way out."
+ },
+ {
+  "from": "theseus",
+  "to": "minotaur",
+  "type": "conflict",
+  "label": "kills",
+  "text": "Theseus kills the Minotaur at the heart of the Labyrinth."
+ },
+ {
+  "from": "theseus",
+  "to": "ariadne",
+  "type": "conflict",
+  "label": "abandons",
+  "text": "Sailing home, Theseus leaves Ariadne on the island of Naxos."
+ },
+ {
+  "from": "aegeus",
+  "to": "theseus",
+  "type": "parent",
+  "label": "father of",
+  "text": "Theseus forgets to change his black sail, and Aegeus leaps into the sea."
+ },
+ {
+  "from": "dionysus",
+  "to": "ariadne",
+  "type": "love",
+  "label": "marries",
+  "text": "Dionysus finds Ariadne on Naxos and makes her his wife."
+ },
+ {
+  "from": "perseus",
+  "to": "alcmene",
+  "type": "parent",
+  "label": "grandfather of",
+  "text": "Alcmene is a granddaughter of Perseus."
+ },
+ {
+  "from": "alcmene",
+  "to": "heracles",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Alcmene gives birth to Heracles in Thebes."
+ },
+ {
+  "from": "zeus",
+  "to": "heracles",
+  "type": "parent",
+  "label": "father of",
+  "text": "Zeus visits Alcmene disguised as her husband."
+ },
+ {
+  "from": "hera",
+  "to": "heracles",
+  "type": "conflict",
+  "label": "persecutes",
+  "text": "Hera sends snakes to his cradle and later drives him mad."
+ },
+ {
+  "from": "heracles",
+  "to": "prometheus",
+  "type": "help",
+  "label": "frees",
+  "text": "Heracles shoots the eagle and releases Prometheus."
+ },
+ {
+  "from": "medea",
+  "to": "jason",
+  "type": "help",
+  "label": "wins the fleece for",
+  "text": "Medea's drugs and spells carry Jason through his trials."
+ },
+ {
+  "from": "jason",
+  "to": "medea",
+  "type": "conflict",
+  "label": "abandons",
+  "text": "Jason leaves Medea to marry a princess of Corinth."
+ },
+ {
+  "from": "hera",
+  "to": "jason",
+  "type": "help",
+  "label": "protects",
+  "text": "Hera watches over the voyage of the Argo."
+ },
+ {
+  "from": "medea",
+  "to": "aegeus",
+  "type": "love",
+  "label": "marries",
+  "text": "After Corinth, Medea finds shelter in Athens with Aegeus."
+ },
+ {
+  "from": "oedipus",
+  "to": "antigone",
+  "type": "parent",
+  "label": "father of",
+  "text": "Antigone leads her blind father into exile."
+ },
+ {
+  "from": "cadmus",
+  "to": "oedipus",
+  "type": "parent",
+  "label": "ancestor of",
+  "text": "Oedipus belongs to the royal line that Cadmus began."
+ },
+ {
+  "from": "zeus",
+  "to": "leda",
+  "type": "love",
+  "label": "visits",
+  "text": "Zeus comes to Leda in the shape of a swan."
+ },
+ {
+  "from": "zeus",
+  "to": "helen",
+  "type": "parent",
+  "label": "father of",
+  "text": "Helen is the daughter of Zeus."
+ },
+ {
+  "from": "leda",
+  "to": "helen",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Helen grows up in Sparta as Leda's daughter."
+ },
+ {
+  "from": "leda",
+  "to": "clytemnestra",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Clytemnestra is born to Leda and her husband Tyndareus."
+ },
+ {
+  "from": "peleus",
+  "to": "thetis",
+  "type": "love",
+  "label": "marries",
+  "text": "All the gods come to the wedding of Peleus and Thetis, except Eris."
+ },
+ {
+  "from": "eris",
+  "to": "aphrodite",
+  "type": "conflict",
+  "label": "provokes",
+  "text": "Eris throws an apple marked for the fairest, and three goddesses claim it."
+ },
+ {
+  "from": "paris",
+  "to": "aphrodite",
+  "type": "help",
+  "label": "chooses",
+  "text": "Paris gives the apple to Aphrodite, who promises him Helen. Hera and Athena do not forgive Troy."
+ },
+ {
+  "from": "thetis",
+  "to": "achilles",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Thetis knows her son can have a long life or lasting glory."
+ },
+ {
+  "from": "peleus",
+  "to": "achilles",
+  "type": "parent",
+  "label": "father of",
+  "text": "Achilles is the son of Peleus."
+ },
+ {
+  "from": "priam",
+  "to": "paris",
+  "type": "parent",
+  "label": "father of",
+  "text": "Paris is a son of King Priam."
+ },
+ {
+  "from": "priam",
+  "to": "hector",
+  "type": "parent",
+  "label": "father of",
+  "text": "Hector is Priam's eldest son and heir."
+ },
+ {
+  "from": "priam",
+  "to": "cassandra",
+  "type": "parent",
+  "label": "father of",
+  "text": "Cassandra is a daughter of Priam."
+ },
+ {
+  "from": "apollo",
+  "to": "cassandra",
+  "type": "conflict",
+  "label": "curses",
+  "text": "Apollo gives Cassandra prophecy, and when she refuses him, makes sure no one believes it."
+ },
+ {
+  "from": "menelaus",
+  "to": "helen",
+  "type": "love",
+  "label": "married to",
+  "text": "Helen chooses Menelaus, and her other suitors have sworn to defend the marriage."
+ },
+ {
+  "from": "paris",
+  "to": "helen",
+  "type": "love",
+  "label": "takes to Troy",
+  "text": "Paris sails away with Helen, and the Greeks gather to get her back.",
+  "ref": "Iliad 3"
+ },
+ {
+  "from": "agamemnon",
+  "to": "menelaus",
+  "type": "kin",
+  "label": "brother of",
+  "text": "Agamemnon raises an army for his brother."
+ },
+ {
+  "from": "agamemnon",
+  "to": "clytemnestra",
+  "type": "love",
+  "label": "married to",
+  "text": "Agamemnon and Clytemnestra rule Mycenae."
+ },
+ {
+  "from": "agamemnon",
+  "to": "iphigenia",
+  "type": "conflict",
+  "label": "sacrifices",
+  "text": "To get a wind for Troy, Agamemnon gives up his own daughter."
+ },
+ {
+  "from": "artemis",
+  "to": "agamemnon",
+  "type": "conflict",
+  "label": "stops the fleet of",
+  "text": "Agamemnon offends Artemis, and she holds back the winds."
+ },
+ {
+  "from": "achilles",
+  "to": "patroclus",
+  "type": "love",
+  "label": "devoted to",
+  "text": "Patroclus is the person Achilles loves most.",
+  "ref": "Iliad 18"
+ },
+ {
+  "from": "hector",
+  "to": "patroclus",
+  "type": "conflict",
+  "label": "kills",
+  "text": "Patroclus fights in the armour of Achilles and is killed by Hector.",
+  "ref": "Iliad 16"
+ },
+ {
+  "from": "achilles",
+  "to": "hector",
+  "type": "conflict",
+  "label": "kills",
+  "text": "Achilles kills Hector to avenge Patroclus.",
+  "ref": "Iliad 22"
+ },
+ {
+  "from": "hephaestus",
+  "to": "achilles",
+  "type": "help",
+  "label": "arms",
+  "text": "At the request of Thetis, Hephaestus forges new armour.",
+  "ref": "Iliad 18"
+ },
+ {
+  "from": "paris",
+  "to": "achilles",
+  "type": "conflict",
+  "label": "kills",
+  "text": "Paris shoots Achilles, with Apollo guiding the arrow."
+ },
+ {
+  "from": "clytemnestra",
+  "to": "agamemnon",
+  "type": "conflict",
+  "label": "kills",
+  "text": "When Agamemnon returns, Clytemnestra kills him."
+ },
+ {
+  "from": "clytemnestra",
+  "to": "cassandra",
+  "type": "conflict",
+  "label": "kills",
+  "text": "Cassandra, brought home as a captive, dies with Agamemnon."
+ },
+ {
+  "from": "orestes",
+  "to": "clytemnestra",
+  "type": "conflict",
+  "label": "kills",
+  "text": "Orestes avenges his father by killing his mother."
+ },
+ {
+  "from": "agamemnon",
+  "to": "orestes",
+  "type": "parent",
+  "label": "father of",
+  "text": "Orestes is the son of Agamemnon."
+ },
+ {
+  "from": "athena",
+  "to": "orestes",
+  "type": "help",
+  "label": "acquits",
+  "text": "Athena casts the deciding vote at his trial in Athens."
+ },
+ {
+  "from": "athena",
+  "to": "odysseus",
+  "type": "help",
+  "label": "guides",
+  "text": "Athena stands by Odysseus all the way home.",
+  "ref": "Odyssey 13"
+ },
+ {
+  "from": "odysseus",
+  "to": "polyphemus",
+  "type": "conflict",
+  "label": "blinds",
+  "text": "Odysseus calls himself Nobody, blinds the Cyclops and escapes under his sheep.",
+  "ref": "Odyssey 9"
+ },
+ {
+  "from": "poseidon",
+  "to": "polyphemus",
+  "type": "parent",
+  "label": "father of",
+  "text": "Polyphemus prays to his father for revenge.",
+  "ref": "Odyssey 9"
+ },
+ {
+  "from": "poseidon",
+  "to": "odysseus",
+  "type": "conflict",
+  "label": "hounds",
+  "text": "Poseidon wrecks the way home for the man who blinded his son.",
+  "ref": "Odyssey 1"
+ },
+ {
+  "from": "odysseus",
+  "to": "penelope",
+  "type": "love",
+  "label": "returns to",
+  "text": "After twenty years, Odysseus comes home and Penelope tests him before she believes it.",
+  "ref": "Odyssey 23"
+ },
+ {
+  "from": "agamemnon",
+  "to": "chryseis",
+  "type": "conflict",
+  "label": "holds captive",
+  "text": "Agamemnon refuses a ransom for Chryseis and insults her father.",
+  "ref": "Iliad 1"
+ },
+ {
+  "from": "apollo",
+  "to": "agamemnon",
+  "type": "conflict",
+  "label": "sends plague on",
+  "text": "Apollo answers his priest and sends a plague on the Greek camp.",
+  "ref": "Iliad 1"
+ },
+ {
+  "from": "agamemnon",
+  "to": "briseis",
+  "type": "conflict",
+  "label": "takes",
+  "text": "Forced to give back Chryseis, Agamemnon takes Briseis from Achilles.",
+  "ref": "Iliad 1"
+ },
+ {
+  "from": "achilles",
+  "to": "briseis",
+  "type": "love",
+  "label": "loses",
+  "text": "Robbed of Briseis, Achilles refuses to fight.",
+  "ref": "Iliad 1"
+ },
+ {
+  "from": "achilles",
+  "to": "agamemnon",
+  "type": "conflict",
+  "label": "quarrels with",
+  "text": "The anger of Achilles against Agamemnon opens the Iliad.",
+  "ref": "Iliad 1"
+ },
+ {
+  "from": "thetis",
+  "to": "zeus",
+  "type": "help",
+  "label": "pleads with",
+  "text": "Thetis asks Zeus to let the Trojans win until the Greeks honour her son.",
+  "ref": "Iliad 1"
+ },
+ {
+  "from": "nestor",
+  "to": "achilles",
+  "type": "help",
+  "label": "counsels",
+  "text": "Nestor tries to calm the quarrel between the two men.",
+  "ref": "Iliad 1"
+ },
+ {
+  "from": "menelaus",
+  "to": "paris",
+  "type": "conflict",
+  "label": "duels",
+  "text": "The two husbands of Helen fight alone to settle the war.",
+  "ref": "Iliad 3"
+ },
+ {
+  "from": "aphrodite",
+  "to": "paris",
+  "type": "help",
+  "label": "rescues",
+  "text": "Aphrodite snatches Paris from the duel and sets him down at home.",
+  "ref": "Iliad 3"
+ },
+ {
+  "from": "diomedes",
+  "to": "aphrodite",
+  "type": "conflict",
+  "label": "wounds",
+  "text": "Diomedes wounds Aphrodite in the hand as she saves her son.",
+  "ref": "Iliad 5"
+ },
+ {
+  "from": "athena",
+  "to": "diomedes",
+  "type": "help",
+  "label": "empowers",
+  "text": "Athena gives Diomedes the strength to face gods.",
+  "ref": "Iliad 5"
+ },
+ {
+  "from": "hector",
+  "to": "andromache",
+  "type": "love",
+  "label": "says farewell to",
+  "text": "Hector takes leave of his wife and baby son at the gate.",
+  "ref": "Iliad 6"
+ },
+ {
+  "from": "ajax",
+  "to": "hector",
+  "type": "conflict",
+  "label": "duels",
+  "text": "Ajax and Hector fight until night, then exchange gifts.",
+  "ref": "Iliad 7"
+ },
+ {
+  "from": "odysseus",
+  "to": "achilles",
+  "type": "help",
+  "label": "pleads with",
+  "text": "Odysseus, Ajax and Phoenix offer rich gifts, and Achilles still refuses.",
+  "ref": "Iliad 9"
+ },
+ {
+  "from": "diomedes",
+  "to": "odysseus",
+  "type": "help",
+  "label": "raids with",
+  "text": "Diomedes and Odysseus slip into the enemy camp by night.",
+  "ref": "Iliad 10"
+ },
+ {
+  "from": "zeus",
+  "to": "sarpedon",
+  "type": "parent",
+  "label": "father of",
+  "text": "Zeus weeps tears of blood for the son he lets die.",
+  "ref": "Iliad 16"
+ },
+ {
+  "from": "patroclus",
+  "to": "sarpedon",
+  "type": "conflict",
+  "label": "kills",
+  "text": "Patroclus, in borrowed armour, kills Sarpedon.",
+  "ref": "Iliad 16"
+ },
+ {
+  "from": "priam",
+  "to": "hecuba",
+  "type": "love",
+  "label": "married to",
+  "text": "Priam and Hecuba plead with Hector from the walls.",
+  "ref": "Iliad 22"
+ },
+ {
+  "from": "hecuba",
+  "to": "hector",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Hecuba begs her son to come inside the walls.",
+  "ref": "Iliad 22"
+ },
+ {
+  "from": "aphrodite",
+  "to": "aeneas",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Aeneas is the son of Aphrodite and a Trojan, Anchises.",
+  "ref": "Iliad 5"
+ },
+ {
+  "from": "poseidon",
+  "to": "aeneas",
+  "type": "help",
+  "label": "saves",
+  "text": "Even Poseidon, no friend of Troy, saves Aeneas from Achilles.",
+  "ref": "Iliad 20"
+ },
+ {
+  "from": "hermes",
+  "to": "priam",
+  "type": "help",
+  "label": "escorts",
+  "text": "Hermes leads old Priam unseen into the Greek camp.",
+  "ref": "Iliad 24"
+ },
+ {
+  "from": "priam",
+  "to": "achilles",
+  "type": "help",
+  "label": "ransoms Hector from",
+  "text": "Priam kisses the hands that killed his son, and the two men weep together.",
+  "ref": "Iliad 24"
+ },
+ {
+  "from": "odysseus",
+  "to": "telemachus",
+  "type": "parent",
+  "label": "father of",
+  "text": "Odysseus reveals himself, and father and son plan their revenge.",
+  "ref": "Odyssey 16"
+ },
+ {
+  "from": "athena",
+  "to": "telemachus",
+  "type": "help",
+  "label": "sends to search",
+  "text": "Athena urges Telemachus to go and ask for news of his father.",
+  "ref": "Odyssey 1"
+ },
+ {
+  "from": "telemachus",
+  "to": "nestor",
+  "type": "help",
+  "label": "visits",
+  "text": "Nestor tells Telemachus how the Greeks sailed home.",
+  "ref": "Odyssey 3"
+ },
+ {
+  "from": "telemachus",
+  "to": "menelaus",
+  "type": "help",
+  "label": "visits",
+  "text": "Menelaus tells him that Odysseus is alive, held by a nymph.",
+  "ref": "Odyssey 4"
+ },
+ {
+  "from": "aeolus",
+  "to": "odysseus",
+  "type": "help",
+  "label": "gives winds to",
+  "text": "The crew opens the bag of winds within sight of home, and the ship is blown back.",
+  "ref": "Odyssey 10"
+ },
+ {
+  "from": "circe",
+  "to": "odysseus",
+  "type": "help",
+  "label": "hosts and guides",
+  "text": "Odysseus stays a year with Circe, who then sends him to the land of the dead.",
+  "ref": "Odyssey 10"
+ },
+ {
+  "from": "hermes",
+  "to": "circe",
+  "type": "conflict",
+  "label": "foils",
+  "text": "Hermes gives Odysseus a herb that protects him from Circe's drug.",
+  "ref": "Odyssey 10"
+ },
+ {
+  "from": "tiresias",
+  "to": "odysseus",
+  "type": "help",
+  "label": "warns",
+  "text": "Tiresias warns Odysseus not to harm the cattle of the Sun.",
+  "ref": "Odyssey 11"
+ },
+ {
+  "from": "odysseus",
+  "to": "sirens",
+  "type": "conflict",
+  "label": "outwits",
+  "text": "Tied to the mast, Odysseus hears the Sirens while his men row with waxed ears.",
+  "ref": "Odyssey 12"
+ },
+ {
+  "from": "scylla",
+  "to": "odysseus",
+  "type": "conflict",
+  "label": "seizes men of",
+  "text": "Scylla takes six of his men as the ship passes.",
+  "ref": "Odyssey 12"
+ },
+ {
+  "from": "zeus",
+  "to": "odysseus",
+  "type": "conflict",
+  "label": "wrecks",
+  "text": "The crew eats the cattle of the Sun, and Zeus destroys the ship.",
+  "ref": "Odyssey 12"
+ },
+ {
+  "from": "calypso",
+  "to": "odysseus",
+  "type": "love",
+  "label": "detains",
+  "text": "Calypso offers him immortality, but he longs for home.",
+  "ref": "Odyssey 5"
+ },
+ {
+  "from": "hermes",
+  "to": "calypso",
+  "type": "help",
+  "label": "orders to free him",
+  "text": "Hermes brings the word of Zeus: Odysseus must be allowed to leave.",
+  "ref": "Odyssey 5"
+ },
+ {
+  "from": "nausicaa",
+  "to": "odysseus",
+  "type": "help",
+  "label": "rescues",
+  "text": "Nausicaa gives the castaway clothes and directions to the palace.",
+  "ref": "Odyssey 6"
+ },
+ {
+  "from": "eumaeus",
+  "to": "odysseus",
+  "type": "help",
+  "label": "shelters",
+  "text": "Eumaeus welcomes a ragged stranger without knowing he is his master.",
+  "ref": "Odyssey 14"
+ },
+ {
+  "from": "argos",
+  "to": "odysseus",
+  "type": "love",
+  "label": "recognises",
+  "text": "Argos knows his master, wags his tail and dies.",
+  "ref": "Odyssey 17"
+ },
+ {
+  "from": "antinous",
+  "to": "penelope",
+  "type": "conflict",
+  "label": "pressures",
+  "text": "The suitors press Penelope to choose one of them.",
+  "ref": "Odyssey 2"
+ },
+ {
+  "from": "eurycleia",
+  "to": "odysseus",
+  "type": "help",
+  "label": "recognises",
+  "text": "Washing his feet, Eurycleia finds the scar and is sworn to silence.",
+  "ref": "Odyssey 19"
+ },
+ {
+  "from": "odysseus",
+  "to": "antinous",
+  "type": "conflict",
+  "label": "kills",
+  "text": "Odysseus strings his great bow and shoots Antinous first.",
+  "ref": "Odyssey 22"
+ },
+ {
+  "from": "laertes",
+  "to": "odysseus",
+  "type": "parent",
+  "label": "father of",
+  "text": "Odysseus proves who he is by naming the trees his father gave him.",
+  "ref": "Odyssey 24"
+ },
+ {
+  "from": "zeus",
+  "to": "mnemosyne",
+  "type": "love",
+  "label": "lies with",
+  "text": "Nine nights together give the world the nine Muses."
+ },
+ {
+  "from": "mnemosyne",
+  "to": "muses",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Memory is the mother of the Muses."
+ },
+ {
+  "from": "zeus",
+  "to": "muses",
+  "type": "parent",
+  "label": "father of",
+  "text": "The Muses sing for their father on Olympus."
+ },
+ {
+  "from": "apollo",
+  "to": "muses",
+  "type": "kin",
+  "label": "leads",
+  "text": "Apollo plays the lyre and the Muses sing."
+ },
+ {
+  "from": "muses",
+  "to": "achilles",
+  "type": "help",
+  "label": "mourn",
+  "text": "The nine Muses sing the lament at the funeral of Achilles."
+ },
+ {
+  "from": "muses",
+  "to": "sirens",
+  "type": "kin",
+  "label": "rival",
+  "text": "A late story says the Sirens challenged the Muses to sing, and lost."
+ },
+ {
+  "from": "zeus",
+  "to": "leto",
+  "type": "love",
+  "label": "loves",
+  "text": "Leto is hounded from place to place by Hera's jealousy."
+ },
+ {
+  "from": "leto",
+  "to": "apollo",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Apollo is born on Delos."
+ },
+ {
+  "from": "leto",
+  "to": "artemis",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Artemis is the twin of Apollo."
+ },
+ {
+  "from": "zeus",
+  "to": "ares",
+  "type": "parent",
+  "label": "father of",
+  "text": "Zeus tells Ares that he is the most hateful of the gods to him."
+ },
+ {
+  "from": "hera",
+  "to": "ares",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Ares is the son of Zeus and Hera."
+ },
+ {
+  "from": "aphrodite",
+  "to": "ares",
+  "type": "love",
+  "label": "loves",
+  "text": "Hephaestus catches the two lovers in a net."
+ },
+ {
+  "from": "diomedes",
+  "to": "ares",
+  "type": "conflict",
+  "label": "wounds",
+  "text": "With Athena's help, Diomedes drives a spear into the god of war."
+ },
+ {
+  "from": "orpheus",
+  "to": "eurydice",
+  "type": "love",
+  "label": "married to",
+  "text": "Orpheus goes to the underworld to bring her back."
+ },
+ {
+  "from": "orpheus",
+  "to": "hades",
+  "type": "help",
+  "label": "sings to",
+  "text": "His song persuades Hades to let Eurydice go, on one condition."
+ },
+ {
+  "from": "achilles",
+  "to": "neoptolemus",
+  "type": "parent",
+  "label": "father of",
+  "text": "Neoptolemus comes to Troy after his father dies."
+ },
+ {
+  "from": "neoptolemus",
+  "to": "priam",
+  "type": "conflict",
+  "label": "kills",
+  "text": "The old king dies at the altar in his own courtyard."
+ },
+ {
+  "from": "neoptolemus",
+  "to": "andromache",
+  "type": "conflict",
+  "label": "takes captive",
+  "text": "Hector's widow is given to the son of his killer."
+ },
+ {
+  "from": "heracles",
+  "to": "philoctetes",
+  "type": "help",
+  "label": "leaves his bow to",
+  "text": "Troy cannot fall without this bow."
+ },
+ {
+  "from": "philoctetes",
+  "to": "paris",
+  "type": "conflict",
+  "label": "kills",
+  "text": "One poisoned arrow ends the man who started the war."
+ },
+ {
+  "from": "achilles",
+  "to": "penthesilea",
+  "type": "conflict",
+  "label": "kills",
+  "text": "He falls in love with her as she dies."
+ },
+ {
+  "from": "achilles",
+  "to": "memnon",
+  "type": "conflict",
+  "label": "kills",
+  "text": "Two sons of goddesses fight to the death."
+ },
+ {
+  "from": "calchas",
+  "to": "agamemnon",
+  "type": "help",
+  "label": "advises",
+  "text": "His readings cost Agamemnon a prize and a daughter."
+ },
+ {
+  "from": "laocoon",
+  "to": "odysseus",
+  "type": "conflict",
+  "label": "suspects",
+  "text": "Laocoön throws a spear at the horse that hides Odysseus."
+ },
+ {
+  "from": "glaucus",
+  "to": "sarpedon",
+  "type": "help",
+  "label": "fights beside",
+  "text": "The two lead the Lycians together."
+ },
+ {
+  "from": "glaucus",
+  "to": "diomedes",
+  "type": "help",
+  "label": "swaps armour with",
+  "text": "Their grandfathers were friends, so they do not fight."
+ },
+ {
+  "from": "pandarus",
+  "to": "menelaus",
+  "type": "conflict",
+  "label": "shoots",
+  "text": "The arrow only wounds him, but the truce is over."
+ },
+ {
+  "from": "phoenix",
+  "to": "achilles",
+  "type": "help",
+  "label": "brought up",
+  "text": "Phoenix cared for Achilles as a child."
+ },
+ {
+  "from": "odysseus",
+  "to": "dolon",
+  "type": "conflict",
+  "label": "captures",
+  "text": "Dolon tells all he knows and is still killed."
+ },
+ {
+  "from": "diomedes",
+  "to": "rhesus",
+  "type": "conflict",
+  "label": "kills",
+  "text": "A night raid on the sleeping Thracians."
+ },
+ {
+  "from": "polydamas",
+  "to": "hector",
+  "type": "help",
+  "label": "warns",
+  "text": "He tells Hector to retreat, and is not heard."
+ },
+ {
+  "from": "priam",
+  "to": "deiphobus",
+  "type": "parent",
+  "label": "father of",
+  "text": "One of the many sons of Priam."
+ },
+ {
+  "from": "deiphobus",
+  "to": "hector",
+  "type": "kin",
+  "label": "brother of",
+  "text": "His false image leaves Hector alone before Achilles."
+ },
+ {
+  "from": "alcinous",
+  "to": "odysseus",
+  "type": "help",
+  "label": "sends home",
+  "text": "A Phaeacian ship carries him to Ithaca."
+ },
+ {
+  "from": "alcinous",
+  "to": "nausicaa",
+  "type": "parent",
+  "label": "father of",
+  "text": "She asks him for the mule cart that takes her to the river."
+ },
+ {
+  "from": "arete",
+  "to": "nausicaa",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Arete recognises the clothes her household made."
+ },
+ {
+  "from": "demodocus",
+  "to": "odysseus",
+  "type": "help",
+  "label": "sings for",
+  "text": "The song of the wooden horse makes him reveal himself."
+ },
+ {
+  "from": "charybdis",
+  "to": "odysseus",
+  "type": "conflict",
+  "label": "nearly swallows",
+  "text": "He clings to a fig tree above the whirlpool."
+ },
+ {
+  "from": "irus",
+  "to": "odysseus",
+  "type": "conflict",
+  "label": "challenges",
+  "text": "One blow ends the fight."
+ },
+ {
+  "from": "philoetius",
+  "to": "odysseus",
+  "type": "help",
+  "label": "stands by",
+  "text": "He guards the doors while the suitors die."
+ },
+ {
+  "from": "muses",
+  "to": "calliope",
+  "type": "kin",
+  "label": "includes",
+  "text": "Calliope is one of the nine Muses, muse of epic poetry."
+ },
+ {
+  "from": "muses",
+  "to": "clio",
+  "type": "kin",
+  "label": "includes",
+  "text": "Clio is one of the nine Muses, muse of history."
+ },
+ {
+  "from": "muses",
+  "to": "erato",
+  "type": "kin",
+  "label": "includes",
+  "text": "Erato is one of the nine Muses, muse of love poetry."
+ },
+ {
+  "from": "muses",
+  "to": "euterpe",
+  "type": "kin",
+  "label": "includes",
+  "text": "Euterpe is one of the nine Muses, muse of music."
+ },
+ {
+  "from": "muses",
+  "to": "melpomene",
+  "type": "kin",
+  "label": "includes",
+  "text": "Melpomene is one of the nine Muses, muse of tragedy."
+ },
+ {
+  "from": "muses",
+  "to": "polyhymnia",
+  "type": "kin",
+  "label": "includes",
+  "text": "Polyhymnia is one of the nine Muses, muse of sacred song."
+ },
+ {
+  "from": "muses",
+  "to": "terpsichore",
+  "type": "kin",
+  "label": "includes",
+  "text": "Terpsichore is one of the nine Muses, muse of dance."
+ },
+ {
+  "from": "muses",
+  "to": "thalia",
+  "type": "kin",
+  "label": "includes",
+  "text": "Thalia is one of the nine Muses, muse of comedy."
+ },
+ {
+  "from": "muses",
+  "to": "urania",
+  "type": "kin",
+  "label": "includes",
+  "text": "Urania is one of the nine Muses, muse of astronomy."
+ },
+ {
+  "from": "calliope",
+  "to": "orpheus",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Orpheus has his voice from his mother."
+ },
+ {
+  "from": "euterpe",
+  "to": "rhesus",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Rhesus, killed in his sleep at Troy, is the son of a Muse."
+ },
+ {
+  "from": "melpomene",
+  "to": "sirens",
+  "type": "parent",
+  "label": "mother of",
+  "text": "The Sirens inherit a gift of song."
+ },
+ {
+  "from": "terpsichore",
+  "to": "sirens",
+  "type": "parent",
+  "label": "mother of",
+  "text": "The other version of who bore the Sirens."
+ },
+ {
+  "from": "apollo",
+  "to": "thalia",
+  "type": "love",
+  "label": "loves",
+  "text": "Their children are the Corybantes."
+ },
+ {
+  "from": "clio",
+  "to": "aphrodite",
+  "type": "conflict",
+  "label": "mocks",
+  "text": "Aphrodite repays her by making her love a mortal."
+ },
+ {
+  "from": "erato",
+  "to": "medea",
+  "type": "help",
+  "label": "inspires the poet of",
+  "text": "Apollonius asks Erato to tell how Medea fell in love."
+ },
+ {
+  "from": "laius",
+  "to": "oedipus",
+  "type": "parent",
+  "label": "father of",
+  "text": "He orders the baby left to die."
+ },
+ {
+  "from": "jocasta",
+  "to": "oedipus",
+  "type": "parent",
+  "label": "mother of",
+  "text": "The child she gave up returns as her husband."
+ },
+ {
+  "from": "laius",
+  "to": "jocasta",
+  "type": "love",
+  "label": "married to",
+  "text": "They try to defeat an oracle together."
+ },
+ {
+  "from": "oedipus",
+  "to": "jocasta",
+  "type": "love",
+  "label": "marries",
+  "text": "Neither knows who the other is."
+ },
+ {
+  "from": "oedipus",
+  "to": "laius",
+  "type": "conflict",
+  "label": "kills",
+  "text": "At a place where three roads meet."
+ },
+ {
+  "from": "jocasta",
+  "to": "creon",
+  "type": "kin",
+  "label": "sister of",
+  "text": "Creon is brother of the queen."
+ },
+ {
+  "from": "oedipus",
+  "to": "ismene",
+  "type": "parent",
+  "label": "father of",
+  "text": "He asks to hold his daughters once more."
+ },
+ {
+  "from": "oedipus",
+  "to": "polynices",
+  "type": "parent",
+  "label": "father of",
+  "text": "Oedipus curses his sons."
+ },
+ {
+  "from": "oedipus",
+  "to": "eteocles",
+  "type": "parent",
+  "label": "father of",
+  "text": "Both sons let him be driven out."
+ },
+ {
+  "from": "antigone",
+  "to": "polynices",
+  "type": "help",
+  "label": "buries",
+  "text": "Against the king's order."
+ },
+ {
+  "from": "eteocles",
+  "to": "polynices",
+  "type": "conflict",
+  "label": "fights",
+  "text": "The brothers kill each other."
+ },
+ {
+  "from": "creon",
+  "to": "antigone",
+  "type": "conflict",
+  "label": "condemns",
+  "text": "She is shut alive in a tomb."
+ },
+ {
+  "from": "creon",
+  "to": "haemon",
+  "type": "parent",
+  "label": "father of",
+  "text": "The son turns against his father."
+ },
+ {
+  "from": "haemon",
+  "to": "antigone",
+  "type": "love",
+  "label": "betrothed to",
+  "text": "He dies holding her."
+ },
+ {
+  "from": "antigone",
+  "to": "ismene",
+  "type": "kin",
+  "label": "sister of",
+  "text": "They disagree about what duty demands."
+ },
+ {
+  "from": "minos",
+  "to": "phaedra",
+  "type": "parent",
+  "label": "father of",
+  "text": "Phaedra is a princess of Crete."
+ },
+ {
+  "from": "pasiphae",
+  "to": "phaedra",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Sister of Ariadne and half sister of the Minotaur."
+ },
+ {
+  "from": "theseus",
+  "to": "phaedra",
+  "type": "love",
+  "label": "married to",
+  "text": "She is his wife after his Cretan adventure."
+ },
+ {
+  "from": "theseus",
+  "to": "hippolytus",
+  "type": "parent",
+  "label": "father of",
+  "text": "He curses his own son."
+ },
+ {
+  "from": "phaedra",
+  "to": "hippolytus",
+  "type": "love",
+  "label": "loves",
+  "text": "Aphrodite's revenge."
+ },
+ {
+  "from": "artemis",
+  "to": "hippolytus",
+  "type": "help",
+  "label": "befriends",
+  "text": "He hunts with her."
+ },
+ {
+  "from": "cadmus",
+  "to": "agave",
+  "type": "parent",
+  "label": "father of",
+  "text": "Agave is a daughter of Cadmus."
+ },
+ {
+  "from": "agave",
+  "to": "pentheus",
+  "type": "parent",
+  "label": "mother of",
+  "text": "She does not know him in her madness."
+ },
+ {
+  "from": "dionysus",
+  "to": "pentheus",
+  "type": "conflict",
+  "label": "destroys",
+  "text": "The price of denying a god."
+ },
+ {
+  "from": "zeus",
+  "to": "io",
+  "type": "love",
+  "label": "loves",
+  "text": "Hera's jealousy follows."
+ },
+ {
+  "from": "hera",
+  "to": "io",
+  "type": "conflict",
+  "label": "torments",
+  "text": "A gadfly drives her across the world."
+ },
+ {
+  "from": "prometheus",
+  "to": "io",
+  "type": "help",
+  "label": "foretells the road of",
+  "text": "Two sufferers meet."
+ },
+ {
+  "from": "agamemnon",
+  "to": "electra",
+  "type": "parent",
+  "label": "father of",
+  "text": "She never stops mourning him."
+ },
+ {
+  "from": "clytemnestra",
+  "to": "electra",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Mother and daughter are enemies."
+ },
+ {
+  "from": "electra",
+  "to": "orestes",
+  "type": "help",
+  "label": "helps",
+  "text": "Together they plan the revenge."
+ },
+ {
+  "from": "clytemnestra",
+  "to": "aegisthus",
+  "type": "love",
+  "label": "takes as lover",
+  "text": "He rules beside her while the king is away."
+ },
+ {
+  "from": "orestes",
+  "to": "aegisthus",
+  "type": "conflict",
+  "label": "kills",
+  "text": "The first half of the revenge."
+ },
+ {
+  "from": "furies",
+  "to": "orestes",
+  "type": "conflict",
+  "label": "hunts",
+  "text": "A mother's blood calls them."
+ },
+ {
+  "from": "athena",
+  "to": "furies",
+  "type": "help",
+  "label": "wins over",
+  "text": "She offers them honour in Athens."
+ },
+ {
+  "from": "aphrodite",
+  "to": "eros",
+  "type": "parent",
+  "label": "mother of",
+  "text": "In later accounts Eros is the son of Aphrodite."
+ },
+ {
+  "from": "eros",
+  "to": "psyche",
+  "type": "love",
+  "label": "marries",
+  "text": "Eros loves Psyche, loses her trust and wins her back."
+ },
+ {
+  "from": "aphrodite",
+  "to": "psyche",
+  "type": "conflict",
+  "label": "tests",
+  "text": "Aphrodite sets Psyche four tasks meant to defeat her."
+ },
+ {
+  "from": "hera",
+  "to": "echo",
+  "type": "conflict",
+  "label": "silences",
+  "text": "Hera leaves Echo able only to repeat others."
+ },
+ {
+  "from": "echo",
+  "to": "narcissus",
+  "type": "love",
+  "label": "loves",
+  "text": "Echo loves Narcissus, and he pushes her away."
+ },
+ {
+  "from": "apollo",
+  "to": "daphne",
+  "type": "love",
+  "label": "pursues",
+  "text": "Apollo chases Daphne until she becomes a laurel."
+ },
+ {
+  "from": "eros",
+  "to": "apollo",
+  "type": "conflict",
+  "label": "shoots",
+  "text": "Mocked by Apollo, Eros answers with a golden arrow."
+ },
+ {
+  "from": "athena",
+  "to": "arachne",
+  "type": "conflict",
+  "label": "turns into a spider",
+  "text": "Athena punishes the weaver who matched her."
+ },
+ {
+  "from": "dionysus",
+  "to": "midas",
+  "type": "help",
+  "label": "grants a wish to",
+  "text": "Dionysus gives Midas the golden touch, and then takes it away."
+ },
+ {
+  "from": "apollo",
+  "to": "midas",
+  "type": "conflict",
+  "label": "gives donkey's ears to",
+  "text": "Midas prefers Pan's music, and pays for it."
+ },
+ {
+  "from": "aphrodite",
+  "to": "pygmalion",
+  "type": "help",
+  "label": "answers",
+  "text": "Aphrodite brings Pygmalion's statue to life."
+ },
+ {
+  "from": "eurystheus",
+  "to": "heracles",
+  "type": "conflict",
+  "label": "sets labours for",
+  "text": "Eurystheus orders the twelve labours."
+ },
+ {
+  "from": "heracles",
+  "to": "deianira",
+  "type": "love",
+  "label": "marries",
+  "text": "Deianira is the last mortal wife of Heracles."
+ },
+ {
+  "from": "pelias",
+  "to": "jason",
+  "type": "conflict",
+  "label": "sends away",
+  "text": "Pelias sends Jason for the fleece, hoping he will die."
+ },
+ {
+  "from": "aeetes",
+  "to": "medea",
+  "type": "parent",
+  "label": "father of",
+  "text": "Medea is the daughter of the king of Colchis."
+ },
+ {
+  "from": "aeetes",
+  "to": "jason",
+  "type": "conflict",
+  "label": "sets tasks for",
+  "text": "Aeetes promises the fleece for an impossible task."
+ },
+ {
+  "from": "apollo",
+  "to": "phaethon",
+  "type": "parent",
+  "label": "father of",
+  "text": "In Ovid, Apollo is the sun god and Phaethon's father."
+ },
+ {
+  "from": "zeus",
+  "to": "phaethon",
+  "type": "conflict",
+  "label": "strikes down",
+  "text": "Zeus kills Phaethon with a thunderbolt to save the world."
+ },
+ {
+  "from": "hera",
+  "to": "callisto",
+  "type": "conflict",
+  "label": "turns into a bear",
+  "text": "Hera turns Callisto into a bear."
+ },
+ {
+  "from": "zeus",
+  "to": "callisto",
+  "type": "help",
+  "label": "places among the stars",
+  "text": "Zeus sets Callisto and her son in the sky."
+ },
+ {
+  "from": "artemis",
+  "to": "actaeon",
+  "type": "conflict",
+  "label": "changes into a deer",
+  "text": "Artemis changes Actaeon into a deer."
+ },
+ {
+  "from": "pyramus",
+  "to": "thisbe",
+  "type": "love",
+  "label": "loves",
+  "text": "They talk through a crack in the wall."
+ },
+ {
+  "from": "niobe",
+  "to": "leto",
+  "type": "conflict",
+  "label": "mocks",
+  "text": "Niobe boasts that she has more children than Leto."
+ },
+ {
+  "from": "apollo",
+  "to": "niobe",
+  "type": "conflict",
+  "label": "kills the sons of",
+  "text": "Apollo shoots Niobe's sons."
+ },
+ {
+  "from": "artemis",
+  "to": "niobe",
+  "type": "conflict",
+  "label": "kills the daughters of",
+  "text": "Artemis shoots Niobe's daughters."
+ },
+ {
+  "from": "philemon",
+  "to": "baucis",
+  "type": "love",
+  "label": "marries",
+  "text": "They have lived together all their lives."
+ },
+ {
+  "from": "philemon",
+  "to": "zeus",
+  "type": "help",
+  "label": "welcomes",
+  "text": "Philemon and Baucis host Zeus and Hermes unknowingly."
+ },
+ {
+  "from": "baucis",
+  "to": "hermes",
+  "type": "help",
+  "label": "welcomes",
+  "text": "They share all they have with the disguised gods."
+ },
+ {
+  "from": "deucalion",
+  "to": "pyrrha",
+  "type": "love",
+  "label": "marries",
+  "text": "They are the only survivors of the flood."
+ },
+ {
+  "from": "prometheus",
+  "to": "deucalion",
+  "type": "parent",
+  "label": "father of",
+  "text": "Deucalion is a son of Prometheus."
+ },
+ {
+  "from": "epimetheus",
+  "to": "pyrrha",
+  "type": "parent",
+  "label": "father of",
+  "text": "Pyrrha is the daughter of Epimetheus and Pandora."
+ },
+ {
+  "from": "pandora",
+  "to": "pyrrha",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Pyrrha is the daughter of Epimetheus and Pandora."
+ },
+ {
+  "from": "zeus",
+  "to": "deucalion",
+  "type": "help",
+  "label": "spares",
+  "text": "Zeus lets Deucalion and Pyrrha survive the flood."
+ },
+ {
+  "from": "perseus",
+  "to": "atlas",
+  "type": "conflict",
+  "label": "turns to stone",
+  "text": "In Ovid, Perseus turns Atlas into a mountain."
+ },
+ {
+  "from": "athena",
+  "to": "bellerophon",
+  "type": "help",
+  "label": "gives a bridle to",
+  "text": "Athena helps Bellerophon to tame Pegasus."
+ },
+ {
+  "from": "hades",
+  "to": "sisyphus",
+  "type": "conflict",
+  "label": "is cheated by",
+  "text": "Sisyphus tricks Hades twice."
+ },
+ {
+  "from": "artemis",
+  "to": "atalanta",
+  "type": "help",
+  "label": "protects",
+  "text": "Atalanta is a devoted huntress in the manner of Artemis."
+ },
+ {
+  "from": "adamastor",
+  "to": "thetis",
+  "type": "love",
+  "label": "loves",
+  "text": "In Camões, the giant loves Thetis and is tricked."
+ },
+ {
+  "from": "dionysus",
+  "to": "luso",
+  "type": "help",
+  "label": "is companion of",
+  "text": "Camões makes Luso a companion of Bacchus."
+ },
+ {
+  "from": "dionysus",
+  "to": "aphrodite",
+  "type": "conflict",
+  "label": "opposes",
+  "text": "In Os Lusíadas, Bacchus and Venus take opposite sides."
+ },
+ {
+  "from": "ares",
+  "to": "aphrodite",
+  "type": "help",
+  "label": "supports",
+  "text": "Mars backs Venus in the council of the gods."
+ },
+ {
+  "from": "dionysus",
+  "to": "poseidon",
+  "type": "help",
+  "label": "asks for a storm from",
+  "text": "Bacchus asks Neptune to wreck the fleet."
+ },
+ {
+  "from": "aphrodite",
+  "to": "eros",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Venus sends Cupid to wound the nymphs with love."
+ },
+ {
+  "from": "apollo",
+  "to": "hyacinthus",
+  "type": "love",
+  "label": "loves",
+  "text": "Apollo loves the young prince Hyacinthus and spends his days with him."
+ },
+ {
+  "from": "zephyrus",
+  "to": "hyacinthus",
+  "type": "conflict",
+  "label": "kills out of jealousy",
+  "text": "In Ovid's version Zephyrus, jealous of Apollo, blows the discus into Hyacinthus."
+ },
+ {
+  "from": "aphrodite",
+  "to": "adonis",
+  "type": "love",
+  "label": "loves",
+  "text": "Aphrodite loves Adonis and warns him against dangerous prey."
+ },
+ {
+  "from": "persephone",
+  "to": "adonis",
+  "type": "love",
+  "label": "shares him",
+  "text": "Persephone also wants Adonis, and Zeus divides his year between the two goddesses."
+ },
+ {
+  "from": "zeus",
+  "to": "ganymede",
+  "type": "love",
+  "label": "carries off",
+  "text": "Zeus, as an eagle, carries Ganymede off to Olympus."
+ },
+ {
+  "from": "selene",
+  "to": "endymion",
+  "type": "love",
+  "label": "loves",
+  "text": "Selene loves the sleeping Endymion and visits him each night."
+ },
+ {
+  "from": "helios",
+  "to": "selene",
+  "type": "kin",
+  "label": "brother of",
+  "text": "Helios and Selene are brother and sister, children of the Titans Hyperion and Theia."
+ },
+ {
+  "from": "helios",
+  "to": "eos",
+  "type": "kin",
+  "label": "brother of",
+  "text": "Helios and Eos are brother and sister, and Eos goes ahead of him each day."
+ },
+ {
+  "from": "helios",
+  "to": "phaethon",
+  "type": "parent",
+  "label": "father of",
+  "text": "Phaethon is the son of Helios, and asks to drive his father's chariot for a day."
+ },
+ {
+  "from": "eos",
+  "to": "tithonus",
+  "type": "love",
+  "label": "loves",
+  "text": "Eos carries Tithonus off and asks Zeus to make him immortal."
+ },
+ {
+  "from": "tithonus",
+  "to": "priam",
+  "type": "kin",
+  "label": "brother of",
+  "text": "Tithonus is an older brother of Priam, king of Troy."
+ },
+ {
+  "from": "pan",
+  "to": "syrinx",
+  "type": "love",
+  "label": "pursues",
+  "text": "Pan pursues the nymph Syrinx until she is turned into reeds."
+ },
+ {
+  "from": "artemis",
+  "to": "syrinx",
+  "type": "help",
+  "label": "companion of",
+  "text": "Syrinx follows Artemis in the hunt and in her choice not to marry."
+ },
+ {
+  "from": "hermes",
+  "to": "pan",
+  "type": "parent",
+  "label": "father of",
+  "text": "In the usual account Pan is the son of Hermes and a nymph."
+ },
+ {
+  "from": "apollo",
+  "to": "marsyas",
+  "type": "conflict",
+  "label": "defeats",
+  "text": "Apollo wins the contest and punishes Marsyas for challenging him."
+ },
+ {
+  "from": "athena",
+  "to": "marsyas",
+  "type": "then",
+  "label": "gives him the flute",
+  "text": "Marsyas finds the double flute that Athena had thrown away."
+ },
+ {
+  "from": "dionysus",
+  "to": "silenus",
+  "type": "help",
+  "label": "raised by",
+  "text": "Silenus is the old tutor and companion of Dionysus."
+ },
+ {
+  "from": "midas",
+  "to": "silenus",
+  "type": "help",
+  "label": "captures",
+  "text": "Midas catches Silenus, treats him kindly and returns him to Dionysus."
+ },
+ {
+  "from": "meleager",
+  "to": "atalanta",
+  "type": "love",
+  "label": "honours",
+  "text": "Meleager gives the boar's hide to Atalanta, and loves her."
+ },
+ {
+  "from": "artemis",
+  "to": "meleager",
+  "type": "conflict",
+  "label": "sends a boar against",
+  "text": "Angered by the king's neglect, Artemis sends the Calydonian boar."
+ },
+ {
+  "from": "jason",
+  "to": "argonauts",
+  "type": "help",
+  "label": "leads",
+  "text": "Jason leads the Argonauts, the crew of the ship Argo."
+ },
+ {
+  "from": "heracles",
+  "to": "argonauts",
+  "type": "help",
+  "label": "sails with",
+  "text": "Heracles joins the Argo, but is left behind when his companion Hylas is taken by nymphs."
+ },
+ {
+  "from": "orpheus",
+  "to": "argonauts",
+  "type": "help",
+  "label": "sails with",
+  "text": "Orpheus sails on the Argo, and his music drowns the song of the Sirens."
+ },
+ {
+  "from": "peleus",
+  "to": "argonauts",
+  "type": "help",
+  "label": "sails with",
+  "text": "Peleus is among the Argonauts and later marries Thetis."
+ },
+ {
+  "from": "ares",
+  "to": "amazons",
+  "type": "parent",
+  "label": "father of",
+  "text": "The Amazons are children of Ares, god of war."
+ },
+ {
+  "from": "amazons",
+  "to": "hippolyta",
+  "type": "then",
+  "label": "ruled by",
+  "text": "Hippolyta is the queen of the Amazons."
+ },
+ {
+  "from": "heracles",
+  "to": "hippolyta",
+  "type": "conflict",
+  "label": "takes the belt of",
+  "text": "For his ninth labour Heracles is sent to fetch the belt of Hippolyta."
+ },
+ {
+  "from": "theseus",
+  "to": "amazons",
+  "type": "conflict",
+  "label": "carries off one of",
+  "text": "Theseus carries off an Amazon, and the Amazons march on Athens."
+ },
+ {
+  "from": "hippolyta",
+  "to": "hippolytus",
+  "type": "parent",
+  "label": "mother of",
+  "text": "In some tellings the Amazon who bears Hippolytus to Theseus is Hippolyta."
+ },
+ {
+  "from": "polynices",
+  "to": "seven",
+  "type": "help",
+  "label": "leads",
+  "text": "Polynices leads the seven champions against his own city."
+ },
+ {
+  "from": "seven",
+  "to": "eteocles",
+  "type": "conflict",
+  "label": "attack the city of",
+  "text": "The Seven attack the gates of Thebes, which Eteocles defends."
+ },
+ {
+  "from": "medusa",
+  "to": "pegasus",
+  "type": "parent",
+  "label": "mother of",
+  "text": "Pegasus springs from the neck of Medusa when she is beheaded."
+ },
+ {
+  "from": "poseidon",
+  "to": "pegasus",
+  "type": "parent",
+  "label": "father of",
+  "text": "Poseidon is the father of Pegasus."
+ },
+ {
+  "from": "bellerophon",
+  "to": "pegasus",
+  "type": "help",
+  "label": "tames",
+  "text": "Bellerophon tames Pegasus with a golden bridle from Athena."
+ },
+ {
+  "from": "bellerophon",
+  "to": "chimera",
+  "type": "conflict",
+  "label": "kills",
+  "text": "Bellerophon kills the Chimera from the back of Pegasus."
+ }
+]
