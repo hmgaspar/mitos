@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Threads of Greek Myth</title>
+<meta name="claude:search" content="An interactive timeline of Greek mythology. Slide through four ages, follow labelled ribbons that connect gods and heroes, click a character for a summary and sources, or step through guided stories. Also a mythology family tree or relationship map.">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:ital,wght@0,400;0,700;1,400&family=GFS+Didot&display=swap" rel="stylesheet">
+<style>
+/* Attic pottery: marble and ink by day, black glaze and red clay by night. Eras strip, sliding field, story bar. */
+:root{--ground:#eceeea;--panel:#fafbf8;--ink:#181a1d;--soft:#575d63;--line:#c9cec6;--clay:#b4491d;--sea:#1c6389;--blood:#a11f3c;--olive:#58701f;
+--display:'GFS Didot',Didot,Georgia,serif;--body:'Alegreya Sans','Segoe UI',sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--ground:#131110;--panel:#1d1a18;--ink:#f1e7da;--soft:#b3a699;--line:#3a332e;--clay:#e0773f;--sea:#62aed3;--blood:#ee6b83;--olive:#a6c35c}}
+:root[data-theme="dark"]{color-scheme:dark;--ground:#131110;--panel:#1d1a18;--ink:#f1e7da;--soft:#b3a699;--line:#3a332e;--clay:#e0773f;--sea:#62aed3;--blood:#ee6b83;--olive:#a6c35c}
+*{box-sizing:border-box;margin:0}html,body{height:100%}
+body{background:var(--ground);color:var(--ink);font:16px/1.45 var(--body);overflow:hidden}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+button,select,input{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:5px 12px}
+button{cursor:pointer}button:hover{border-color:var(--clay)}:focus-visible{outline:2px solid var(--clay);outline-offset:2px}
+#app{display:flex;flex-direction:column;height:100%}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 20px}
+h1{font:400 26px/1.1 var(--display);margin-right:auto}
+#zoombar{position:absolute;top:8px;right:12px;z-index:3;display:flex;gap:2px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:2px}#zoombar button{border:0;background:none;padding:2px 9px;font-size:15px;min-width:30px}#zoombar button:hover{background:var(--ground)}body.reading #zoombar,body.library #zoombar,body.atlas #zoombar,body.gloss #zoombar,body.gallery #zoombar,body.books #zoombar,body.about #zoombar{display:none}
+#tagbar{display:block;padding:0 0 4px;flex:none;font-size:13px}#tagbar .trow{display:flex;gap:6px;overflow-x:auto;padding:2px 20px;align-items:center;scrollbar-width:none}#tagbar>span,#tagbar .trow>span{color:var(--soft);white-space:nowrap;flex:none}#tagbar button{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:2px 10px;white-space:nowrap;font-size:13px}#tagbar button[aria-pressed="true"]{background:var(--clay);color:var(--panel);border-color:var(--clay)}body.reading #tagbar,body.library #tagbar,body.atlas #tagbar,body.gloss #tagbar,body.gallery #tagbar,body.books #tagbar,body.about #tagbar{display:none}.threadhead{font-size:14px;color:var(--soft);margin:0 0 4px;display:flex;gap:8px;align-items:center}.threadhead span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.threadhead button{flex:none}.threadhead b{color:var(--ink)}.threadhead button{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:1px 10px;font-size:13px;margin-left:4px}.tagchips span{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:1px 10px;margin:0 4px 4px 0;font-size:13px}
+#over{display:block;width:100%;height:64px;cursor:pointer;touch-action:none;flex:none}
+#main{flex:1;display:flex;min-height:0;position:relative}
+#field{flex:1;min-width:0;display:block;height:100%;cursor:grab;touch-action:none;user-select:none;border-block:1px solid var(--line)}
+#field.dragging{cursor:grabbing}
+svg text{font-family:var(--body);fill:var(--ink)}
+.name{font-size:15px;font-weight:700;text-anchor:middle}
+.role{font-size:12.5px;fill:var(--soft);text-anchor:middle;opacity:0;transition:opacity .35s}
+.rest .role{opacity:1}
+.halo{paint-order:stroke;stroke:var(--ground);stroke-width:4px;stroke-linejoin:round}
+.node{cursor:pointer;transition:opacity .25s}.node circle{fill:var(--panel);stroke:var(--ink);stroke-width:1.4}
+.node:hover circle,.node:focus-visible circle,.node.on circle{stroke:var(--clay);stroke-width:3.5}
+.node svg{color:var(--ink)}
+.link{fill:none;transition:opacity .25s}
+.lab{font-size:12.5px;font-weight:500;text-anchor:middle;pointer-events:none}
+.dim{opacity:.1}
+#side{width:340px;flex:none;overflow:auto;background:var(--panel);border-left:1px solid var(--line);padding:18px 20px}
+#side[hidden]{display:none}
+#side h2{font:400 30px/1.1 var(--display)}#side .gk{font:18px var(--display);color:var(--soft)}
+#side h3{font-size:15px;margin:18px 0 6px}
+#side p.who{font-weight:700;margin-top:10px}#side p.aka{font:italic 16px 'Alegreya',Georgia,serif;color:var(--clay)}
+#side p.intro{font:17px/1.55 'Alegreya',Georgia,serif;margin-top:8px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;margin:16px 0 0;padding:12px 0;border-block:1px solid var(--line);font-size:14px}
+.facts dt{color:var(--soft)}.facts dd{margin:0}.facts .name-link{font:inherit}
+#side p{margin-top:8px}#side a{color:var(--sea)}
+#side ul{list-style:none;padding:0}#side li button{display:block;width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;background:none;padding:8px 0}
+#side li small{display:block;font-weight:700}
+.top{display:flex;justify-content:space-between;align-items:start;gap:10px}
+.big{width:64px;height:64px;color:var(--clay)}
+#bar{flex:none;height:136px;overflow:auto;padding:10px 20px;display:flex;gap:18px;align-items:start}
+#told{flex:1;min-width:0}
+#told h2{font:400 20px/1.2 var(--display);margin-bottom:4px}
+#told p{max-width:90ch}
+#told .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:4px 24px}
+.muted{color:var(--soft)}
+#steps{display:flex;gap:8px;align-items:center;white-space:nowrap}#steps[hidden]{display:none}
+#stories,#places{border-color:var(--clay);color:var(--clay);font-weight:700}
+#stories[aria-expanded="true"],#places[aria-expanded="true"]{background:var(--clay);color:var(--panel)}
+#scene,#shelf{position:absolute;inset:0;background:var(--ground);border-block:1px solid var(--line)}
+#scene[hidden],#shelf[hidden]{display:none}
+#scene{display:grid;grid-template-columns:230px minmax(0,1fr) minmax(0,34%);background:var(--panel);min-height:0}
+#dots{overflow:auto;padding:24px 12px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+#dots button{display:grid;grid-template-columns:22px 1fr;gap:6px;text-align:left;border:0;background:none;padding:7px 8px;color:var(--soft);line-height:1.3}
+#dots button[aria-current]{background:var(--ground);color:var(--ink);font-weight:700}
+#dots button[aria-current] span{color:var(--clay)}
+#page{overflow:auto;padding:36px 40px 28px}
+#words,#turn{max-width:34em;margin:0 auto}
+#words .tale{color:var(--clay);font:16px var(--display)}
+#words h2{font:400 36px/1.15 var(--display);margin:6px 0 20px;text-wrap:balance}
+#words p.prose{font:21px/1.65 'Alegreya',Georgia,serif;margin-bottom:1em}
+#words p.first::first-letter{float:left;font:400 3.3em/.9 var(--display);padding:.06em .1em 0 0;color:var(--clay)}
+#words .name-link{font:inherit;color:inherit;text-decoration-color:var(--clay);text-decoration-thickness:2px}
+#words .source{font-size:14px;color:var(--soft);margin-top:18px}
+.who-list{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0;padding-top:18px;border-top:1px solid var(--line)}
+.who-list button{display:flex;align-items:center;gap:8px;border-radius:20px}
+.who-list svg{width:20px;height:20px}
+#turn{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#plate{display:flex;flex-direction:column;justify-content:safe center;align-items:center;gap:12px;padding:28px;background:var(--ground);border-left:1px solid var(--line);overflow:auto;min-width:0}
+#plate figure{margin:0;width:100%;max-width:520px;display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
+#plate img{max-width:100%;max-height:34vh;border-radius:4px}
+.vase{display:block;width:100%;height:auto;border-radius:10px}
+#plate figcaption{font-size:13px;color:var(--soft);text-align:center;max-width:32em}#plate a{color:inherit}
+body.reading #over,body.reading #bar,body.reading .key,body.reading #back,body.reading #fwd{display:none}
+#main:has(#side:not([hidden])) #scene{grid-template-columns:200px minmax(0,1fr)}
+#main:has(#side:not([hidden])) #plate{display:none}
+@media(max-width:900px){#scene,#main:has(#side:not([hidden])) #scene{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 1fr}#dots{flex-direction:row;overflow-x:auto;padding:8px;border:0}#dots button b{display:none}#plate,#main:has(#side:not([hidden])) #plate{display:flex;grid-row:2;border:0;padding:8px 16px;max-height:34vh;justify-content:flex-start}#plate .museum,#plate figcaption{display:none}#plate figure{max-width:min(100%,38vh)}#page{grid-row:3;padding:20px}}
+#shelf{overflow:auto;padding:24px 20px 60px}
+#shelf>*{max-width:1100px;margin-inline:auto}
+.lib-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.lib-top h2{font:400 32px/1.2 var(--display);margin-right:auto}
+#filter{width:280px;max-width:100%}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.jump button{border-radius:20px}
+#shelf section{margin-top:30px}
+#shelf h3{font:400 24px/1.2 var(--display);padding-top:14px;border-top:1px solid var(--line)}
+#shelf section>p{color:var(--soft);margin:4px 0 14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:16px;align-items:start}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card>button{display:grid;grid-template-columns:128px minmax(0,1fr);align-items:start;width:100%;text-align:left;border:0;border-radius:0;background:none;padding:0}
+.card .vase{border-radius:6px;margin:14px 0 0 14px;width:114px}
+.card span.body{display:block;padding:12px 16px 14px 14px}
+.card .by{display:block;font-size:14px;color:var(--clay);margin-bottom:4px}
+.card strong{display:block;font:400 21px/1.25 var(--display);margin-bottom:6px}
+.card small{display:block;color:var(--soft);font-size:14px;margin-top:10px}
+.card .go{display:block;color:var(--clay);font-weight:700;margin-top:10px}
+.meter{display:block;height:4px;background:var(--line);border-radius:2px;margin-top:8px}.meter i{display:block;height:100%;background:var(--clay);border-radius:2px}
+.card ul{list-style:none;padding:0 16px 12px;margin:0}.card li button{border:0;background:none;padding:4px 0;text-align:left;color:var(--sea);text-decoration:underline}
+#dots .home{display:block;color:var(--clay);margin-bottom:8px}
+#dots .part{font:15px var(--display);color:var(--ink);padding:14px 8px 4px;border-top:1px solid var(--line);margin-top:6px}
+#words blockquote.quote{margin:16px 0;padding:6px 16px;border-left:3px solid var(--clay);font-style:italic}#words blockquote.quote cite{display:block;font-size:13px;font-style:normal;color:var(--soft);margin-top:4px}#words p.note{font-size:15px;color:var(--soft);border-top:1px dotted var(--soft);padding-top:8px}
+#words .more{display:block;margin:18px 0 0;color:var(--clay);font-weight:700}
+.inline-art{display:none;margin:20px 0 0;text-align:center}.inline-art img{max-width:100%;max-height:340px;border-radius:4px}.inline-art figcaption{font-size:13px;color:var(--soft)}.inline-art a{color:inherit}
+@media(max-width:900px){#dots .home,#dots .part{display:none}.inline-art{display:block}}
+#main:has(#side:not([hidden])) .inline-art{display:block}
+body.library #over,body.library #bar,body.library .key,body.library #back,body.library #fwd{display:none}
+#side figure{margin-top:12px}#side figure img{display:block;max-width:100%;max-height:260px;margin:auto;border-radius:6px}#side figcaption{font-size:13px;color:var(--soft);margin-top:4px}
+.name-link{display:inline;padding:0;border:0;border-radius:0;background:none;color:var(--sea);text-decoration:underline;text-underline-offset:2px}
+#main:has(#side:not([hidden])) #scene{right:340px}
+#side ul.tales li{padding:5px 0;border-top:1px solid var(--line)}
+@media(min-width:701px){#main:has(#side:not([hidden])) #zoombar{right:352px}}
+@media(max-width:700px){#main:has(#side:not([hidden])) #zoombar{display:none}#side{z-index:2}#main:has(#side:not([hidden])) #scene{right:0}}
+#lang{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 8px}
+#search{position:relative}#find{width:260px;max-width:100%}
+#hits{position:absolute;z-index:20;top:calc(100% + 4px);right:0;width:320px;max-width:90vw;max-height:min(380px,60vh);overflow:auto;list-style:none;margin:0;padding:4px;background:var(--panel);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+#hits[hidden]{display:none}
+#hits li{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:center;padding:6px 8px;border-radius:6px;cursor:pointer}
+#hits li[aria-selected="true"]{background:var(--ground);box-shadow:inset 0 0 0 1px var(--clay)}
+#hits svg{width:24px;height:24px}#hits small{display:block;color:var(--soft);font-size:13px;line-height:1.3}#hits mark{background:none;color:var(--clay)}
+#hits li.none{display:block;cursor:default;color:var(--soft)}
+@media(max-width:700px){#hits{right:auto;left:0}}
+.key{display:flex;flex-wrap:wrap;gap:14px;padding:4px 20px 8px;font-size:13px;color:var(--soft);flex:none}
+.key span::before{content:"";display:inline-block;width:18px;height:3px;margin-right:6px;vertical-align:middle;background:var(--c)}
+.key a{color:inherit;margin-left:auto}.key .linkbtn{margin-left:auto;border:0;background:none;color:inherit;font:inherit;font-size:13px;padding:0;text-decoration:underline;cursor:pointer}.key .linkbtn:hover{color:var(--clay)}
+@media(max-width:700px){#side{position:absolute;inset:0;width:auto}#bar{height:170px;flex-direction:column;gap:8px}h1{font-size:21px;width:100%}}
+/* ---- geographic map, painted like a vase */
+#atlas{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1fr) 360px;background:var(--ground);border-top:1px solid var(--line)}
+#atlas[hidden]{display:none}
+body.atlas #over,body.atlas #bar,body.atlas .key,body.atlas #back,body.atlas #fwd{display:none}
+#chart{position:relative;min-height:0;background:var(--seabg,#1f1613);overflow:hidden}
+#sea{display:block;width:100%;height:100%;touch-action:none;cursor:grab}#sea.dragging{cursor:grabbing}
+#sea text{font-family:var(--body);fill:#fff4dc;stroke:#1f1613;paint-order:stroke;stroke-linejoin:round}
+.spot{cursor:pointer}.spot .disc{fill:#f2dfba;stroke:#1f1613}.spot:hover .disc,.spot:focus-visible .disc,.spot.on .disc{fill:#fff}
+.spot:focus-visible{outline:none}.spot.on .ring,.spot:focus-visible .ring{opacity:1}.spot .ring{fill:none;stroke:#fff;opacity:0}
+.tools{position:absolute;left:12px;top:12px;display:flex;gap:6px;flex-wrap:wrap}
+.atlasbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0}.atlasbar span{font-size:13px;color:var(--soft);width:100%}.atlasbar button{padding:3px 10px;border-radius:14px;font-size:13px}.atlasbar button[aria-pressed=true]{background:var(--clay);color:#fff;border-color:var(--clay)}.worlds[hidden],[data-z][hidden]{display:none!important}.legend{position:absolute;left:12px;bottom:12px;background:#1f1613e6;color:#f2dfba;border:1px solid #dd9057;border-radius:8px;padding:8px 12px;font-size:13px;line-height:1.7}
+.legend i{display:inline-block;width:13px;height:13px;border-radius:50%;background:#f2dfba;margin-right:8px;vertical-align:-2px}.legend i.guess{background:#cc7a45;border:2px dashed #fff4dc}
+#guide{overflow:auto;padding:18px 20px 40px;background:var(--panel);border-left:1px solid var(--line)}
+#guide h2{font:400 28px/1.15 var(--display);margin-bottom:6px}#guide h3{font:400 19px/1.2 var(--display);margin:18px 0 6px}
+#guide .jbtn{display:block;width:100%;text-align:left;margin-bottom:8px;padding:10px 12px}#guide .jbtn small{display:block;color:var(--soft)}
+#guide ul{list-style:none;padding:0;margin:0}#guide li button{display:block;width:100%;text-align:left;margin-bottom:4px}
+#guide .chips{display:flex;flex-wrap:wrap;gap:6px}#guide .chips button{display:flex;align-items:center;gap:6px}#guide .chips svg{width:18px;height:18px}
+#guide .walk{display:flex;gap:8px;align-items:center;margin:14px 0}
+#guide ol{padding-left:24px;margin:8px 0}#guide ol button{border:0;background:none;padding:2px 4px;text-align:left}#guide ol [aria-current] {color:var(--clay);font-weight:700}
+.badge{display:inline-block;font-size:13px;border:1px solid var(--line);border-radius:20px;padding:1px 10px;margin:4px 0 8px;color:var(--soft)}
+.whereis{margin:6px 0 0}
+.worlds{display:flex;margin-right:10px}.worlds button{border-radius:0}.worlds button:first-child{border-radius:8px 0 0 8px}.worlds button:last-child{border-radius:0 8px 8px 0}
+.worlds button[aria-pressed="true"]{background:#dd9057;border-color:#dd9057;color:#1f1613;font-weight:700}
+.tools{right:12px}.tools>button[hidden]{display:none}
+@media(max-width:900px){#atlas{grid-template-columns:minmax(0,1fr);grid-template-rows:55% minmax(0,1fr)}#guide{border-left:0;border-top:1px solid var(--line)}.legend{display:none}}
+/* ---- words that come from the myths */
+#glossary{position:absolute;inset:0;overflow:auto;background:var(--ground);border-top:1px solid var(--line);padding:24px 20px 60px}
+#glossary[hidden],#books[hidden],#about[hidden]{display:none}#about{position:absolute;inset:0;overflow:auto;background:var(--ground);border-top:1px solid var(--line);padding:24px 20px 60px}#about>*{max-width:760px;margin-inline:auto}#about h2{font:400 32px/1.15 var(--display)}#about h3{font:400 21px/1.2 var(--display);margin:26px auto 4px}#about p{margin-block:6px;line-height:1.55}#about a{color:var(--sea)}body.about #over,body.about #bar,body.about .key,body.about #back,body.about #fwd{display:none}#books{position:absolute;inset:0;overflow:auto;background:var(--ground);border-top:1px solid var(--line);padding:24px 20px 60px}#books>*{max-width:1100px;margin-inline:auto}#books h2{font:400 32px/1.15 var(--display)}#books>p{color:var(--soft);margin-block:6px 16px}#blist{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}.book{display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px}.book svg{flex:0 0 96px;width:96px;height:140px;border-radius:4px}.book>div{text-align:left;min-width:0}.book svg svg path,.book svg text{fill:#f1e3c4!important}.book h3{font:400 19px/1.2 var(--display);margin:0 0 4px}.book .by{color:var(--soft);font-size:14px}.book .uses{font-size:14px;margin-top:6px}.book:has(.bnote){grid-column:1/-1}.book .bnote{font-size:14px;margin:8px 0 0;line-height:1.45}.book .uses a{color:var(--sea)}.book .uses button{border:0;background:none;color:var(--sea);padding:0 6px 0 0;cursor:pointer;font:inherit;text-decoration:underline}.book a.read{display:inline-block;margin-top:8px;color:var(--clay);font-weight:700}body.books #over,body.books #bar,body.books .key,body.books #back,body.books #fwd{display:none}#plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin:10px auto 34px}.pcard{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:6px}.pcard img{width:100%;height:auto;border-radius:4px;border:1px solid var(--line);background:#fff}.pcard b{font:400 18px/1.2 var(--display)}.pcard span{color:var(--soft);font-size:14px}.pcard a{color:var(--clay);font-weight:700}#glossary>*{max-width:1100px;margin-inline:auto}
+body.gloss #over,body.gloss #bar,body.gloss .key,body.gloss #back,body.gloss #fwd{display:none}
+#glossary table.latin{width:100%;border-collapse:collapse;font-size:16px}#glossary table.latin th{text-align:left;color:var(--soft);font-weight:600;border-bottom:2px solid var(--line);padding:6px 8px}#glossary table.latin td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}#glossary .gr{color:var(--soft);font-size:13px}#glossary p.latinfo{max-width:760px}#glist>.latinfo,#glist>table.latin{grid-column:1/-1}
+#glossary h2{font:400 32px/1.15 var(--display)}#glossary>p{color:var(--soft);margin-block:6px 14px}
+.gbar{display:flex;flex-wrap:wrap;gap:8px}#gfind{flex:1;min-width:220px}
+.gbar button[aria-pressed="true"]{background:var(--clay);border-color:var(--clay);color:var(--panel);font-weight:700}
+#glist{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin-top:18px}
+.word{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.word h3{font:400 24px/1.2 var(--display)}.word .src{font:italic 16px 'Alegreya',Georgia,serif;color:var(--clay);margin-bottom:6px}
+.word .tag{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:20px;padding:0 9px;color:var(--soft);margin-top:8px;margin-right:8px}
+.word.k-mixup{border-style:dashed;border-color:var(--blood)}.word.k-mixup .tag{color:var(--blood);border-color:var(--blood)}
+#stories,#places,#glossbtn,#booksbtn{border-color:var(--clay);color:var(--clay);font-weight:700}
+#glossbtn[aria-expanded="true"],#booksbtn[aria-expanded="true"][aria-expanded="true"]{background:var(--clay);color:var(--panel)}
+/* ---- header: sections together, search and language at the right edge */
+h1{margin-right:12px;cursor:pointer}
+#nav{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px}
+#nav button,#stories,#places,#glossbtn,#booksbtn{border:0;background:none;color:var(--ink);font-weight:500;border-radius:7px;padding:4px 14px}
+#nav button:hover{background:var(--ground)}
+#nav button[aria-expanded="true"],body:not(.reading):not(.library):not(.atlas):not(.gloss):not(.gallery):not(.books):not(.about) #homebtn{background:var(--clay);color:var(--panel);font-weight:700}
+#search{margin-left:auto}
+#langbox{display:flex;align-items:center;gap:6px;color:var(--soft);padding-left:12px;border-left:1px solid var(--line)}
+#langbox svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6}
+#langbox #lang{border:0;background:none;padding:4px 0;cursor:pointer;font-size:15px}#lang option{background:var(--panel);color:var(--ink)}
+#back,#fwd{position:absolute;bottom:12px;z-index:1;border-radius:20px;box-shadow:0 2px 10px rgba(0,0,0,.14)}
+#back{left:14px}#fwd{right:14px}#main:has(#side:not([hidden])) #fwd{right:354px}
+@media(max-width:700px){header{padding:8px 12px;gap:8px}h1{width:auto;flex:1;order:0;margin:0}#langbox{order:1;border:0;padding:0}#nav{order:2;width:100%}#nav button{flex:1;padding:4px 6px}#search{order:3;width:100%;margin:0}#find{width:100%}#main:has(#side:not([hidden])) #fwd{display:none}}
+/* ---- story controls */
+#turn{margin-top:22px}#turn #steps{width:100%;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--line)}
+#turn #next{background:var(--clay);border-color:var(--clay);color:var(--panel);font-weight:700;padding-inline:20px}
+#turn #mapbtn{margin-left:auto}#turn #leave{border-color:transparent;background:none;color:var(--soft)}
+/* ---- enlarged pictures */
+.zoomable{cursor:zoom-in}
+#zoom{margin:auto;width:min(1100px,94vw);max-height:94vh;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink);text-align:center;overflow:auto}
+#zoom::backdrop{background:rgba(12,9,7,.82)}
+#zoom img{display:block;margin:0 auto;width:100%;height:auto;max-height:76vh;object-fit:contain}
+#zoom .vase{width:min(100%,calc(76vh * 1.25));margin:0 auto;max-height:78vh}
+#bigcap{margin-top:10px;font-size:14px;color:var(--soft)}#bigcap a{color:var(--sea)}
+#unzoom{display:block;margin:0 0 10px auto}
+/* ---- source links */
+.sources{font-size:15px;margin-top:20px;color:var(--soft)}.sources a{color:var(--sea);margin-right:14px;display:inline-block}
+a.cite{color:var(--sea);font-size:14px}#side li>a.cite{display:inline-block;margin-bottom:8px}
+/* ---- art gallery */
+#gallery{position:absolute;inset:0;overflow:auto;background:var(--ground);border-top:1px solid var(--line);padding:24px 20px 60px}
+#gallery[hidden]{display:none}#gallery>*{max-width:1100px;margin-inline:auto}
+#gallery h2{font:400 32px/1.15 var(--display)}#gallery>p{color:var(--soft);margin-block:6px 14px}
+body.gallery #over,body.gallery #bar,body.gallery .key,body.gallery #back,body.gallery #fwd{display:none}
+#afind{flex:1;min-width:220px}
+#alist{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-top:18px}
+.piece{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.piece img{width:100%;height:250px;object-fit:contain;background:#1b1512}
+.piece figcaption{padding:10px 12px 4px;font-size:14px;line-height:1.4}.piece figcaption a{color:var(--sea);display:block;font-size:12px;margin-top:4px}
+.piece .whom{padding:4px 12px 12px;margin-top:auto;display:flex;flex-wrap:wrap;gap:4px 12px}
+#nav button{white-space:nowrap}@media(max-width:430px){#nav button{font-size:14px;padding:4px 2px}}
+</style>
+</head>
+<body>
+<div id="app">
+<header>
+  <h1>Threads of Greek Myth</h1>
+  <nav id="nav">
+  <button id="homebtn" aria-label="Home: the timeline from the beginning">⌂ Home</button>
+  <button id="stories" aria-expanded="false">Stories</button>
+  <button id="places" aria-expanded="false">Places</button>
+  <button id="glossbtn" aria-expanded="false">Terms</button>
+  <button id="artbtn" aria-expanded="false">Art</button>
+  <button id="booksbtn" aria-expanded="false">Books</button>
+  </nav>
+  <div id="search"><input id="find" type="text" placeholder="Find a character" aria-label="Find a character" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list"><ul id="hits" role="listbox" hidden></ul></div>
+  <label id="langbox"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.5 3.5 3.5 14.500 0 18M12 3c-3.5 3.5-3.5 14.500 0 18"/></svg><select id="lang" aria-label="Language"><option value="en">English</option><option value="pt">Português</option><option value="lt">Lietuvių</option></select></label>
+</header>
+<div id="tagbar" aria-label="Filter by tag"></div>
+<svg id="over" aria-label="All ages. Click or drag to move."></svg>
+<div id="main">
+  <svg id="field" aria-label="Characters and their connections" tabindex="0"></svg>
+  <div id="zoombar"><button id="zout" aria-label="Zoom out">−</button><button id="zlevel" aria-label="Reset zoom">100%</button><button id="zin" aria-label="Zoom in">+</button></div>
+  <button id="back" aria-label="Slide earlier">← Earlier</button><button id="fwd" aria-label="Slide later">Later →</button>
+  <div id="scene" hidden><nav id="dots" aria-label="Chapters"></nav><article id="page" tabindex="-1"><div id="words"></div><div id="turn"></div></article><figure id="plate"></figure></div>
+  <div id="shelf" hidden></div>
+  <div id="gallery" hidden></div><div id="glossary" hidden></div><div id="books" hidden></div><div id="about" hidden></div>
+  <div id="atlas" hidden>
+    <div id="chart"><svg id="sea" role="group" aria-label="Map of the places in the myths"></svg>
+      <div class="tools"><span class="worlds"><button data-w="real" aria-pressed="true">Real world</button><button data-w="myth" aria-pressed="false">Mythical world</button></span><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">−</button><button data-z="greece">Greece</button><button data-z="all">Whole map</button></div>
+      <div class="legend" id="legend"><div><i></i>Named in the ancient story</div><div><i class="guess"></i>Later tradition or guess</div><div>Coastlines: Natural Earth</div></div>
+    </div>
+    <aside id="guide" aria-live="polite"></aside>
+  </div>
+  <aside id="side" hidden></aside>
+</div>
+<div id="bar"><div id="told" aria-live="polite"><p class="muted">Loading the myths…</p></div><div id="steps" hidden><button id="prev">Back</button><span id="count"></span><button id="next">Next</button><button id="mapbtn">See connections</button><button id="leave">Leave story</button></div></div>
+<dialog id="zoom" aria-label="Enlarged picture"><button id="unzoom">Close</button><div id="big"></div><p id="bigcap"></p></dialog>
+<div class="key">
+  <span style="--c:var(--clay)">Parent to child</span><span style="--c:var(--sea)">Love and marriage</span><span style="--c:var(--blood)">Conflict</span><span style="--c:var(--olive)">Help</span><span style="--c:var(--soft)">Other</span>
+  <button id="aboutbtn" aria-expanded="false" class="linkbtn">About</button>
+</div>
+</div>
+<script>
+(async()=>{
+const $=id=>document.getElementById(id);
+const told=$('told'),field=$('field'),over=$('over'),side=$('side');
+let tagIds,books_,chars,links,stories,eras,icons,tales,groups,coast,places,journeys,other,glossary,sources,extraArt,threadIx,threads=[];
+try{[tagIds,books_,chars,links,stories,eras,icons,tales,groups,coast,places,journeys,other,glossary,sources,extraArt]=await Promise.all(['tags','books','characters','connections','stories','eras','icons','tales','groups','coast','places','journeys','otherworld','glossary','sources','art'].map(n=>fetch(`data/${n}.json`).then(r=>{if(!r.ok)throw Error(n);return r.json()})));
+  threadIx=await fetch('data/threads.json').then(r=>r.ok?r.json():[]);threads=await Promise.all(threadIx.map(id=>fetch(`data/threads/${id}.json`).then(r=>{if(!r.ok)throw Error(id);return r.json()})));
+  await Promise.all(threads.filter(t=>t.atlas).map(async t=>{const j=u=>fetch(`data/threads/${u}.json`).then(r=>{if(!r.ok)throw Error(u);return r.json()});t.atlasData=await j(t.atlas);const w=t.atlasData.real;if(w?.coast)w.coastData=await j(w.coast);}));}
+catch(e){told.textContent='The data could not be loaded ('+e.message+'). Run check.py to find the mistake, then reload.';return;}
+let LANG='en';try{LANG=new URLSearchParams(location.search).get('lang')||localStorage.getItem('myth-lang')||'en';}catch(e){}
+const mainChars=chars,mainLinks=links,mainEras=eras,tChars=threads.flatMap(t=>t.characters),tLinks=threads.flatMap(t=>t.connections),tEras=threads.flatMap(t=>t.eras);
+threads.forEach(t=>{const o=stories.find(q=>q.id===t.story);if(o)o.thread=t.id;});
+let tr={ui:{},s:{},forms:{}};
+if(LANG!=='en')try{const r=await fetch(`data/lang/${LANG}.json`);if(r.ok){tr=await r.json();if(tr.words)glossary=tr.words;}else LANG='en';}catch(e){LANG='en';}
+const T=(k,v={})=>String(tr.ui[k]||k).replace(/\{(\w+)\}/g,(m,n)=>v[n]??m);
+const S=s=>tr.s[s]||s;
+const lead_=t=>t.split(/(?<=[.!?][”“"]?)\s+(?=[\p{Lu}„“])/u).slice(0,2).join(' ');
+const over_=(o,keys)=>{if(o)for(const k of keys)if(o[k])o[k]=Array.isArray(o[k])?o[k].map(S):S(o[k]);};
+if(LANG!=='en'){
+  [...chars,...tChars].forEach(c=>{c.english=c.name;c.ancientEn=c.ancient;over_(c,['name','role','aka','intro','summary','symbols','home','versions','ancient']);over_(c.image,['title','date']);});
+  [...links,...tLinks].forEach(l=>{l.code=l.label;l.refEn=l.ref;over_(l,['label','text','ref']);});
+  [...eras,...tEras].forEach(e=>over_(e,['title','name']));threads.forEach(t=>over_(t,['title','author','blurb']));groups.forEach(g=>over_(g,['title','intro']));tales.forEach(o=>over_(o,['title']));
+  threads.forEach(t=>Object.values(t.atlasData||{}).forEach(w=>over_(w,['title','intro','homeLabel','badge'])));
+  [...places,...other.places,...threads.flatMap(t=>Object.values(t.atlasData||{}).flatMap(w=>w.places))].forEach(p=>over_(p,['name','note','source']));
+  [...journeys,...other.journeys,...threads.flatMap(t=>Object.values(t.atlasData||{}).flatMap(w=>w.journeys))].forEach(j=>{over_(j,['title','intro']);j.stops.forEach(q=>over_(q,['title','text']));});
+  stories.forEach(o=>{over_(o,['title','blurb','by','sources']);o.steps.forEach(q=>{if(q.long&&!tr.s[q.text])q.text=lead_(S(q.long[0]));over_(q,['title','part','text','long','note']);over_(q.scene,['caption']);over_(q.art,['caption']);});});
+  extraArt.forEach(a=>over_(a,['title','date']));
+  [...extraArt,...[...chars,...tChars].map(c=>c.image)].forEach(a=>{if(a&&a.date)a.date=a.date.replace(/\.$/,'');});
+  // the fixed parts of the page
+  document.documentElement.lang=LANG==='pt'?'pt-BR':LANG;document.title=T(document.title);
+  const walk_=document.createTreeWalker($('app'),NodeFilter.SHOW_TEXT);let n;
+  while((n=walk_.nextNode())){const k=n.nodeValue.trim();if(tr.ui[k])n.nodeValue=n.nodeValue.replace(k,tr.ui[k]);}
+  $('app').querySelectorAll('[aria-label],[placeholder]').forEach(el=>['aria-label','placeholder'].forEach(a=>{const k=el.getAttribute(a);if(k&&tr.ui[k])el.setAttribute(a,tr.ui[k]);}));
+}
+$('lang').value=LANG;
+$('lang').onchange=()=>{const v=$('lang').value;try{localStorage.setItem('myth-lang',v);}catch(e){}const u=new URL(location.href);u.searchParams.delete('lang');if(u.href!==location.href)location.replace(u);else location.reload();};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const by=Object.fromEntries([...chars,...tChars].map(c=>[c.id,c]));
+let idOf,NAMES;
+function rebuildNames(){idOf=Object.fromEntries(chars.map(c=>[c.name,c.id]));for(const [id,list] of Object.entries(tr.forms||{}))if(by[id]&&chars.includes(by[id]))for(const f of list)idOf[f]=id;
+  NAMES=new RegExp(`(?<!\\p{L})(${Object.keys(idOf).sort((a,b)=>b.length-a.length).join('|')})(?!\\p{L})`,'gu');}
+rebuildNames();
+// Argos is also a city, so it only links where the dog is part of the scene.
+const named=(text,who=[])=>esc(text).replace(NAMES,n=>idOf[n]==='argos'&&!who.includes('argos')?n:`<button class="name-link" data-go="${idOf[n]}">${n}</button>`);
+const ROMAN=['','i','ii','iii','iv','v','vi','vii','viii','ix','x','xi','xii','xiii','xiv','xv','xvi','xvii','xviii','xix','xx','xxi','xxii','xxiii','xxiv'];
+const out_=(url,label,cls='')=>`<a${cls?` class="${cls}"`:''} href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>`;
+// turn a citation such as "Iliad 3" into a link to the text, when we have one
+const cite=(en,shown)=>{const a=(en||shown).split('; '),b=shown.split('; ');return a.map((part,i)=>{for(const [re,url] of sources.cites){const m=part.match(new RegExp(re));if(m)return out_(url.replace('{n}',m[1]).replace('{r}',ROMAN[m[1]]),b[i]||part,'cite');}return esc(b[i]||part);}).join('; ');};
+const originals=(st)=>{let list=(sources.stories[story.id]||[]).map(([label,url])=>[T(label),url]);
+  if(st.book&&(story.id==='iliad'||story.id==='odyssey'))list=[[`${T(story.id==='iliad'?'Homer, Iliad':'Homer, Odyssey')}, ${T('book')} ${st.book}`,`https://classics.mit.edu/Homer/${story.id}.${st.book}.${ROMAN[st.book]}.html`]];
+  if(st.ref){const b=st.ref.split('.')[0];if(sources.ovid&&sources.ovid[b])list=[[`${T('Ovid, Metamorphoses')} ${st.ref} (${T('lines of the Latin text, approximate')})`,sources.ovid[b]],...list.filter(([l])=>!/Metamorphoses/.test(l))];}
+  return list.length?`<p class="sources">${T('Read the original (in English):')} ${list.map(([l,u])=>out_(u,l)).join(' ')}</p>`:'';};
+const rel_=l=>LANG==='lt'?`${esc(by[l.from].name)} → ${esc(by[l.to].name)}: ${esc(l.label)}`:`${esc(by[l.from].name)} ${esc(l.label)} ${esc(by[l.to].name)}`;
+const COL={parent:'--clay',love:'--sea',conflict:'--blood',help:'--olive',kin:'--soft',then:'--soft'};
+const BASE=58,PAD=110,MAIN=1.8;let B=BASE*MAIN,LAST=Math.max(...eras.map(e=>e.to));let SCALE=B,WORLD=LAST*SCALE+PAD*2,tz=1;
+let thread=null,saved={},tag=null,x=0,W=1000,H=480,sel=null,hover=null,story=null,step=0,resting=true,timer,anim,line=null,hline=null,view='scene';
+const active=()=>hline||(hover?null:line);
+const X=c=>PAD+c.when*SCALE, Y=c=>40+c.row*((H-122)/6);
+const icon=(n,s,px,py)=>`<svg x="${px}" y="${py}" width="${s}" height="${s}" viewBox="0 0 512 512">${icons[n]||''}</svg>`;
+const maxX=()=>Math.max(0,WORLD-W);
+
+function geo(l){
+  const a=by[l.from],b=by[l.to];let x1=X(a),y1=Y(a),x2=X(b),y2=Y(b);
+  const dx=x2-x1,dy=y2-y1,twin=links.some(o=>o!==l&&((o.from===l.to&&o.to===l.from)||(o.from===l.from&&o.to===l.to)));
+  const bend=twin?(l.type==='parent'?-16:16):0;
+  let c1,c2;
+  if(Math.abs(dx)<90){const s=26+Math.abs(bend);c1=[x1+(bend<0?-s:s),y1+dy*.25];c2=[x2+(bend<0?-s:s),y2-dy*.25];}
+  else{c1=[x1+dx*.5,y1+bend*2];c2=[x2-dx*.5,y2+bend*2];}
+  return [[x1,y1],c1,c2,[x2,y2]];
+}
+const at=(p,t)=>[0,1].map(i=>(1-t)**3*p[0][i]+3*(1-t)**2*t*p[1][i]+3*(1-t)*t*t*p[2][i]+t**3*p[3][i]);
+
+function focusSet(){
+  const k=active();if(k)return new Set([k.from,k.to]);
+  if(story)return new Set(story.steps[step].focus);
+  const id=hover||sel;return id?new Set([id]):null;
+}
+const hubLink=l=>thread&&thread.hub&&(l.from===thread.hub||l.to===thread.hub);
+const major=l=>thread?true:l.main!==undefined?l.main:['parent','love','kin'].includes(l.type);
+const visT=id=>!tag||(by[id].tags||[]).includes(tag);
+const filtering=()=>!!tag;
+const plain_=l=>visT(l.from)&&visT(l.to)&&(major(l)||filtering());
+const lit=(l,f)=>active()?l===active():!f?plain_(l):story&&!hover?f.has(l.from)&&f.has(l.to):f.has(l.from)||f.has(l.to);
+
+function build(){
+  let s='<g id="world">';
+  eras.forEach(e=>{const px=PAD+e.from*SCALE;s+=`<line x1="${px}" x2="${px}" y1="0" y2="${H}" stroke="${e.color||'var(--line)'}" stroke-dasharray="2 6"/><text class="muted" x="${px+10}" y="${H-7}" style="font:15px var(--display);fill:${e.color||'var(--soft)'}">${esc(e.title)}</text>`;});
+  links.forEach((l,i)=>{
+    const p=geo(l),d=`M${p[0]}C${p[1]} ${p[2]} ${p[3]}`,par=l.type==='parent';
+    const tip=at(p,.9),tail=at(p,.86),ang=Math.atan2(tip[1]-tail[1],tip[0]-tail[0])*180/Math.PI;
+    s+=`<g class="link" data-i="${i}"><path d="${d}" fill="none" stroke="var(${COL[l.type]})" stroke-width="${par?9:2}" stroke-opacity="${par?.34:.75}" ${l.type==='help'?'stroke-dasharray="7 4"':''}/><path transform="translate(${tip}) rotate(${ang})" d="M-5 -6L6 0L-5 6Z" fill="var(${COL[l.type]})"/></g>`;
+  });
+  s+='<g id="labels"></g>';
+  chars.forEach(c=>{s+=`<g class="node" data-id="${c.id}" tabindex="0" role="button" aria-label="${esc(c.name)}, ${esc(c.role)}"><circle cx="${X(c)}" cy="${Y(c)}" r="22"/>${icon(c.icon,28,X(c)-14,Y(c)-14)}<text class="name halo" x="${X(c)}" y="${Y(c)+37}">${esc(c.name)}</text><text class="role halo" x="${X(c)}" y="${Y(c)+51}">${esc(c.role)}</text></g>`;});
+  field.innerHTML=s+'</g>';
+}
+
+function paint(){
+  const f=focusSet();
+  const near=f&&new Set(f);
+  if(f)links.forEach(l=>{if(lit(l,f)){near.add(l.from);near.add(l.to);}});
+  field.querySelectorAll('.node').forEach(n=>{const id=n.dataset.id;n.classList.toggle('dim',f?!near.has(id):!visT(id));n.classList.toggle('on',!!f&&f.has(id));});
+  field.querySelectorAll('.link').forEach(g=>{
+    const l=links[g.dataset.i],long=Math.abs(X(by[l.from])-X(by[l.to]))>W*.8;
+    g.style.opacity=f?(lit(l,f)?1:.07):(plain_(l)?(long||hubLink(l)?.2:1):0);
+  });
+  labels();
+}
+
+function labels(){
+  const box=$('labels');if(!box)return;
+  field.classList.toggle('rest',resting);
+  if(!resting){box.innerHTML='';return;}
+  const f=focusSet();
+  const taken=chars.map(c=>[X(c)-46,Y(c)-24,X(c)+46,Y(c)+55]);
+  const vis=links.filter(l=>{if(!lit(l,f)||(!f&&hubLink(l)))return false;const a=X(by[l.from])-x,b=X(by[l.to])-x;return Math.max(a,b)>0&&Math.min(a,b)<W&&(f||Math.abs(a-b)<W*.65);})
+    .sort((a,b)=>Math.abs(by[a.from].when-by[a.to].when)-Math.abs(by[b.from].when-by[b.to].when));
+  let s='';
+  for(const l of vis){
+    const p=geo(l),w=l.label.length*6.6+8;
+    const one=l===active();
+    for(const t of one?[.5,.38,.62,.27,.73,.18,.82,.1,.9,.05,.95]:[.5,.38,.62,.27,.73]){
+      const [cx,cy]=at(p,t);if(cx-x<w/2||cx-x>W-w/2)continue;
+      const r=[cx-w/2,cy-9,cx+w/2,cy+7];
+      if(!one&&taken.some(o=>r[0]<o[2]&&r[2]>o[0]&&r[1]<o[3]&&r[3]>o[1]))continue;
+      taken.push(r);s+=`<text class="lab halo" x="${cx}" y="${cy+4}" style="fill:var(${COL[l.type]})">${esc(l.label)}</text>`;break;
+    }
+  }
+  box.innerHTML=s;
+}
+
+function overview(){
+  const w=over.clientWidth;if(!w)return;const k=w/WORLD;let s='';
+  eras.forEach(e=>{const a=(PAD+e.from*SCALE)*k,b=(PAD+e.to*SCALE)*k;s+=`<rect x="${a+1}" y="4" width="${b-a-2}" height="56" rx="5" fill="var(--panel)" stroke="${e.color||'var(--line)'}" stroke-width="${e.color?2:1}"/><text x="${a+8}" y="20" style="font:${w<700?10:14}px var(--display)">${esc(w<700?(e.title.includes(':')?e.title.split(':')[0]:e.title.split(' ').pop()):e.title)}</text>`;});
+  const f=focusSet();
+  chars.forEach(c=>{const on=f&&f.has(c.id);s+=`<circle cx="${X(c)*k}" cy="${27+c.row*4.8}" r="${on?4:2}" fill="var(${on?'--clay':'--soft'})"/>`;});
+  s+=`<rect x="${x*k+1}" y="2" width="${Math.min(w-2,W*k)}" height="60" rx="6" fill="var(--clay)" fill-opacity=".1" stroke="var(--clay)" stroke-width="2"/>`;
+  over.innerHTML=s;
+}
+
+function tell(){
+  if(story){const st=story.steps[step];told.innerHTML=`<h2>${esc(st.title)}</h2><p>${named(st.text,st.focus)}</p>`;return;}
+  if(line){told.innerHTML=`<h2 style="color:var(${COL[line.type]})">${rel_(line)}</h2><p>${named(line.text,[line.from,line.to])}${line.ref?` <span class="muted">(${cite(line.refEn,line.ref)})</span>`:''}</p><p style="display:flex;gap:8px;margin-top:8px">${[line.from,line.to].map(id=>`<button data-go="${id}">${T('About')} ${esc(by[id].name)}</button>`).join('')}</p>`;return;}
+  if(!resting){told.innerHTML=`<p class="muted">${T('Sliding… stop to read this part.')}</p>`;return;}
+  const mid=x+W/2;
+  const era=eras.find(e=>mid<PAD+e.to*SCALE)||eras[eras.length-1];
+  const near=links.map(l=>{const a=X(by[l.from]),b=X(by[l.to]);return {l,d:Math.abs((a+b)/2-mid)+Math.abs(a-b)*.6};})
+    .map(o=>{const n=[o.l.from,o.l.to].filter(id=>X(by[id])>x&&X(by[id])<x+W).length;return {...o,n,d:o.d+(2-n)*1e5};})
+    .filter(o=>o.n).sort((a,b)=>a.d-b.d);
+  const texts=[...new Set(near.map(o=>o.l.text))].slice(0,W<700?3:4).map(t=>near.find(o=>o.l.text===t).l)
+    .sort((a,b)=>by[a.from].when+by[a.to].when-by[b.from].when-by[b.to].when);
+  const head=thread?`<p class="threadhead"><span title="${esc(thread.blurb)}"><b>${esc(thread.title)}</b>, ${esc(thread.author)}, ${esc(T(thread.date))}. ${esc(thread.blurb)}</span><button data-thread="">← ${T('Back to the Greek-Latin thread')}</button></p>`:'';
+  told.innerHTML=`${head}<h2>${esc(era.title)}</h2><div class="cols">${texts.map(l=>`<p>${named(l.text,[l.from,l.to])}</p>`).join('')}</div>`;
+}
+
+function move(){
+  field.querySelector('#world')?.setAttribute('transform',`translate(${-x},0)`);overview();
+}
+function settle(){
+  resting=false;labels();field.classList.remove('rest');tell();
+  clearTimeout(timer);timer=setTimeout(()=>{resting=true;labels();tell();},450);
+}
+function tzoom(z,keep){
+  z=Math.max(.2,Math.min(2,z));if(Math.abs(z-tz)<.001){return;}
+  cancelAnimationFrame(anim);
+  const mid=keep??((x+W/2-PAD)/SCALE);
+  tz=z;SCALE=B*z;WORLD=LAST*SCALE+PAD*2;
+  x=Math.max(0,Math.min(maxX(),PAD+mid*SCALE-W/2));
+  build();move();paint();tell();overview();$('zlevel').textContent=Math.round(z*100)+'%';
+}
+function fitLine(l){
+  const a=by[l.from].when,b=by[l.to].when,span=Math.abs(a-b);
+  const z=span*B>W*.78?(W*.78)/(span*B):1;
+  tzoom(Math.max(.2,z),(a+b)/2);
+  glide(PAD+((a+b)/2)*SCALE-W/2);
+}
+function slide(v){cancelAnimationFrame(anim);x=Math.max(0,Math.min(maxX(),v));move();settle();}
+function glide(v){
+  v=Math.max(0,Math.min(maxX(),v));
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches||document.hidden){slide(v);return;}
+  cancelAnimationFrame(anim);const from=x,t0=performance.now();
+  const tick=t=>{const k=Math.max(0,Math.min(1,(t-t0)/600));x=from+(v-from)*(1-(1-k)**3);move();settle();if(k<1)anim=requestAnimationFrame(tick);};
+  anim=requestAnimationFrame(tick);
+}
+const centre=ids=>{const xs=ids.map(i=>X(by[i])).sort((a,b)=>a-b),n=xs.length,lo=xs[0],hi=xs[n-1];glide((hi-lo<W*.8?(lo+hi)/2:(xs[(n-1)>>1]+xs[n>>1])/2)-W/2);};
+
+function open(id){
+  line=hline=null;sel=id;const c=by[id];side.hidden=!c;
+  if(c){
+    const rel=links.filter(l=>l.from===id||l.to===id);
+    const played=stories.map(o=>({o,at:o.steps.flatMap((st,i)=>st.focus.includes(id)?[i]:[])})).filter(p=>p.at.length);
+    const other=tales.filter(t=>t.who.includes(id));
+    const tn=thread?.notes?.[id];
+    side.innerHTML=`<div class="top"><svg class="big" viewBox="0 0 512 512" aria-hidden="true">${icons[c.icon]||''}</svg><button id="close">${T('Close')}</button></div>
+    <h2>${esc(c.name)}</h2><div class="gk" lang="el">${esc(c.greek||'')}</div>
+    <p class="who">${esc(tn?S(tn.role):c.role)}</p>${(c.tags||[]).length?`<p class="tagchips">${c.tags.map(t=>`<span class="tagchip">${esc(tagName(t))}</span>`).join('')}</p>`:''}${c.aka?`<p class="aka">${T('Called')} ${esc(c.aka)}</p>`:''}
+    ${tn?`<h3>${T('In this work')}</h3><p class="intro">${esc(S(tn.text))}</p>`:''}
+    ${c.intro?`<p class="intro">${esc(c.intro)}</p>`:''}
+    ${c.image?`<figure><img src="${esc(c.image.src)}" alt="${esc(c.image.title)}"><figcaption>${esc(c.image.title)}, ${esc(c.image.date)}. <a href="${esc(c.image.url)}" target="_blank" rel="noopener">${esc(c.image.credit)}</a></figcaption></figure>`:''}
+    ${facts(c)}
+    <h3>${T(tn?'In Greek myth':'Story')}</h3><p>${esc(c.summary)}</p>
+    ${c.versions?`<h3>${T('Other versions')}</h3><p>${esc(c.versions)}</p>`:''}
+    ${(()=>{const read=played.filter(p=>p.o.group!=='stage'),stage=played.filter(p=>p.o.group==='stage'),more=other.length?`<p class="muted">${read.length?T('Also in'):T('Appears in')}</p><ul class="tales">${other.map(t=>`<li>${esc(t.title)}</li>`).join('')}</ul>`:'';
+      return (read.length||other.length?`<h3>${T('Tales')}</h3>${shown(read)}${more}`:'')+(stage.length?`<h3>${T('On the stage')}</h3>${shown(stage)}`:'')+(!played.length&&!other.length?`<h3>${T('Tales')}</h3><p class="muted">${T('No tales listed yet.')}</p>`:'');})()}
+    ${allPlaces.some(p=>p.characters.includes(id))?`<h3>${T('Places')}</h3><p>${allPlaces.filter(p=>p.characters.includes(id)).map(p=>`<button class="name-link" data-place="${p.id}">${esc(p.name)}</button>`).join(', ')}</p>`:''}
+    ${glossary.some(w=>w.who===id)?`<h3>${T('Terms')}</h3><p>${glossary.filter(w=>w.who===id).map(w=>`<button class="name-link" data-word="${esc(w.word)}">${esc(w.word)}</button>`).join(', ')}</p>`:''}
+    <h3>${T('Connections')}</h3><ul>${rel.map(l=>`<li><button data-go="${l.from===id?l.to:l.from}"><small style="color:var(${COL[l.type]})">${rel_(l)}</small>${esc(l.text)}</button>${l.ref?cite(l.refEn,l.ref):''}</li>`).join('')}</ul>
+    <h3>${T('Read more')}</h3><p><a href="${esc(c.wikipedia)}" target="_blank" rel="noopener">Wikipedia</a>${c.theoi?` · <a href="${esc(c.theoi)}" target="_blank" rel="noopener">Theoi</a>`:''}</p>${c.ancient?`<p class="muted">${c.thread?T('Source:'):T('Ancient source:')} ${cite(c.ancientEn,c.ancient)}</p>`:''}`;
+    side.scrollTop=0;zoomable();
+  }
+  resize();
+}
+// "at a glance": titles and symbols from the character, family worked out from the connections
+function facts(c){
+  const ids=list=>[...new Set(list)].map(i=>`<button class="name-link" data-go="${i}">${esc(by[i].name)}</button>`).join(', ');
+  const of=(type,end,other,who=c.id)=>[...mainLinks,...tLinks].filter(l=>l.type===type&&l[end]===who).map(l=>l[other]);
+  let parents=of('parent','to','from');
+  if(mainLinks.some(l=>l.from==='muses'&&l.to===c.id&&(l.code||l.label)==='includes'))parents=of('parent','to','from','muses');
+  const rows=[[T('Symbols'),c.symbols&&esc(c.symbols)],[T('Home'),c.home&&esc(c.home)],[T('Roman name'),c.roman&&esc(c.roman)],
+    [T('Parents'),ids(parents)],[T('Partners and loves'),ids([...of('love','from','to'),...of('love','to','from')])],[T('Children'),ids(of('parent','from','to'))]].filter(x=>x[1]);
+  return rows.length?`<dl class="facts">${rows.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`:'';
+}
+const shown=list=>list.length?`<ul>${list.map(p=>`<li><button data-story="${esc(p.o.id)}" data-at="${p.at[0]}"><small style="color:var(--clay)">▶ ${esc(p.o.title)}</small>${T('Chapters {a} of {n}',{a:p.at.map(i=>i+1).join(', '),n:p.o.steps.length})}</button></li>`).join('')}</ul>`:'';
+// a thread is a later work with its own cast and its own timeline; Greek characters are shared with the main thread
+const palStyle=document.createElement('style');document.head.appendChild(palStyle);
+const css_=o=>Object.entries(o).map(([k,v])=>`--${k}:${v}`).join(';');
+function applyPalette(t){const p=t?.palette;palStyle.textContent=p?`@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){${css_(p.dark)}}}@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){${css_(p.light)}}}:root[data-theme="dark"]{${css_(p.dark)}}:root[data-theme="light"]{${css_(p.light)}}`:'';}
+function setThread(id){
+  const next=id?threads.find(t=>t.id===id)||null:null;if(next===thread)return;
+  for(const [k,v] of Object.entries(saved)){by[k].when=v[0];by[k].row=v[1];}saved={};
+  thread=next;applyPalette(thread);
+  if(thread){for(const [k,[w,r]] of Object.entries(thread.nodes)){saved[k]=[by[k].when,by[k].row];by[k].when=w;by[k].row=r;}
+    chars=[...Object.keys(thread.nodes).map(k=>by[k]),...thread.characters];links=thread.connections;eras=thread.eras;}
+  else{chars=mainChars;links=mainLinks;eras=mainEras;}
+  LAST=Math.max(...eras.map(e=>e.to));B=BASE*(thread?.scale||MAIN);tz=1;SCALE=B;WORLD=LAST*SCALE+PAD*2;x=0;$('zlevel').textContent='100%';
+  tag=null;line=hline=null;hover=null;rebuildNames();tagbar();open(null);document.body.classList.toggle('thread',!!thread);
+}
+function pick(id){
+  if(!story&&by[id]&&!chars.includes(by[id]))setThread(by[id].thread||null);
+  if(tz!==1)tzoom(1,by[id].when);
+  shelf(false);atlas(false);
+  open(id);paint();if(!story)centre([id]);
+}
+function show(){
+  const st=story.steps[step];$('count').textContent=T('{a} of {n}',{a:step+1,n:story.steps.length});
+  $('prev').disabled=step===0;const after=shelved[shelved.indexOf(story)+1];$('next').textContent=step<story.steps.length-1?T('Next'):after?`${T('Next story:')} ${after.title}`:T('All stories');remember();
+  $('mapbtn').textContent=view==='scene'?T('See connections'):T('Back to the story');
+  $('scene').hidden=view!=='scene';if(view==='scene')scene();
+  reading(view==='scene');
+  if(tz!==1)tzoom(1);
+  centre(st.focus);paint();tell();overview();
+}
+function scene(){
+  const st=story.steps[step];
+  $('dots').innerHTML=`<button class="home">${T('← All stories')}</button>`+story.steps.map((o,i)=>`${o.part?`<div class="part">${esc(o.part)}</div>`:''}<button data-step="${i}" ${i===step?'aria-current="step"':''}><span>${i+1}</span><b style="font-weight:inherit">${esc(o.title)}</b></button>`).join('');
+  $('words').innerHTML=`<div class="tale">${esc(story.title)}${st.book?`, ${T('book')} ${st.book}`:''}${story.by?`, ${esc(story.by)}`:''}</div><h2>${esc(st.title)}</h2>
+    ${(st.long||[st.text]).map((t,i)=>`<p class="prose${i?'':' first'}">${named(t,st.focus)}</p>`).join('')}
+    ${st.quote?`<blockquote class="quote">“${esc(st.quote.text)}”<cite>${T('Ovid, Metamorphoses')} ${esc(st.ref.split('.')[0])}, ${T('English version of 1717 (Garth, Dryden and others)')}</cite></blockquote>`:''}
+    ${st.note?`<p class="note"><b>${T('In Ovid:')}</b> ${esc(st.note)}</p>`:''}
+    ${st.art?`<figure class="inline-art"><img src="${esc(st.art.src)}" alt="${esc(st.art.caption)}"><figcaption><a href="${esc(st.art.url)}" target="_blank" rel="noopener">${esc(st.art.caption)}</a></figcaption></figure>`:''}
+    <div class="who-list" aria-label="${T('In this chapter')}">${st.focus.map(id=>`<button data-go="${id}"><svg viewBox="0 0 512 512" aria-hidden="true">${icons[by[id].icon]||''}</svg>${esc(by[id].name)}</button>`).join('')}</div>
+    ${st.place?`<button class="whereis" data-place="${st.place}">${T('Where is this?')} ${esc(at_(st.place).name)} →</button>`:''}
+    ${st.more?`<button class="more" data-story="${esc(st.more)}">${T('Read the full story:')} ${esc(stories.find(o=>o.id===st.more).title)} →</button>`:''}
+    ${originals(st)}
+    ${story.sources&&step===story.steps.length-1?`<p class="source">${esc(story.sources)}</p>`:''}`;
+  // every chapter has a painted scene; a museum artwork is added under it when the chapter has one
+  const art=st.art;
+  $('plate').innerHTML=(st.scene?`<figure>${painting(st.scene)}<figcaption>${esc(st.scene.caption)}</figcaption></figure>`:'')
+    +(art?`<figure class="museum"><img src="${esc(art.src)}" alt="${esc(art.caption)}"><figcaption>${T('An ancient or museum view:')} <a href="${esc(art.url)}" target="_blank" rel="noopener">${esc(art.caption)}</a></figcaption></figure>`:'');
+  $('page').scrollTop=0;zoomable();
+  // keep the current chapter visible in the long chapter list
+  const d=$('dots'),c=d.querySelector('[aria-current]'),a=c.getBoundingClientRect(),b=d.getBoundingClientRect();
+  if(a.top<b.top||a.bottom>b.bottom)d.scrollTop+=a.top-b.top-b.height/2;
+  if(a.left<b.left||a.right>b.right)d.scrollLeft+=a.left-b.left-b.width/2;
+}
+// any picture in a panel or a story opens large
+function zoomable(){document.querySelectorAll('#gallery figure img,#side figure img,#plate img,#plate .vase,.inline-art img').forEach(e=>{e.classList.add('zoomable');e.setAttribute('tabindex','0');e.setAttribute('aria-haspopup','dialog');});}
+function enlarge(e){const cap=e.closest('figure')?.querySelector('figcaption');const copy=e.cloneNode(true);copy.removeAttribute('class');if(e.classList.contains('vase'))copy.setAttribute('class','vase');copy.removeAttribute('tabindex');
+  $('big').replaceChildren(copy);$('bigcap').innerHTML=cap?cap.innerHTML:'';$('zoom').showModal();}
+document.addEventListener('click',e=>{const z=e.target.closest('.zoomable');if(z)enlarge(z);});
+$('zoom').onclick=e=>{if(!e.target.closest('a'))$('zoom').close();};
+// vase-painting panel: black figures on clay by day, clay figures on black for night scenes
+function painting(sc){
+  const night=sc.set==='night',bg=night?'#1f1613':'#cc7a45',fg=night?'#dd9057':'#1f1613',pale='#f2dfba';
+  const band=y=>{let d='';for(let i=0;i<400;i+=25)d+=`M${i} ${y+19}h20v-16h-14v10h8v-4`;return `<rect y="${y}" width="400" height="22" fill="#1f1613"/><path d="${d}" fill="none" stroke="#dd9057" stroke-width="2.4"/>`;};
+  let back='';
+  if(sc.set==='sea'){for(let row=0;row<2;row++)for(let i=-20;i<400;i+=40)back+=`<path d="M${i+row*20} ${268+row*16}q14 -18 28 -4q6 8 -3 11q-7 1 -5 -6" fill="none" stroke="${fg}" stroke-width="3.5" stroke-linecap="round"/>`;}
+  else{back=`<rect x="0" y="264" width="400" height="4" fill="${fg}"/>`;for(let i=12;i<400;i+=22)back+=`<circle cx="${i}" cy="280" r="3.5" fill="${fg}"/>`;}
+  if(sc.set==='hall')for(const cx of [22,378])back+=`<g fill="${pale}" opacity=".75"><rect x="${cx-14}" y="34" width="28" height="10"/><rect x="${cx-9}" y="44" width="18" height="212"/><rect x="${cx-14}" y="256" width="28" height="8"/></g>`;
+  if(sc.set==='maze')for(let k=0;k<4;k++)back+=`<rect x="${14+k*12}" y="${34+k*10}" width="${372-k*24}" height="${224-k*20}" fill="none" stroke="${fg}" stroke-width="2" stroke-dasharray="46 14" opacity=".25"/>`;
+  if(night){for(const [a,b] of [[40,55],[130,42],[215,70],[262,40],[365,58],[180,100]])back+=`<circle cx="${a}" cy="${b}" r="2.4" fill="${pale}"/>`;}
+  if(sc.set==='land')back+=`<path d="M0 264Q70 205 140 264Q235 185 330 264Q370 235 400 250V264Z" fill="${fg}" opacity=".14"/>`;
+  const figs=sc.items.map(([n,cx,cy,s,f])=>`<g transform="translate(${f?cx+s/2:cx-s/2} ${cy-s/2}) scale(${f?-s/512:s/512} ${s/512})" color="${fg}" fill="${fg}" stroke="${bg}" stroke-width="${2600/s}" style="paint-order:stroke">${icons[n]||''}</g>`).join('');
+  return `<svg class="vase" viewBox="0 0 400 320" role="img" aria-label="${esc(sc.caption)}"><rect width="400" height="320" fill="${bg}"/>${back}${figs}${band(0)}${band(298)}</svg>`;
+}
+function reading(on){
+  if(document.body.classList.contains('reading')===on)return;
+  document.body.classList.toggle('reading',on);(on?$('turn'):$('bar')).appendChild($('steps'));
+  if(!on)resize();
+}
+function endStory(){story=null;line=null;$('steps').hidden=true;$('scene').hidden=true;reading(false);}
+// ---- story library: grouped along the timeline, searchable, remembers where you stopped
+let progress={};try{progress=JSON.parse(localStorage.getItem('myth-progress'))||{};}catch(e){}
+const remember=()=>{const old=progress[story.id]||{};progress[story.id]={at:step,done:old.done||step===story.steps.length-1,when:Date.now()};try{localStorage.setItem('myth-progress',JSON.stringify(progress));}catch(e){}};
+const shelved=groups.flatMap(g=>stories.filter(o=>o.group===g.id)).concat(stories.filter(o=>!groups.some(g=>g.id===o.group)));
+const minutes=o=>Math.max(1,Math.round(o.steps.reduce((n,s)=>n+(s.long||[s.text]).join(' ').split(' ').length,0)/220));
+const resumeAt=o=>{const p=progress[o.id];return p&&p.at<o.steps.length-1?p.at:0;};
+function card(o,q){
+  const at=resumeAt(o),p=progress[o.id],sc=(o.steps[o.cover]||o.steps[0]).scene;
+  const hits=q?o.steps.map((s,i)=>[s,i]).filter(([s])=>plain([s.title,s.scene?.caption||'',...s.focus.map(id=>by[id].name)].join(' ')).includes(q)):[];
+  return `<div class="card"><button data-story="${esc(o.id)}" data-at="${at}">${sc?painting(sc):''}<span class="body"><strong>${esc(o.title)}</strong>${o.by?`<em class="by">${esc(o.by)}</em>`:''}${esc(o.blurb||'')}
+    <small>${T('{n} chapters, about {m} min',{n:o.steps.length,m:minutes(o)})}</small>
+    ${at?`<span class="go">${T('Continue at chapter {n}',{n:at+1})}</span><span class="meter"><i style="width:${(at+1)/o.steps.length*100}%"></i></span>`:`<span class="go">${p?.done?T('Read again'):T('Start reading')}</span>`}</span></button>
+    ${hits.length?`<ul>${hits.slice(0,4).map(([s,i])=>`<li><button data-story="${esc(o.id)}" data-at="${i}">${i+1}. ${esc(s.title)}</button></li>`).join('')}${hits.length>4?`<li class="muted">${T('and {n} more chapters',{n:hits.length-4})}</li>`:''}</ul>`:''}</div>`;
+}
+function listTales(){
+  const q=plain($('filter').value.trim());
+  const match=o=>!q||plain([o.title,o.blurb||'',...o.steps.flatMap(s=>[s.title,s.scene?.caption||'',...s.focus.map(id=>by[id].name)])].join(' ')).includes(q);
+  const section=(id,title,intro,list)=>list.length?`<section id="group-${esc(id)}"><h3>${esc(title)}</h3><p>${esc(intro)}</p><div class="cards">${list.map(o=>card(o,q)).join('')}</div></section>`:'';
+  const recent=q?[]:shelved.filter(resumeAt).sort((a,b)=>progress[b.id].when-progress[a.id].when).slice(0,3);
+  const html=groups.map(g=>section(g.id,g.title,g.intro,shelved.filter(o=>o.group===g.id&&match(o)))).join('');
+  $('tales').innerHTML=html||`<section><p>${T('No story matches that yet.')}</p></section>`;
+}
+$('shelf').innerHTML=`<div class="lib-top"><h2>${T('Stories')}</h2><input id="filter" type="search" placeholder="${T('Search stories or characters')}" aria-label="${T('Search stories')}" autocomplete="off"><button data-close>${T('Back to the timeline')}</button></div>
+  <nav class="jump" aria-label="${T('Jump to a group')}">${groups.filter(g=>stories.some(o=>o.group===g.id)).map(g=>`<button data-group="${esc(g.id)}">${esc(g.title)}</button>`).join('')}</nav><div id="tales"></div>`;
+$('filter').oninput=listTales;
+function shelf(on){
+  gloss(false);gallery(false);books(false);about(false);
+  const was=!$('shelf').hidden;$('shelf').hidden=!on;$('stories').setAttribute('aria-expanded',on);document.body.classList.toggle('library',on);
+  if(on){$('shelf').querySelector('[data-close]').textContent=story?T('Back to the story'):T('Back to the timeline');listTales();$('shelf').scrollTop=0;}
+  else if(was)resize();
+}
+// Dante's cosmos: Hell a funnel under the northern lands, Purgatory a mountain in the southern sea, Heaven the spheres above it
+function dante(){
+  const pale='#efe6ee',gold='#d6a730',red='#b0283a',earth='#8a6a45';
+  const label=(x,y,s,z=60,o=.55,f=pale)=>`<text x="${x}" y="${y}" text-anchor="middle" style="font-family:var(--display);fill:${f};stroke:none" font-size="${z}" opacity="${o}">${s}</text>`;
+  let s='<rect width="2000" height="1700" fill="#120d14"/>';
+  for(let i=0;i<110;i++)s+=`<circle cx="${(i*371+40)%1960}" cy="${(i*151+23)%380}" r="${i%7?1.6:3}" fill="${pale}" opacity="${i%3?.4:.8}"/>`;
+  // heaven: the empyrean and nine spheres
+  s+=`<circle cx="1480" cy="380" r="345" fill="#2a2008" stroke="${gold}" stroke-width="3"/>`;
+  for(let i=8;i>=0;i--)s+=`<circle cx="1480" cy="380" r="${60+i*30}" fill="${i%2?'#4a3a10':'#5e4a14'}" stroke="${gold}" stroke-width="2" opacity=".92"/>`;
+  // purgatory: the mountain in the southern sea
+  s+=`<rect x="940" y="1340" width="1060" height="360" fill="#14283a"/>`;
+  for(let i=0;i<26;i++){const x=980+(i*131)%1000,y=1400+(i*67)%270;s+=`<path d="M${x} ${y}q14 -14 28 0q14 14 28 0" fill="none" stroke="${pale}" stroke-width="2.5" opacity=".35"/>`;}
+  s+=`<path d="M1050 1345Q1150 1250 1260 1060Q1340 900 1380 820L1580 820Q1640 900 1720 1060Q1830 1250 1930 1345Z" fill="#4a3322" stroke="${earth}" stroke-width="4"/>`;
+  for(let i=0;i<7;i++){const y=1290-i*68,w=500-i*54;s+=`<path d="M${1480-w} ${y}Q1480 ${y+26} ${1480+w} ${y}" fill="none" stroke="${earth}" stroke-width="5"/>`;}
+  s+=`<ellipse cx="1480" cy="820" rx="110" ry="26" fill="#3f6b3a" stroke="${pale}" stroke-width="2"/>`;
+  for(let i=0;i<9;i++)s+=`<path d="M${1400+i*20} 818l8 -34l8 34z" fill="#2c5430"/>`;
+  // hell: a funnel in the northern earth, ringed by its circles
+  s+=`<path d="M0 430H960V1700H0Z" fill="#241418"/>`;
+  s+=`<path d="M80 430H900L490 1640Z" fill="#12080b" stroke="${red}" stroke-width="5" stroke-linejoin="round"/>`;
+  for(let i=0;i<9;i++){const y=520+i*(i<4?92:i<7?118:116);const w=820*(1-(y-430)/1210);if(w<=0)continue;s+=`<path d="M${490-w/2} ${y}Q490 ${y+22} ${490+w/2} ${y}" fill="none" stroke="${red}" stroke-width="3.5" opacity=".7"/>`;}
+  s+=`<ellipse cx="490" cy="1500" rx="120" ry="36" fill="#9cc7d8" opacity=".55" stroke="${pale}" stroke-width="2"/>`;
+  s+=`<path d="M0 430H960" stroke="${earth}" stroke-width="5"/>`;
+  for(let i=0;i<11;i++){const x=120+i*38+(i%2)*14,y=380-(i%3)*10;s+=`<path d="M${x} ${y}l-14 50h28zM${x} ${y-24}l-12 40h24z" fill="#1d3321" stroke="#0c1710"/>`;}
+  s+=label(660,372,T('Inferno'),56,.8,red)+label(1760,1000,T('Purgatorio'),56,.85,earth)+label(1880,120,T('Paradiso'),52,.9,gold);
+  return s;
+}
+// the cosmos in cross section: sky and Olympus, the earth ringed by Ocean, then Hades and Tartarus
+function cosmos(){
+  const ink='#1f1613',clay='#cc7a45',pale='#f2dfba',low='#3a2318';
+  const label=(x,y,s,z=64,o=.5)=>`<text x="${x}" y="${y}" text-anchor="middle" style="font-family:var(--display);fill:${pale};stroke:none" font-size="${z}" opacity="${o}">${s}</text>`;
+  const band=y=>{let d='';for(let i=0;i<2000;i+=40)d+=`M${i} ${y+30}h32v-26h-22v16h12v-7`;return `<rect y="${y}" width="2000" height="34" fill="${ink}"/><path d="${d}" fill="none" stroke="#dd9057" stroke-width="4"/>`;};
+  let s=`<rect width="2000" height="1500" fill="#140e0c"/><rect width="2000" height="500" fill="${ink}"/>`;
+  for(let i=0;i<90;i++)s+=`<circle cx="${(i*383+57)%1990}" cy="${(i*149+31)%330}" r="${i%7?2:4}" fill="${pale}" opacity="${i%3?.5:.9}"/>`;
+  // earth, circled by the river Ocean
+  s+=`<ellipse cx="1000" cy="520" rx="960" ry="225" fill="#0f2530" stroke="${pale}" stroke-width="3"/>`;
+  for(let i=0;i<64;i++){const a=i/64*Math.PI*2,x=1000+Math.cos(a)*890,y=520+Math.sin(a)*194;s+=`<path d="M${x-18} ${y+4}q12 -18 26 -4q5 8 -4 10q-7 0 -5 -7" fill="none" stroke="${pale}" stroke-width="3" opacity=".6" stroke-linecap="round"/>`;}
+  s+=`<ellipse cx="1000" cy="505" rx="720" ry="150" fill="${clay}" stroke="${pale}" stroke-width="3"/>`;
+  // Olympus and its clouds
+  s+=`<path d="M720 500L900 245L945 280L1000 95L1065 265L1110 235L1290 500Z" fill="#a95f35" stroke="${ink}" stroke-width="5" stroke-linejoin="round"/>`;
+  for(const [x,y,w] of [[880,235,150],[1120,200,170],[1010,265,120]])s+=`<path d="M${x-w/2} ${y}q${w*.1} -34 ${w*.3} -18q${w*.2} -40 ${w*.45} -4q${w*.25} -10 ${w*.25} 22z" fill="${pale}" opacity=".85"/>`;
+  // underground
+  s+=`<path d="M0 520Q40 750 1000 750T2000 520V1230H0Z" fill="${low}"/>`;
+  s+=`<ellipse cx="1000" cy="713" rx="250" ry="34" fill="#0f2530" opacity=".9"/>`;
+  s+=`<path d="M628 668C650 740 600 790 672 850L720 835C665 780 720 740 690 668Z" fill="${ink}" stroke="#dd9057" stroke-width="3"/>`;
+  s+=`<path d="M190 880Q400 780 1000 805T1860 850Q1930 1040 1760 1180Q1300 1240 900 1190T200 1130Q110 1000 190 880Z" fill="${ink}" stroke="${clay}" stroke-width="5"/>`;
+  // rivers, meadows and the blessed fields
+  s+=`<path d="M310 835C560 900 440 990 600 1060S660 1170 640 1200" fill="none" stroke="#0f2530" stroke-width="58"/><path d="M310 835C560 900 440 990 600 1060S660 1170 640 1200" fill="none" stroke="${pale}" stroke-width="3" stroke-dasharray="22 18" opacity=".7"/>`;
+  s+=`<path d="M1500 835C1380 960 1540 1060 1400 1200" fill="none" stroke="#2b4650" stroke-width="30"/>`;
+  for(let i=0;i<70;i++){const x=800+(i*97)%460,y=1050+(i*53)%115;s+=`<path d="M${x} ${y+22}q-2 -16 -10 -24M${x} ${y+22}v-30M${x} ${y+22}q3 -14 11 -22" fill="none" stroke="#8f8a6a" stroke-width="2.5" opacity=".55"/>`;}
+  s+=`<ellipse cx="1710" cy="970" rx="160" ry="120" fill="#dd9057" opacity=".28"/>`;
+  s+=`<g fill="${pale}" opacity=".7">${[1215,1260,1340,1385].map(x=>`<rect x="${x-9}" y="930" width="18" height="100"/>`).join('')}<path d="M1190 930L1300 872L1410 930Z"/><rect x="1195" y="1030" width="210" height="12"/></g>`;
+  // Tartarus behind bronze
+  s+=`<path d="M640 1230Q700 1480 1000 1485T1360 1230Z" fill="#070505" stroke="#b9822f" stroke-width="9"/>`;
+  for(let x=720;x<=1290;x+=57)s+=`<line x1="${x}" y1="1232" x2="${x}" y2="${1232+130-Math.abs(x-1000)*.28}" stroke="#b9822f" stroke-width="6" opacity=".6"/>`;
+  s+=label(1560,115,T('The sky'))+label(660,555,T('The earth'),52,.9)+label(300,1215,T('Hades'),78,.7)+label(1560,1380,T('Tartarus'),66,.7)+label(1560,668,T('Ocean'),46,.75);
+  return s+band(0)+band(1466);
+}
+// ---- geographic map: constant-size markers over a zoomable coastline
+const tAtlas=threads.filter(t=>t.atlasData);
+const allPlaces=[...places,...other.places,...tAtlas.flatMap(t=>Object.values(t.atlasData).flatMap(w=>w.places))];
+const place_=Object.fromEntries(allPlaces.map(p=>[p.id,p]));
+const placeThread=Object.fromEntries(tAtlas.flatMap(t=>Object.values(t.atlasData).flatMap(w=>w.places.map(p=>[p.id,t.id]))));
+function at_(id){return place_[id];}
+let real,myth,wd,WT=undefined;
+const coastArt=c=>`<path d="${c.land}" style="fill:var(--land,#cc7a45)" stroke="#f2dfba" stroke-width="1" vector-effect="non-scaling-stroke" fill-rule="evenodd"/>`;
+const mkReal=(w,c)=>{const o={places:w.places,journeys:w.journeys,width:c.width,height:c.height,proj:(lon,lat)=>[(lon-c.west)*c.k,(c.north-lat)*100],pt:p=>o.proj(p.lon,p.lat),art:coastArt(c),pz:w.pz,title:w.title,intro:w.intro,homeLabel:w.homeLabel};
+  o.home=()=>fit(w.home.map(q=>o.proj(...q)),1.12);o.all=()=>fit(o.places.map(o.pt),1.18);return o;};
+const mkMyth=(w,art,bg)=>{const o={places:w.places,journeys:w.journeys,width:w.width,height:w.height,proj:(x,y)=>[x,y],pt:p=>[p.x,p.y],art,bg,title:w.title,intro:w.intro,badge:w.badge};
+  o.all=()=>({x:o.width/2,y:o.height/2,w:Math.max(o.width,o.height*size()[0]/size()[1])});return o;};
+const WORLDS={};
+function buildWorlds(){
+  const r=mkReal({places,journeys,width:0,home:[[20.3,40.4],[26.8,35.2]],pz:0,title:T('Places'),intro:T('Click a place to see who belongs there and which chapters happen there.'),homeLabel:T('Greece')},{width:coast.width,height:coast.height,west:coast.west,north:coast.north,k:coast.k,land:coast.land});
+  const m=mkMyth({places:other.places,journeys:other.journeys,width:other.width,height:other.height,title:T('The mythical world'),intro:T('The cosmos as the poets imagined it, from Olympus down to Tartarus. Poets disagree, so this is one arrangement.')},cosmos(),'#140e0c');
+  WORLDS['']={real:r,myth:m};
+  for(const t of tAtlas){const d=t.atlasData;WORLDS[t.id]={real:d.real?mkReal(d.real,d.real.coastData):null,myth:d.myth?mkMyth(d.myth,t.id==='dante'?dante():cosmos(),'#120d14'):null};}
+}
+
+const sea=$('sea'),guide=$('guide');
+let cam=null,spot=null,trip=null,leg=0,flight;
+buildWorlds();
+const size=()=>[sea.clientWidth||800,sea.clientHeight||500];
+function frame(c){
+  const [cw,ch]=size();
+  c.w=Math.max(140,Math.min(Math.max(wd.width,wd.height*cw/ch),c.w));
+  const h=c.w*ch/cw;
+  c.x=c.w>=wd.width?wd.width/2:Math.max(c.w/2,Math.min(wd.width-c.w/2,c.x));
+  c.y=h>=wd.height?wd.height/2:Math.max(h/2,Math.min(wd.height-h/2,c.y));
+  return c;
+}
+function draw(){
+  const [cw,ch]=size(),k=cam.w/cw,h=ch*k;
+  sea.setAttribute('viewBox',`${cam.x-cam.w/2} ${cam.y-h/2} ${cam.w} ${h}`);
+  const stops=trip?trip.stops:[],onTrip=new Set(stops.map(s=>s.place)),now=trip?stops[leg].place:spot;
+  // route: a smooth ribbon through the stops, dashed where a stop is a later guess
+  let r='';
+  if(trip){
+    const pts=[];stops.forEach((s,i)=>{(s.via||[]).forEach(v=>pts.push({p:wd.proj(...v),leg:i}));const o=place_[s.place];pts.push({p:wd.pt(o),leg:i,stop:i});});
+    for(let i=0;i<pts.length-1;i++){
+      const a=pts[Math.max(0,i-1)].p,b=pts[i].p,c=pts[i+1].p,d=pts[Math.min(pts.length-1,i+2)].p,to=pts[i+1].leg;
+      const path=`M${b}C${[b[0]+(c[0]-a[0])/6,b[1]+(c[1]-a[1])/6]} ${[c[0]-(d[0]-b[0])/6,c[1]-(d[1]-b[1])/6]} ${c}`;
+      const guess=place_[stops[to].place].kind==='traditional'||place_[stops[to-1]?.place]?.kind==='traditional';
+      const done=to<=leg,cur=to===leg;
+      r+=`<path d="${path}" fill="none" stroke="#1f1613" stroke-width="${(cur?10:done?8:5)*k}" stroke-opacity="${done?.9:.35}" stroke-linecap="round"/><path d="${path}" fill="none" stroke="${cur?'#ffffff':'#f2dfba'}" stroke-width="${(cur?5:done?3.5:2)*k}" stroke-opacity="${done?1:.5}" ${guess?`stroke-dasharray="${7*k} ${7*k}"`:'stroke-linecap="round"'}/>`;
+    }
+  }
+  $('routes').innerHTML=r;
+  // names are placed greedily, most important first, so they never sit on each other
+  const order=[...wd.places].sort((a,b)=>(b.id===now)-(a.id===now)||onTrip.has(b.id)-onTrip.has(a.id)||a.rank-b.rank);
+  const taken=[],out=[];
+  const spots=order.map(p=>{const [px,py]=wd.pt(p);return {p,px,py,sx:px/k,sy:py/k};});
+  for(const s of spots){
+    const {p,px,py,sx,sy}=s,on=p.id===now,quiet=trip&&!onTrip.has(p.id),rad=on?17:quiet?8:p.rank===1?13:11;
+    const w=p.name.length*(p.rank===1?7.6:7)+6;
+    const tries=[[sx-w/2,sy+rad+1,'middle',0,rad+13],[sx+rad+3,sy-9,'start',rad+4,5],[sx-rad-3-w,sy-9,'end',-rad-4,5],[sx-w/2,sy-rad-19,'middle',0,-rad-6]];
+    const free=([x0,y0])=>!taken.some(q=>x0<q[2]&&x0+w>q[0]&&y0<q[3]&&y0+17>q[1])&&!spots.some(o=>o!==s&&!(trip&&!onTrip.has(o.p.id))&&o.sx>x0-10&&o.sx<x0+w+10&&o.sy>y0-10&&o.sy<y0+27);
+    const spotAt=quiet?null:tries.find(free)||(on?tries[0]:null);
+    if(spotAt)taken.push([spotAt[0],spotAt[1],spotAt[0]+w,spotAt[1]+17]);
+    const nums=stops.map((o,i)=>o.place===p.id?i+1:0).filter(Boolean),guess=p.kind==='traditional';
+    out.unshift(`<g class="spot${on?' on':''}" data-id="${p.id}" tabindex="0" role="button" aria-label="${esc(p.name)}" opacity="${quiet?.45:1}" transform="translate(${px} ${py}) scale(${k})">
+      <circle class="ring" r="${rad+4}" stroke-width="2.5"/><circle class="disc" r="${rad}" stroke-width="${guess?2:1.5}" ${guess?'stroke-dasharray="3.5 3"':''} ${guess&&!on?'style="fill:#e3b184"':''}/>
+      <svg x="${-rad*.72}" y="${-rad*.72}" width="${rad*1.44}" height="${rad*1.44}" viewBox="0 0 512 512" style="color:#1f1613;fill:#1f1613">${icons[p.icon]||''}</svg>
+      ${nums.length?`<circle cx="${rad*.8}" cy="${-rad*.8}" r="8.5" fill="#1f1613" stroke="#f2dfba"/><text x="${rad*.8}" y="${-rad*.8+3.8}" text-anchor="middle" font-size="11" stroke-width="0">${nums[0]}</text>`:''}
+      ${spotAt?`<text x="${spotAt[3]}" y="${spotAt[4]}" text-anchor="${spotAt[2]}" font-size="${p.rank===1?14:13}" font-weight="${on||p.rank===1?700:500}" stroke-width="4">${esc(p.name)}</text>`:''}</g>`);
+  }
+  $('spots').innerHTML=out.join('');
+}
+function fly(to){
+  cancelAnimationFrame(flight);frame(to);
+  if(!cam||matchMedia('(prefers-reduced-motion:reduce)').matches){cam=to;return draw();}
+  const from={...cam},t0=performance.now();
+  const go=t=>{const u=Math.min(1,(t-t0)/450),e=u*u*(3-2*u);cam={x:from.x+(to.x-from.x)*e,y:from.y+(to.y-from.y)*e,w:from.w+(to.w-from.w)*e};draw();if(u<1)flight=requestAnimationFrame(go);};
+  flight=requestAnimationFrame(go);
+}
+function fit(pts,pad=1.35,min=300){
+  const xs=pts.map(p=>p[0]),ys=pts.map(p=>p[1]),[cw,ch]=size();
+  return {x:(Math.min(...xs)+Math.max(...xs))/2,y:(Math.min(...ys)+Math.max(...ys))/2,w:Math.max(min,(Math.max(...xs)-Math.min(...xs))*pad,(Math.max(...ys)-Math.min(...ys))*pad*cw/ch)};
+}
+const LEG0=$('legend').innerHTML;
+function chrome(){
+  document.querySelectorAll('.worlds button').forEach(b=>b.setAttribute('aria-pressed',(b.dataset.w==='myth')===(wd===myth)));
+  document.querySelector('.worlds').hidden=!(real&&myth);
+  const g=document.querySelector('[data-z="greece"]');g.hidden=wd!==real;if(wd===real)g.textContent=wd.homeLabel||T('Greece');
+  $('legend').hidden=wd!==real;$('legend').innerHTML=WT?`<div><i></i>${T('Named in the work')}</div><div><i class="guess"></i>${T('Later tradition or guess')}</div><div>${T('Coastlines: Natural Earth')}</div>`:LEG0;
+  $('chart').style.background=wd===myth?wd.bg:'';
+}
+function useWorlds(tid){
+  cancelAnimationFrame(flight);
+  const w=WORLDS[tid||''];real=w.real;myth=w.myth;WT=tid||null;wd=real||myth;cam=null;spot=null;trip=null;
+  sea.innerHTML=wd.art+'<g id="routes"></g><g id="spots"></g>';chrome();
+}
+function setWorld(next){
+  if(wd===next)return;
+  cancelAnimationFrame(flight);wd.cam=cam;wd=next;
+  sea.innerHTML=wd.art+'<g id="routes"></g><g id="spots"></g>';chrome();
+  cam=frame(wd.cam||(wd===real?wd.home():wd.all()));
+}
+function home(){
+  trip=null;spot=null;
+  guide.innerHTML=`<h2>${esc(wd.title)}</h2><p>${esc(wd.intro)} ${T('Drag to move, scroll to zoom.')}</p>
+    <div class="atlasbar"><span>${T('Maps of later works')}:</span>${[['',T('Greek thread')],...tAtlas.map(t=>[t.id,t.title])].map(([k,v])=>`<button data-atlas="${k}" aria-pressed="${(WT||'')===k}">${esc(v)}</button>`).join('')}</div>
+    <h3>${T('Follow a journey')}</h3>${wd.journeys.map(j=>`<button class="jbtn" data-trip="${j.id}"><b>${esc(j.title)}</b><small>${esc(j.intro)}</small></button>`).join('')}
+    <h3>${T('All places')}</h3><p>${[...wd.places].sort((a,b)=>a.name.localeCompare(b.name)).map(p=>`<button class="name-link" data-place="${p.id}">${esc(p.name)}</button>`).join(', ')}</p>`;
+  guide.scrollTop=0;
+}
+function showPlace(id,move){
+  const p=place_[id];if((placeThread[id]||null)!==WT||!wd)useWorlds(placeThread[id]);setWorld(myth&&myth.places.includes(p)?myth:real);trip=null;spot=id;
+  const here=shelved.map(o=>({o,at:o.steps.map((s,i)=>s.place===id||p.chapters?.some(([a,k])=>a===o.id&&k===i)?i:-1).filter(i=>i>=0)})).filter(v=>v.at.length);
+  const via=wd.journeys.filter(j=>j.stops.some(s=>s.place===id));
+  guide.innerHTML=`<button data-home>${T('← All places')}</button><h2 style="margin-top:12px">${esc(p.name)}</h2><span class="badge">${esc(p.source||(p.kind==='known'?T(WT?'Named in the work':'Named in the ancient story'):T('Later tradition or guess')))}</span><p>${esc(p.note)}</p>
+    ${place_['m-'+id]?`<p style="margin-top:8px"><button data-place="m-${id}">${T('See it in the mythical world →')}</button></p>`:''}<h3>${T('Who belongs here')}</h3><div class="chips">${p.characters.map(c=>`<button data-go="${c}"><svg viewBox="0 0 512 512" aria-hidden="true">${icons[by[c].icon]||''}</svg>${esc(by[c].name)}</button>`).join('')}</div>
+    ${here.length?`<h3>${T('Stories set here')}</h3><ul>${here.map(v=>`<li><button data-story="${v.o.id}" data-at="${v.at[0]}"><b>${esc(v.o.title)}</b><br><small>${v.at.length===v.o.steps.length?T('The whole story'):T('Chapters {a}',{a:v.at.map(i=>i+1).join(', ')})}</small></button></li>`).join('')}</ul>`:''}
+    ${via.length?`<h3>${T('On the way')}</h3><ul>${via.map(j=>`<li><button data-trip="${j.id}" data-leg="${j.stops.findIndex(s=>s.place===id)}">${esc(j.title)}</button></li>`).join('')}</ul>`:''}`;
+  guide.scrollTop=0;
+  if(move){const c=wd.pt(p);fly({x:c[0],y:c[1],w:wd===myth?1000:wd.pz||(p.lon>=19&&p.lon<=28&&p.lat<41?420:800)});}else draw();
+}
+function walk(i){
+  const s=trip.stops;leg=Math.max(0,Math.min(s.length-1,i));
+  const o=s[leg],p=place_[o.place];
+  guide.innerHTML=`<button data-home>${T('← All places')}</button><h2 style="margin-top:12px">${esc(trip.title)}</h2>
+    <h3>${leg+1}. ${esc(o.title)}</h3><span class="badge">${esc(p.name)}${p.kind==='traditional'?', '+T('a later guess'):''}</span><p>${named(o.text)}</p>
+    <div class="walk"><button data-leg="${leg-1}" ${leg?'':'disabled'}>${T('Back')}</button><span>${T('{a} of {n}',{a:leg+1,n:s.length})}</span><button data-leg="${leg+1}" ${leg<s.length-1?'':'disabled'}>${T('Next stop')}</button></div>
+    ${o.story?`<button data-story="${o.story}" data-at="${o.step}">${T('Read this chapter →')}</button>`:''}
+    <ol>${s.map((q,n)=>`<li><button data-leg="${n}" ${n===leg?'aria-current="step"':''}>${esc(q.title)}</button></li>`).join('')}</ol>`;
+  guide.scrollTop=0;
+  // frame the leg just travelled
+  const here=s.slice(Math.max(0,leg-1),leg+1).flatMap((q,n)=>[...(n||!leg?q.via||[]:[]).map(v=>wd.proj(...v)),wd.pt(place_[q.place])]);
+  fly(fit(here,1.7,520));
+}
+function startTrip(id,i){trip=wd.journeys.find(j=>j.id===id);spot=null;walk(i||0);}
+function atlas(on,o={}){
+  if(on){books(false);about(false);}
+  const was=!$('atlas').hidden;
+  if(!on){if(was){$('atlas').hidden=true;$('places').setAttribute('aria-expanded','false');document.body.classList.remove('atlas');cancelAnimationFrame(flight);resize();}return;}
+  shelf(false);open(null);
+  const want=o.place?(placeThread[o.place]||null):(thread?.id||null);if(want!==WT||!wd)useWorlds(want);
+  $('atlas').hidden=false;$('places').setAttribute('aria-expanded','true');document.body.classList.add('atlas');
+  if(!cam){cam=frame(wd===real?wd.home():wd.all());home();}
+  if(o.place)showPlace(o.place,true);else{frame(cam);draw();}
+}
+useWorlds(null);
+$('places').onclick=()=>atlas($('atlas').hidden);
+// Home: leave whatever is open and return to the start of the timeline
+$('homebtn').onclick=()=>{
+  shut();$('find').value='';
+  if(story)endStory();
+  shelf(false);atlas(false);open(null);hover=hline=line=null;
+  cancelAnimationFrame(anim);x=0;resize();overview();labels();
+};
+guide.onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.atlas!==undefined){useWorlds(d.atlas||null);cam=frame(wd===real?wd.home():wd.all());home();draw();}
+  else if(d.trip)startTrip(d.trip,+d.leg||0);
+  else if(d.story)startStory(d.story,+d.at||0);
+  else if(d.leg!==undefined)walk(+d.leg);
+  else if(d.place)showPlace(d.place,true);
+  else if(d.go){if(story)endStory();pick(d.go);}
+  else if('home' in d){home();draw();}
+};
+const zoom=(f,cx,cy)=>{
+  cancelAnimationFrame(flight);
+  const r=sea.getBoundingClientRect(),k=cam.w/r.width,dx=cx===undefined?0:(cx-r.left-r.width/2)*k,dy=cy===undefined?0:(cy-r.top-r.height/2)*k;
+  const w=frame({...cam,w:cam.w*f}).w,g=w/cam.w;
+  cam=frame({x:cam.x+dx*(1-g),y:cam.y+dy*(1-g),w});draw();
+};
+$('chart').querySelector('.tools').onclick=e=>{const d=e.target.closest('button')?.dataset;if(d?.w){setWorld(d.w==='myth'?myth:real);home();return draw();}const z=d?.z;if(!z)return;
+  if(z==='in')zoom(.7);else if(z==='out')zoom(1/.7);else if(z==='greece')fly(wd.home());else fly(wd.all());};
+sea.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(e.deltaY*(e.deltaMode?30:1)*.0016),e.clientX,e.clientY);},{passive:false});
+let pull=null;
+sea.onpointerdown=e=>{cancelAnimationFrame(flight);pull={x:e.clientX,y:e.clientY,cam:{...cam},id:e.target.closest('.spot')?.dataset.id,moved:false};sea.setPointerCapture(e.pointerId);};
+sea.onpointermove=e=>{if(!pull)return;const dx=e.clientX-pull.x,dy=e.clientY-pull.y;if(Math.abs(dx)+Math.abs(dy)>4)pull.moved=true;if(!pull.moved)return;
+  const k=pull.cam.w/size()[0];sea.classList.add('dragging');cam=frame({x:pull.cam.x-dx*k,y:pull.cam.y-dy*k,w:pull.cam.w});draw();};
+sea.onpointerup=sea.onpointercancel=e=>{
+  const p=pull;pull=null;sea.classList.remove('dragging');
+  if(!p||p.moved||e.type!=='pointerup'||!p.id)return;
+  const i=trip?trip.stops.findIndex(s=>s.place===p.id):-1;
+  i>=0?walk(i):showPlace(p.id);
+};
+addEventListener('resize',()=>{if(!$('atlas').hidden){frame(cam);draw();}});
+// ---- art gallery: every picture used on the site, once, with the characters it belongs to
+const pieces=(()=>{const all=new Map();
+  const add=(src,cap,url,who)=>{let a=all.get(src);if(!a)all.set(src,a={src,cap,url,who:[],own:false});for(const id of who)if(by[id]&&!a.who.includes(id))a.who.push(id);return a;};
+  const full=o=>`${o.title}${o.date?', '+o.date:''}.`;
+  [...mainChars,...tChars].forEach(c=>{if(c.image){const a=add(c.image.src,full(c.image),c.image.url,[c.id]);a.credit=c.image.credit;a.own=true;}});
+  extraArt.forEach(o=>{const a=add(o.src,o.title?full(o):'',o.url,o.who||[]);if(o.title){a.credit=o.credit;a.own=true;}});
+  stories.forEach(o=>o.steps.forEach(q=>{if(q.art){const a=all.get(q.art.src);if(!a)add(q.art.src,q.art.caption,q.art.url,q.focus);else if(!a.own)add(q.art.src,'','',q.focus);}}));
+  const era=a=>{const w=a.who.length?by[a.who[0]].when:0;return (mainEras.find(e=>w>=e.from&&w<e.to)||mainEras[mainEras.length-1]);};
+  return [...all.values()].map(a=>({...a,era:era(a).id,at:a.who.length?by[a.who[0]].when:0})).sort((a,b)=>a.at-b.at);})();
+let aera='all';
+$('gallery').innerHTML=`<h2>${T('Art from the myths')}</h2><p>${T('Museum pieces used on this site. Click a picture to enlarge it, or a name to see the character.')}</p>
+  <div class="gbar"><input id="afind" type="search" placeholder="${T('Search a picture or a name')}" aria-label="${T('Search pictures')}" autocomplete="off">${[['all',T('All')],...mainEras.filter(e=>pieces.some(a=>a.era===e.id)).map(e=>[e.id,e.title||e.name])].map(([k,v])=>`<button data-era="${k}" aria-pressed="${k==='all'}">${esc(v)}</button>`).join('')}</div><div id="alist"></div>`;
+function listArt(){
+  const q=plain($('afind').value.trim());
+  const found=pieces.filter(a=>(aera==='all'||a.era===aera)&&(!q||plain([a.cap,...a.who.map(id=>by[id].name+' '+(by[id].english||''))].join(' ')).includes(q)));
+  $('alist').innerHTML=found.map(a=>`<figure class="piece"><img src="${esc(a.src)}" alt="${esc(a.cap)}" loading="lazy"><figcaption>${esc(a.cap)}${a.url?` ${out_(a.url,a.credit||T('Museum page'))}`:''}</figcaption><div class="whom">${a.who.map(id=>`<button class="name-link" data-go="${id}">${esc(by[id].name)}</button>`).join('')}</div></figure>`).join('')||`<p>${T('No picture matches that yet.')}</p>`;
+  zoomable();
+}
+$('afind').oninput=listArt;
+function gallery(on){
+  const el=$('gallery'),was=!el.hidden;
+  if(!on){if(was){el.hidden=true;$('artbtn').setAttribute('aria-expanded','false');document.body.classList.remove('gallery');resize();}return;}
+  atlas(false);shelf(false);books(false);about(false);open(null);
+  el.hidden=false;$('artbtn').setAttribute('aria-expanded','true');document.body.classList.add('gallery');
+  listArt();el.scrollTop=0;
+}
+$('artbtn').onclick=()=>gallery($('gallery').hidden);
+$('gallery').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.go){if(story)endStory();gallery(false);pick(b.dataset.go);}
+  else if(b.dataset.era){aera=b.dataset.era;$('gallery').querySelectorAll('[data-era]').forEach(o=>o.setAttribute('aria-pressed',o===b));listArt();}
+};
+// ---- glossary of words
+const KIND={name:T('Named after the myth'),same:T('Shares a Greek word'),mixup:T('Careful: not quite')};
+let gkind='all';
+$('glossary').innerHTML=`<h2>${T('Terms from the myths')}</h2><p>${T('Everyday words with a story behind them. Some links are direct, some share a Greek word with a god, and a few popular ones are not quite right.')}</p>
+  <div class="gbar"><input id="gfind" type="search" placeholder="${T('Search a word or a name')}" aria-label="${T('Search terms')}" autocomplete="off">${[['all',T('All')],...Object.entries(KIND),['latin',T('From Greek to Latin')]].map(([k,v])=>`<button data-kind="${k}" aria-pressed="${k==='all'}">${v}</button>`).join('')}</div><div id="glist"></div>`;
+function listWords(){
+  const q=plain($('gfind').value.trim());
+  if(gkind==='latin'){
+    const rows=mainChars.filter(c=>c.roman).sort((a,b)=>a.when-b.when).filter(c=>!q||plain([c.name,c.greek,c.roman].join(' ')).includes(q));
+    $('glist').innerHTML=`<p class="latinfo">${T('The Romans met the Greek myths and matched their own gods with the Greek ones: Zeus became Jupiter, Athena became Minerva. Poets such as Ovid and Virgil wrote in Latin, so many of these myths reached later Europe under the Latin names. Some gods, such as Apollo, kept their name, and some Roman gods, such as Janus, have no Greek twin.')}</p><table class="latin"><thead><tr><th>${T('Greek')}</th><th>${T('Latin')}</th><th></th></tr></thead><tbody>${rows.map(c=>{const ws=glossary.filter(w=>w.who===c.id);return `<tr><td><button class="name-link" data-go="${c.id}">${esc(c.name)}</button><div class="gr">${esc(c.greek||'')}</div></td><td><b>${esc(c.roman)}</b>${plain(c.roman)===plain(c.name)?`<div class="gr">${T('Same name in Latin')}</div>`:''}</td><td>${ws.length?`<span class="gr">${T('Words that come from it:')}</span> ${ws.map(w=>`<button class="name-link" data-word="${esc(w.word)}">${esc(w.word)}</button>`).join(', ')}`:''}</td></tr>`}).join('')}</tbody></table>`;return;}
+  const found=glossary.filter(w=>(gkind==='all'||w.kind===gkind)&&(!q||plain([w.word,w.from,w.text,w.who?by[w.who].name:''].join(' ')).includes(q)));
+  $('glist').innerHTML=found.map(w=>`<article class="word k-${w.kind}"><h3>${esc(w.word)}</h3><div class="src">${esc(w.from)}</div><p>${esc(w.text)}</p><span class="tag">${KIND[w.kind]}</span>${w.who?`<button class="name-link" data-go="${w.who}">${T('See')} ${esc(by[w.who].name)}</button>`:''}</article>`).join('')||`<p>${T('No word matches that yet.')}</p>`;
+}
+$('gfind').oninput=listWords;
+function gloss(on,q){
+  const el=$('glossary'),was=!el.hidden;
+  if(!on){if(was){el.hidden=true;$('glossbtn').setAttribute('aria-expanded','false');document.body.classList.remove('gloss');resize();}return;}
+  atlas(false);shelf(false);gallery(false);books(false);about(false);open(null);
+  el.hidden=false;$('glossbtn').setAttribute('aria-expanded','true');document.body.classList.add('gloss');
+  if(q!==undefined){gkind='all';$('gfind').value=q;el.querySelectorAll('[data-kind]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.kind==='all'));}
+  listWords();el.scrollTop=0;
+}
+$('glossbtn').onclick=()=>gloss($('glossary').hidden);
+$('glossary').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.go){if(story)endStory();pick(b.dataset.go);}
+  else if(b.dataset.word){gloss(true,b.dataset.word);}
+  else if(b.dataset.kind){gkind=b.dataset.kind;$('glossary').querySelectorAll('[data-kind]').forEach(o=>o.setAttribute('aria-pressed',o===b));listWords();}
+};
+// ---- books and sources
+const cover_=b=>{const t=T(b.title);const words=t.split(' ');const lines=[];let cur='';words.forEach(w=>{if((cur+' '+w).trim().length>11&&cur){lines.push(cur);cur=w;}else cur=(cur+' '+w).trim();});if(cur)lines.push(cur);
+  return `<svg viewBox="0 0 96 140" role="img" aria-label="${esc(t)}"><rect width="96" height="140" fill="${b.color}"/><rect x="5" y="5" width="86" height="130" fill="none" stroke="#f1e3c4" stroke-width="1.5"/><path d="M12 14h72M12 20h72" stroke="#f1e3c4" stroke-width="1" opacity=".7"/><svg x="26" y="26" width="44" height="44" viewBox="0 0 512 512" fill="#f1e3c4">${icons[b.icon]||''}</svg>${lines.slice(0,3).map((l,i)=>`<text x="48" y="${86+i*12}" text-anchor="middle" font-size="11" font-family="Georgia,serif" fill="#f1e3c4">${esc(l)}</text>`).join('')}<text x="48" y="130" text-anchor="middle" font-size="8" font-family="Georgia,serif" fill="#f1e3c4" opacity=".9">${esc((b.author.includes(' and ')?b.author.split(' ')[0]:b.author.split(' ').slice(-1)[0]).toUpperCase())}</text></svg>`;};
+$('books').innerHTML=`<h2>${T('Books and sources')}</h2><p>${T('Every book here is in the public domain. Links go to free English translations. Covers are drawn for this site, not scans of old editions.')}</p><div id="blist"></div>`;
+$('blist').innerHTML=books_.map(b=>`<article class="book">${cover_(b)}<div><h3>${esc(T(b.title))}</h3><div class="by">${esc(T(b.author))}, ${esc(T(b.date))} · ${esc(T(b.kind))}</div><div class="by">${b.kind==='modern retelling'?T('Status:'):T('Translation:')} ${esc(T(b.edition))}</div>${b.note?`<p class="bnote">${esc(S(b.note))}</p>`:''}${b.chars?`<div class="uses">${b.kind==='modern retelling'?T('Myths it draws on:'):T('Characters in the poem:')} ${b.chars.filter(id=>by[id]).map(id=>`<button data-go="${id}">${esc(by[id].name)}</button>`).join('')}</div>`:''}${b.pt&&b.url!==b.pt[0][1]?`<div class="uses">${T('In Portuguese:')} ${b.pt.map(([l,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(S(l))}</a>`).join(' · ')}</div>`:''}${b.pt&&b.id==='lusiadas'?`<div class="uses">${T('In Portuguese:')} ${b.pt.map(([l,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(T(l))}</a>`).join(' · ')}</div>`:''}${b.thread?`<div class="uses"><button data-thread="${esc(b.thread)}">${T('Open its own timeline')}</button></div>`:''}${b.uses.length?`<div class="uses">${T('Used in:')} ${b.uses.map(id=>stories.find(o=>o.id===id)).filter(Boolean).map(o=>`<button data-story="${esc(o.id)}">${esc(o.title)}</button>`).join('')}</div>`:''}<a class="read" href="${esc(b.url)}" target="_blank" rel="noopener">${b.kind==='modern retelling'?T('About the series'):T('Read online')} ↗</a></div></article>`).join('');
+if(LANG==='pt'){
+  const P=[['folha-1-do-caos-ao-olimpo','Folha 1 · Do Caos ao Olimpo','Primórdios, Titãs e os doze deuses.'],['folha-2-os-filhos-de-zeus','Folha 2 · Os filhos de Zeus','Com quem teve filhos, e quem nasceu de cada união.'],['folha-3-tebas','Folha 3 · Tebas','A casa de Cadmo, de Édipo e de Antígona.'],['folha-4-os-atridas','Folha 4 · Os Atridas','De Tântalo a Agamêmnon e Orestes.'],['folha-5-troia','Folha 5 · Troia','A casa de Príamo; Heitor, Páris e Eneias.'],['folha-6-creta-e-atenas','Folha 6 · Creta e Atenas','Minos, o labirinto, Egeu e Teseu.'],['folha-7-herois','Folha 7 · Heróis','Perseu, Héracles, Jasão e Aquiles.'],['folha-8-itaca','Folha 8 · Ítaca','A família de Odisseu.'],['mapa-1-grecia-e-egeu','Mapa 1 · A Grécia e o Egeu','Onde ficam as cidades e ilhas das histórias.'],['mapa-2-viagem-de-odisseu','Mapa 2 · A viagem de Odisseu','As 14 paradas, na ordem da Odisseia.'],['mapa-3-egeu-caucaso-egito','Mapa 3 · Do Egeu ao Cáucaso e ao Egito','Os lugares mais distantes das histórias.']];
+  $('books').querySelector('#blist').insertAdjacentHTML('afterend',`<h3 style="font:400 24px/1.2 var(--display);margin:34px auto 2px">Folhas para imprimir</h3><p style="color:var(--soft);margin-block:4px 8px">Folhas A4 em paisagem, com árvores genealógicas e mapas do mundo real. Abra o PDF e imprima.</p><div id="plist">${P.map(([f,t,d])=>`<div class="pcard"><a href="print/${f}.pdf" target="_blank" rel="noopener"><img src="print/${f}.jpg" alt="${esc(t)}" loading="lazy"></a><b>${esc(t)}</b><span>${esc(d)}</span><a href="print/${f}.pdf" target="_blank" rel="noopener">Abrir o PDF ↗</a></div>`).join('')}</div><h3 style="font:400 24px/1.2 var(--display);margin:6px 0 8px">Livros e fontes</h3>`);
+}
+function books(on){
+  const el=$('books'),was=!el.hidden;
+  if(!on){if(was){el.hidden=true;$('booksbtn').setAttribute('aria-expanded','false');document.body.classList.remove('books');resize();}return;}
+  atlas(false);shelf(false);gallery(false);gloss(false);about(false);open(null);
+  el.hidden=false;$('booksbtn').setAttribute('aria-expanded','true');document.body.classList.add('books');el.scrollTop=0;
+}
+$('booksbtn').onclick=()=>books($('books').hidden);
+$('books').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.thread){books(false);setThread(b.dataset.thread);glide(0);}else if(b.dataset.story){books(false);startStory(b.dataset.story,0);}else if(b.dataset.go){books(false);pick(b.dataset.go);}};
+// ---- tags
+const TAGS=tagIds;
+const tagName=t=>T(({primordial:'Primordial',titan:'Titan',olympian:'Olympian',deity:'Deity',muse:'Muse',nymph:'Nymph',monster:'Monster',hero:'Hero',mortal:'Mortal',metamorphosis:'Transformed',trojan:'Trojan War',odyssey:'Odyssey',thebes:'Thebes',sorcery:'Sorcery',historical:'Real people'})[t]||t);
+function tagbar(){const here=new Set(chars.flatMap(c=>c.tags||[]));
+  $('tagbar').innerHTML=(threads.length?`<div class="trow"><button data-thread="" aria-pressed="${!thread}">${T('Greek-Latin thread')}</button>`+threads.map(t=>`<button data-thread="${esc(t.id)}" aria-pressed="${thread===t}">${esc(t.title)}</button>`).join('')+'</div>':'');}
+$('tagbar').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('thread' in b.dataset){if(story)endStory();setThread(b.dataset.thread&&thread?.id!==b.dataset.thread?b.dataset.thread:null);glide(0);return;}if(b.dataset.tag){tag=tag===b.dataset.tag?null:b.dataset.tag;}else{tag=null;}tagbar();paint();};
+tagbar();
+// ---- about and credits
+const L_=(u,l)=>out_(u,l);
+$('about').innerHTML=`<h2>${T('About this site')}</h2><p>${T('Threads of Greek Myth is a free, non-commercial guide to Greek myth. It follows the gods, heroes and monsters on one timeline, joins them by family, love, conflict and help, and tells their stories chapter by chapter, with places on a map, art, a glossary and links to the ancient texts.')}</p><p>${T('Later works have their own threads under Beyond Antiquity, each with its own cast and timeline. Greek and Roman figures appear both in the main thread and in the later ones.')}</p><p>${T('The retellings are written for this site, based on the ancient texts, and may contain mistakes. Where a story differs between authors, the page says so. Passage line numbers for Ovid are approximate.')}</p><p>${T('Portuguese and Lithuanian versions were made with the help of Claude, an AI, and have not yet been reviewed by native speakers.')}</p>
+<h2 style="margin-top:34px">${T('Credits')}</h2>
+<h3>${T('Icons')}</h3><p>${T('Icons are from game-icons.net, made by many artists, and used under the CC BY 3.0 licence.')} ${L_('https://game-icons.net','game-icons.net')} · ${L_('https://creativecommons.org/licenses/by/3.0/','CC BY 3.0')}</p>
+<h3>${T('Pictures')}</h3><p>${T('Artworks are CC0 images from the Cleveland Museum of Art Open Access collection. Each picture is credited with its museum number and links to its page.')} ${L_('https://www.clevelandart.org/open-access','Cleveland Museum of Art')}</p>
+<h3>${T('Maps')}</h3><p>${T('Coastlines come from Natural Earth, which is in the public domain. Places and mythical places are placed by hand.')} ${L_('https://www.naturalearthdata.com','Natural Earth')}</p>
+<h3>${T('Texts')}</h3><p>${T('Links go to free English translations of the ancient works: MIT Internet Classics Archive, Theoi Classical Texts Library and Project Gutenberg. See the Books page.')} ${L_('https://classics.mit.edu','MIT Classics')} · ${L_('https://www.theoi.com','Theoi')} · ${L_('https://www.gutenberg.org','Project Gutenberg')}</p>
+<h3>${T('Further reading')}</h3><p>${T('Each character links to Wikipedia and, where possible, to Theoi for the ancient sources.')}</p>`;
+function about(on){
+  const el=$('about'),was=!el.hidden;
+  if(!on){if(was){el.hidden=true;$('aboutbtn').setAttribute('aria-expanded','false');document.body.classList.remove('about');resize();}return;}
+  atlas(false);shelf(false);gallery(false);gloss(false);books(false);open(null);
+  el.hidden=false;$('aboutbtn').setAttribute('aria-expanded','true');document.body.classList.add('about');el.scrollTop=0;
+}
+$('aboutbtn').onclick=()=>about($('about').hidden);
+function resize(){
+  const mid=x+W/2;W=field.clientWidth||1000;H=Math.max(330,field.clientHeight||480);
+  x=Math.max(0,Math.min(maxX(),mid-W/2));build();move();paint();tell();
+}
+
+$('stories').onclick=()=>{atlas(false);shelf($('shelf').hidden);};
+$('shelf').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.story)startStory(b.dataset.story,+b.dataset.at||0);
+  else if(b.dataset.group)$('group-'+b.dataset.group)?.scrollIntoView({block:'start'});
+  else if('close' in b.dataset)shelf(false);
+};
+function startStory(id,at){shelf(false);atlas(false);story=null;const o=stories.find(q=>q.id===id);setThread(o.thread||null);open(null);story=o;step=at;hover=null;view='scene';$('steps').hidden=false;show();}
+$('dots').onclick=e=>{if(e.target.closest('.home'))return shelf(true);const b=e.target.closest('[data-step]');if(b){step=+b.dataset.step;line=null;show();}};
+$('words').onclick=e=>{const w=e.target.closest('[data-place]');if(w)return atlas(true,{place:w.dataset.place});const s=e.target.closest('[data-story]');if(s)return startStory(s.dataset.story,0);const g=e.target.closest('[data-go]');if(g)pick(g.dataset.go);};
+$('mapbtn').onclick=()=>{view=view==='scene'?'map':'scene';show();if(view==='map')centre(story.steps[step].focus);};
+$('leave').onclick=()=>{endStory();paint();tell();overview();};
+$('next').onclick=()=>{
+  line=null;
+  if(step<story.steps.length-1){step++;return show();}
+  const after=shelved[shelved.indexOf(story)+1];
+  after?startStory(after.id,0):shelf(true);
+};
+$('prev').onclick=()=>{if(step){line=null;step--;show();}};
+// suggestions: name first, then role; accents are ignored and a few other spellings are accepted
+const plain=t=>t.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+const ALIAS={heracles:'hercules herakles',zeus:'jupiter',hera:'juno',poseidon:'neptune',aphrodite:'venus',athena:'minerva',artemis:'diana',hermes:'mercury',ares:'mars',hephaestus:'vulcan hephaistos',dionysus:'bacchus dionysos',demeter:'ceres',hades:'pluto',odysseus:'ulysses',cronus:'kronos saturn',persephone:'proserpina'};
+const find=$('find'),hits=$('hits');let found=[],cur=0;
+function suggest(){
+  const q=plain(find.value.trim());
+  const rank=c=>{const n=plain(c.name),al=(ALIAS[c.id]||'').split(' ').concat(c.english?[plain(c.english)]:[],c.roman?[plain(c.roman)]:[]);return !q?3:n.startsWith(q)?0:al.some(a=>a.startsWith(q))?1:n.includes(q)?2:plain(c.role).includes(q)||(c.greek&&plain(c.greek).startsWith(q))?3:9;};
+  found=[...mainChars,...tChars].map(c=>[rank(c),c]).filter(o=>o[0]<9).sort((a,b)=>a[0]-b[0]||a[1].name.localeCompare(b[1].name)).map(o=>o[1]);
+  if(q)found=found.slice(0,8);
+  cur=0;list();
+}
+function list(){
+  const q=plain(find.value.trim());
+  const mark=n=>{const i=q?plain(n).indexOf(q):-1;return i<0?esc(n):esc(n.slice(0,i))+'<mark>'+esc(n.slice(i,i+q.length))+'</mark>'+esc(n.slice(i+q.length));};
+  hits.innerHTML=found.length?found.map((c,i)=>`<li id="hit${i}" role="option" data-id="${c.id}" aria-selected="${i===cur}"><svg viewBox="0 0 512 512" aria-hidden="true">${icons[c.icon]||''}</svg><span><b>${mark(c.name)}</b><small>${esc(c.role)}${c.thread?' · '+esc(threads.find(t=>t.id===c.thread).title):''}</small></span></li>`).join(''):`<li class="none">${T('No character by that name yet.')}</li>`;
+  hits.hidden=false;find.setAttribute('aria-expanded','true');
+  if(found.length){find.setAttribute('aria-activedescendant','hit'+cur);hits.children[cur].scrollIntoView({block:'nearest'});}
+}
+function shut(){hits.hidden=true;find.setAttribute('aria-expanded','false');find.removeAttribute('aria-activedescendant');}
+function choose(id){shut();find.value='';find.blur();if(story)endStory();pick(id);}
+find.oninput=find.onfocus=suggest;find.onblur=shut;
+find.onclick=()=>{if(hits.hidden)suggest();};
+find.onkeydown=e=>{
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(hits.hidden)return suggest();if(found.length){cur=(cur+(e.key==='ArrowDown'?1:-1)+found.length)%found.length;list();}}
+  else if(e.key==='Enter'){e.preventDefault();if(!hits.hidden&&found[cur])choose(found[cur].id);}
+  else if(e.key==='Escape'){e.stopPropagation();shut();}
+};
+hits.onpointerdown=e=>e.preventDefault();
+hits.onclick=e=>{const li=e.target.closest('[data-id]');if(li)choose(li.dataset.id);};
+document.querySelector('h1').onclick=()=>$('homebtn').click();
+$('back').onclick=()=>glide(x-W*.6);$('fwd').onclick=()=>glide(x+W*.6);
+side.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.place)return atlas(true,{place:b.dataset.place});if(b.dataset.word)return gloss(true,b.dataset.word);if(b.dataset.tag){tag=b.dataset.tag;tagbar();open(null);paint();return;}if(b.dataset.story){startStory(b.dataset.story,+b.dataset.at);return;}if(b.id==='close'){open(null);paint();}else pick(b.dataset.go);};
+
+let drag=null;
+function lineAt(e){
+  const r=field.getBoundingClientRect(),px=e.clientX-r.left+x,py=e.clientY-r.top;
+  const f=story?new Set(story.steps[step].focus):sel?new Set([sel]):null;
+  let best=null,min=10;
+  for(const l of links){
+    if(f&&!(story?f.has(l.from)&&f.has(l.to):f.has(l.from)||f.has(l.to)))continue;
+    if(!f&&!plain_(l))continue;
+    const p=geo(l);if(px<Math.min(p[0][0],p[3][0])-50||px>Math.max(p[0][0],p[3][0])+50)continue;
+    let a=p[0];
+    for(let i=1;i<=80;i++){
+      const b=at(p,i/80),dx=b[0]-a[0],dy=b[1]-a[1];
+      const t=Math.max(0,Math.min(1,((px-a[0])*dx+(py-a[1])*dy)/(dx*dx+dy*dy||1)));
+      const d=Math.hypot(px-a[0]-t*dx,py-a[1]-t*dy);
+      if(d<min){min=d;best=l;}a=b;
+    }
+  }
+  return best;
+}
+$('zin').onclick=()=>tzoom(tz*1.25);$('zout').onclick=()=>tzoom(tz/1.25);$('zlevel').onclick=()=>tzoom(1);
+function hoverLine(l){if(l===hline)return;hline=l;field.style.cursor=l?'pointer':'';paint();overview();}
+told.onclick=e=>{const t=e.target.closest('[data-thread]');if(t){setThread(null);glide(0);return;}const b=e.target.closest('[data-go]');if(b)pick(b.dataset.go);};
+field.onpointerdown=e=>{const n=e.target.closest('.node');cancelAnimationFrame(anim);drag={cx:e.clientX,x,id:n?.dataset.id,link:n?null:lineAt(e),moved:false};field.setPointerCapture(e.pointerId);};
+field.onpointermove=e=>{if(!drag){if(e.pointerType==='mouse')hoverLine(e.target.closest('.node')?null:lineAt(e));return;}const d=e.clientX-drag.cx;if(Math.abs(d)>4){drag.moved=true;hover=hline=null;field.style.cursor='';field.classList.add('dragging');if(!story)paint();slide(drag.x-d);}};
+field.onpointerup=field.onpointercancel=e=>{
+  if(drag&&!drag.moved&&e.type==='pointerup'){if(drag.id){const id=drag.id;drag=null;pick(id);return;}if(drag.link){line=drag.link;hline=null;fitLine(line);tell();overview();}else if(line){line=null;tzoom(1);tell();overview();}else if(sel){open(null);paint();}}
+  drag=null;field.classList.remove('dragging');paint();
+};
+field.onpointerleave=()=>hoverLine(null);
+field.onpointerover=e=>{const n=e.target.closest('.node');if(n&&!drag&&e.pointerType==='mouse'&&hover!==n.dataset.id){hover=n.dataset.id;paint();}};
+field.onpointerout=e=>{const n=e.target.closest('.node');if(n&&!n.contains(e.relatedTarget)&&hover){hover=null;paint();}};
+field.addEventListener('wheel',e=>{e.preventDefault();if(e.ctrlKey){tzoom(tz*Math.exp(-e.deltaY*.01));return;}slide(x+(Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY)*(e.deltaMode?30:1));},{passive:false});
+addEventListener('keydown',e=>{
+  if($('zoom').open)return;
+  if(e.target.classList?.contains('zoomable')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();enlarge(e.target);return;}
+  if(/INPUT|SELECT/.test(e.target.tagName))return;
+  if(!$('shelf').hidden){if(e.key==='Escape')shelf(false);return;}
+  if(!$('glossary').hidden){if(e.key==='Escape')gloss(false);return;}
+  if(!$('books').hidden){if(e.key==='Escape')books(false);about(false);return;}
+  if(!$('gallery').hidden){if(e.key==='Escape')gallery(false);return;}
+  if(!$('atlas').hidden){
+    if(e.key==='Escape')atlas(false);
+    else if(trip&&(e.key==='ArrowRight'||e.key==='ArrowLeft'))walk(leg+(e.key==='ArrowRight'?1:-1));
+    else if((e.key==='Enter'||e.key===' ')&&e.target.classList?.contains('spot')){e.preventDefault();showPlace(e.target.dataset.id);}
+    return;}
+  if(e.key==='ArrowRight')story?$('next').click():glide(x+W*.4);
+  else if(e.key==='ArrowLeft')story?$('prev').click():glide(x-W*.4);
+  else if(e.key==='Escape'){shelf(false);open(null);paint();}
+  else if((e.key==='Enter'||e.key===' ')&&e.target.classList?.contains('node')){e.preventDefault();pick(e.target.dataset.id);}
+});
+const jump=e=>{const r=over.getBoundingClientRect();slide((e.clientX-r.left)/r.width*WORLD-W/2);};
+over.onpointerdown=e=>{over.setPointerCapture(e.pointerId);jump(e);};
+over.onpointermove=e=>{if(over.hasPointerCapture(e.pointerId))jump(e);};
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(resize,120);});
+resize();x=0;move();tell();labels();
+})();
+</script>
+</body>
+</html>
